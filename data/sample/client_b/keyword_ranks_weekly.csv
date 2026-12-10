@@ -1,0 +1,201 @@
+client_id,week_start,sku,asin,keyword,search_volume_monthly,organic_rank,sponsored_rank,is_indexed
+client_b,2025-12-01,LM-DB-L,B02NYG8DKY,orthopedic dog bed,114106,2.0,11.0,True
+client_b,2025-12-01,LM-DB-L,B02NYG8DKY,dog bed large,209592,7.0,3.0,True
+client_b,2025-12-01,LM-DB-L,B02NYG8DKY,memory foam dog bed,62727,6.0,3.0,True
+client_b,2025-12-01,LM-DB-L,B02NYG8DKY,washable dog bed,28772,7.0,7.0,True
+client_b,2025-12-01,LM-DB-L,B02NYG8DKY,dog crate bed,74475,,,False
+client_b,2025-12-08,LM-DB-L,B02NYG8DKY,orthopedic dog bed,112285,1.0,8.0,True
+client_b,2025-12-08,LM-DB-L,B02NYG8DKY,dog bed large,214116,8.0,6.0,True
+client_b,2025-12-08,LM-DB-L,B02NYG8DKY,memory foam dog bed,64182,7.0,3.0,True
+client_b,2025-12-08,LM-DB-L,B02NYG8DKY,washable dog bed,29096,7.0,10.0,True
+client_b,2025-12-08,LM-DB-L,B02NYG8DKY,dog crate bed,74043,,,False
+client_b,2025-12-15,LM-DB-L,B02NYG8DKY,orthopedic dog bed,114842,2.0,11.0,True
+client_b,2025-12-15,LM-DB-L,B02NYG8DKY,dog bed large,216683,8.0,3.0,True
+client_b,2025-12-15,LM-DB-L,B02NYG8DKY,memory foam dog bed,62897,6.0,9.0,True
+client_b,2025-12-15,LM-DB-L,B02NYG8DKY,washable dog bed,29269,7.0,6.0,True
+client_b,2025-12-15,LM-DB-L,B02NYG8DKY,dog crate bed,74979,,,False
+client_b,2025-12-22,LM-DB-L,B02NYG8DKY,orthopedic dog bed,114573,2.0,2.0,True
+client_b,2025-12-22,LM-DB-L,B02NYG8DKY,dog bed large,202666,8.0,6.0,True
+client_b,2025-12-22,LM-DB-L,B02NYG8DKY,memory foam dog bed,63096,7.0,2.0,True
+client_b,2025-12-22,LM-DB-L,B02NYG8DKY,washable dog bed,28853,8.0,6.0,True
+client_b,2025-12-22,LM-DB-L,B02NYG8DKY,dog crate bed,79504,57.0,,True
+client_b,2025-12-29,LM-DB-L,B02NYG8DKY,orthopedic dog bed,110167,1.0,1.0,True
+client_b,2025-12-29,LM-DB-L,B02NYG8DKY,dog bed large,219152,8.0,7.0,True
+client_b,2025-12-29,LM-DB-L,B02NYG8DKY,memory foam dog bed,64245,6.0,7.0,True
+client_b,2025-12-29,LM-DB-L,B02NYG8DKY,washable dog bed,28433,7.0,1.0,True
+client_b,2025-12-29,LM-DB-L,B02NYG8DKY,dog crate bed,75121,61.0,,True
+client_b,2026-01-05,LM-DB-L,B02NYG8DKY,orthopedic dog bed,77610,2.0,4.0,True
+client_b,2026-01-05,LM-DB-L,B02NYG8DKY,dog bed large,136487,7.0,11.0,True
+client_b,2026-01-05,LM-DB-L,B02NYG8DKY,memory foam dog bed,40380,5.0,8.0,True
+client_b,2026-01-05,LM-DB-L,B02NYG8DKY,washable dog bed,18908,8.0,6.0,True
+client_b,2026-01-05,LM-DB-L,B02NYG8DKY,dog crate bed,52325,,,False
+client_b,2026-01-12,LM-DB-L,B02NYG8DKY,orthopedic dog bed,75553,1.0,9.0,True
+client_b,2026-01-12,LM-DB-L,B02NYG8DKY,dog bed large,135483,6.0,4.0,True
+client_b,2026-01-12,LM-DB-L,B02NYG8DKY,memory foam dog bed,43523,7.0,2.0,True
+client_b,2026-01-12,LM-DB-L,B02NYG8DKY,washable dog bed,19065,7.0,2.0,True
+client_b,2026-01-12,LM-DB-L,B02NYG8DKY,dog crate bed,51432,62.0,,True
+client_b,2026-01-19,LM-DB-L,B02NYG8DKY,orthopedic dog bed,73081,1.0,1.0,True
+client_b,2026-01-19,LM-DB-L,B02NYG8DKY,dog bed large,138387,8.0,8.0,True
+client_b,2026-01-19,LM-DB-L,B02NYG8DKY,memory foam dog bed,40430,6.0,10.0,True
+client_b,2026-01-19,LM-DB-L,B02NYG8DKY,washable dog bed,18953,8.0,6.0,True
+client_b,2026-01-19,LM-DB-L,B02NYG8DKY,dog crate bed,50653,,,False
+client_b,2026-01-26,LM-DB-L,B02NYG8DKY,orthopedic dog bed,78287,1.0,10.0,True
+client_b,2026-01-26,LM-DB-L,B02NYG8DKY,dog bed large,141378,6.0,7.0,True
+client_b,2026-01-26,LM-DB-L,B02NYG8DKY,memory foam dog bed,42074,7.0,7.0,True
+client_b,2026-01-26,LM-DB-L,B02NYG8DKY,washable dog bed,18641,8.0,6.0,True
+client_b,2026-01-26,LM-DB-L,B02NYG8DKY,dog crate bed,50243,,,False
+client_b,2026-02-02,LM-DB-L,B02NYG8DKY,orthopedic dog bed,74722,2.0,6.0,True
+client_b,2026-02-02,LM-DB-L,B02NYG8DKY,dog bed large,135788,7.0,10.0,True
+client_b,2026-02-02,LM-DB-L,B02NYG8DKY,memory foam dog bed,44638,6.0,7.0,True
+client_b,2026-02-02,LM-DB-L,B02NYG8DKY,washable dog bed,19107,8.0,4.0,True
+client_b,2026-02-02,LM-DB-L,B02NYG8DKY,dog crate bed,53507,,,False
+client_b,2026-02-09,LM-DB-L,B02NYG8DKY,orthopedic dog bed,80883,2.0,7.0,True
+client_b,2026-02-09,LM-DB-L,B02NYG8DKY,dog bed large,142793,7.0,9.0,True
+client_b,2026-02-09,LM-DB-L,B02NYG8DKY,memory foam dog bed,41154,7.0,2.0,True
+client_b,2026-02-09,LM-DB-L,B02NYG8DKY,washable dog bed,19075,7.0,6.0,True
+client_b,2026-02-09,LM-DB-L,B02NYG8DKY,dog crate bed,52773,,,False
+client_b,2026-02-16,LM-DB-L,B02NYG8DKY,orthopedic dog bed,74168,2.0,11.0,True
+client_b,2026-02-16,LM-DB-L,B02NYG8DKY,dog bed large,146447,6.0,8.0,True
+client_b,2026-02-16,LM-DB-L,B02NYG8DKY,memory foam dog bed,42630,6.0,10.0,True
+client_b,2026-02-16,LM-DB-L,B02NYG8DKY,washable dog bed,18249,8.0,6.0,True
+client_b,2026-02-16,LM-DB-L,B02NYG8DKY,dog crate bed,49774,50.0,,True
+client_b,2026-02-23,LM-DB-L,B02NYG8DKY,orthopedic dog bed,75146,2.0,10.0,True
+client_b,2026-02-23,LM-DB-L,B02NYG8DKY,dog bed large,142054,9.0,11.0,True
+client_b,2026-02-23,LM-DB-L,B02NYG8DKY,memory foam dog bed,42004,6.0,10.0,True
+client_b,2026-02-23,LM-DB-L,B02NYG8DKY,washable dog bed,18832,8.0,2.0,True
+client_b,2026-02-23,LM-DB-L,B02NYG8DKY,dog crate bed,49660,48.0,,True
+client_b,2026-03-02,LM-DB-L,B02NYG8DKY,orthopedic dog bed,81142,1.0,7.0,True
+client_b,2026-03-02,LM-DB-L,B02NYG8DKY,dog bed large,151510,7.0,10.0,True
+client_b,2026-03-02,LM-DB-L,B02NYG8DKY,memory foam dog bed,45886,6.0,8.0,True
+client_b,2026-03-02,LM-DB-L,B02NYG8DKY,washable dog bed,20032,9.0,3.0,True
+client_b,2026-03-02,LM-DB-L,B02NYG8DKY,dog crate bed,54047,,,False
+client_b,2026-03-09,LM-DB-L,B02NYG8DKY,orthopedic dog bed,86356,1.0,10.0,True
+client_b,2026-03-09,LM-DB-L,B02NYG8DKY,dog bed large,147253,9.0,4.0,True
+client_b,2026-03-09,LM-DB-L,B02NYG8DKY,memory foam dog bed,45419,7.0,1.0,True
+client_b,2026-03-09,LM-DB-L,B02NYG8DKY,washable dog bed,21266,8.0,4.0,True
+client_b,2026-03-09,LM-DB-L,B02NYG8DKY,dog crate bed,54881,,,False
+client_b,2026-03-16,LM-DB-L,B02NYG8DKY,orthopedic dog bed,85473,2.0,9.0,True
+client_b,2026-03-16,LM-DB-L,B02NYG8DKY,dog bed large,144422,9.0,7.0,True
+client_b,2026-03-16,LM-DB-L,B02NYG8DKY,memory foam dog bed,44563,7.0,8.0,True
+client_b,2026-03-16,LM-DB-L,B02NYG8DKY,washable dog bed,20290,8.0,3.0,True
+client_b,2026-03-16,LM-DB-L,B02NYG8DKY,dog crate bed,58253,55.0,,True
+client_b,2026-03-23,LM-DB-L,B02NYG8DKY,orthopedic dog bed,81074,2.0,9.0,True
+client_b,2026-03-23,LM-DB-L,B02NYG8DKY,dog bed large,146002,9.0,5.0,True
+client_b,2026-03-23,LM-DB-L,B02NYG8DKY,memory foam dog bed,44063,6.0,1.0,True
+client_b,2026-03-23,LM-DB-L,B02NYG8DKY,washable dog bed,20612,8.0,2.0,True
+client_b,2026-03-23,LM-DB-L,B02NYG8DKY,dog crate bed,54580,,,False
+client_b,2026-03-30,LM-DB-L,B02NYG8DKY,orthopedic dog bed,81795,1.0,9.0,True
+client_b,2026-03-30,LM-DB-L,B02NYG8DKY,dog bed large,145981,8.0,4.0,True
+client_b,2026-03-30,LM-DB-L,B02NYG8DKY,memory foam dog bed,46814,6.0,8.0,True
+client_b,2026-03-30,LM-DB-L,B02NYG8DKY,washable dog bed,20427,9.0,4.0,True
+client_b,2026-03-30,LM-DB-L,B02NYG8DKY,dog crate bed,57572,,,False
+client_b,2026-04-06,LM-DB-L,B02NYG8DKY,orthopedic dog bed,85473,1.0,1.0,True
+client_b,2026-04-06,LM-DB-L,B02NYG8DKY,dog bed large,154741,7.0,6.0,True
+client_b,2026-04-06,LM-DB-L,B02NYG8DKY,memory foam dog bed,44162,7.0,2.0,True
+client_b,2026-04-06,LM-DB-L,B02NYG8DKY,washable dog bed,19996,8.0,3.0,True
+client_b,2026-04-06,LM-DB-L,B02NYG8DKY,dog crate bed,56460,,,False
+client_b,2026-04-13,LM-DB-L,B02NYG8DKY,orthopedic dog bed,80024,2.0,7.0,True
+client_b,2026-04-13,LM-DB-L,B02NYG8DKY,dog bed large,159724,9.0,9.0,True
+client_b,2026-04-13,LM-DB-L,B02NYG8DKY,memory foam dog bed,47935,7.0,8.0,True
+client_b,2026-04-13,LM-DB-L,B02NYG8DKY,washable dog bed,20221,7.0,3.0,True
+client_b,2026-04-13,LM-DB-L,B02NYG8DKY,dog crate bed,53979,,,False
+client_b,2026-04-20,LM-DB-L,B02NYG8DKY,orthopedic dog bed,85782,2.0,4.0,True
+client_b,2026-04-20,LM-DB-L,B02NYG8DKY,dog bed large,150075,6.0,4.0,True
+client_b,2026-04-20,LM-DB-L,B02NYG8DKY,memory foam dog bed,48120,7.0,7.0,True
+client_b,2026-04-20,LM-DB-L,B02NYG8DKY,washable dog bed,21057,8.0,3.0,True
+client_b,2026-04-20,LM-DB-L,B02NYG8DKY,dog crate bed,56294,,,False
+client_b,2026-04-27,LM-DB-L,B02NYG8DKY,orthopedic dog bed,81988,1.0,11.0,True
+client_b,2026-04-27,LM-DB-L,B02NYG8DKY,dog bed large,157723,8.0,7.0,True
+client_b,2026-04-27,LM-DB-L,B02NYG8DKY,memory foam dog bed,46481,6.0,2.0,True
+client_b,2026-04-27,LM-DB-L,B02NYG8DKY,washable dog bed,20342,9.0,1.0,True
+client_b,2026-04-27,LM-DB-L,B02NYG8DKY,dog crate bed,57269,49.0,,True
+client_b,2026-05-04,LM-DB-L,B02NYG8DKY,orthopedic dog bed,82554,2.0,9.0,True
+client_b,2026-05-04,LM-DB-L,B02NYG8DKY,dog bed large,155061,9.0,7.0,True
+client_b,2026-05-04,LM-DB-L,B02NYG8DKY,memory foam dog bed,49856,6.0,4.0,True
+client_b,2026-05-04,LM-DB-L,B02NYG8DKY,washable dog bed,20553,8.0,6.0,True
+client_b,2026-05-04,LM-DB-L,B02NYG8DKY,dog crate bed,56498,,,False
+client_b,2026-05-11,LM-DB-L,B02NYG8DKY,orthopedic dog bed,88438,2.0,1.0,True
+client_b,2026-05-11,LM-DB-L,B02NYG8DKY,dog bed large,150670,7.0,10.0,True
+client_b,2026-05-11,LM-DB-L,B02NYG8DKY,memory foam dog bed,49755,6.0,11.0,True
+client_b,2026-05-11,LM-DB-L,B02NYG8DKY,washable dog bed,21805,7.0,6.0,True
+client_b,2026-05-11,LM-DB-L,B02NYG8DKY,dog crate bed,55893,47.0,,True
+client_b,2026-05-18,LM-DB-L,B02NYG8DKY,orthopedic dog bed,85420,2.0,5.0,True
+client_b,2026-05-18,LM-DB-L,B02NYG8DKY,dog bed large,153619,7.0,1.0,True
+client_b,2026-05-18,LM-DB-L,B02NYG8DKY,memory foam dog bed,45730,7.0,8.0,True
+client_b,2026-05-18,LM-DB-L,B02NYG8DKY,washable dog bed,21074,7.0,5.0,True
+client_b,2026-05-18,LM-DB-L,B02NYG8DKY,dog crate bed,55934,,,False
+client_b,2026-05-25,LM-DB-L,B02NYG8DKY,orthopedic dog bed,85674,2.0,4.0,True
+client_b,2026-05-25,LM-DB-L,B02NYG8DKY,dog bed large,158583,7.0,7.0,True
+client_b,2026-05-25,LM-DB-L,B02NYG8DKY,memory foam dog bed,45698,7.0,2.0,True
+client_b,2026-05-25,LM-DB-L,B02NYG8DKY,washable dog bed,21833,7.0,5.0,True
+client_b,2026-05-25,LM-DB-L,B02NYG8DKY,dog crate bed,58585,,,False
+client_b,2026-06-01,LM-DB-L,B02NYG8DKY,orthopedic dog bed,84249,1.0,7.0,True
+client_b,2026-06-01,LM-DB-L,B02NYG8DKY,dog bed large,167804,9.0,4.0,True
+client_b,2026-06-01,LM-DB-L,B02NYG8DKY,memory foam dog bed,49215,6.0,6.0,True
+client_b,2026-06-01,LM-DB-L,B02NYG8DKY,washable dog bed,20854,7.0,7.0,True
+client_b,2026-06-01,LM-DB-L,B02NYG8DKY,dog crate bed,56052,,,False
+client_b,2026-06-08,LM-DB-L,B02NYG8DKY,orthopedic dog bed,85588,2.0,4.0,True
+client_b,2026-06-08,LM-DB-L,B02NYG8DKY,dog bed large,155450,8.0,10.0,True
+client_b,2026-06-08,LM-DB-L,B02NYG8DKY,memory foam dog bed,46981,7.0,8.0,True
+client_b,2026-06-08,LM-DB-L,B02NYG8DKY,washable dog bed,21064,8.0,1.0,True
+client_b,2026-06-08,LM-DB-L,B02NYG8DKY,dog crate bed,57593,54.0,,True
+client_b,2026-06-15,LM-DB-L,B02NYG8DKY,orthopedic dog bed,89266,2.0,1.0,True
+client_b,2026-06-15,LM-DB-L,B02NYG8DKY,dog bed large,155624,6.0,7.0,True
+client_b,2026-06-15,LM-DB-L,B02NYG8DKY,memory foam dog bed,47758,6.0,9.0,True
+client_b,2026-06-15,LM-DB-L,B02NYG8DKY,washable dog bed,20544,7.0,5.0,True
+client_b,2026-06-15,LM-DB-L,B02NYG8DKY,dog crate bed,56389,,,False
+client_b,2026-06-22,LM-DB-L,B02NYG8DKY,orthopedic dog bed,87217,1.0,5.0,True
+client_b,2026-06-22,LM-DB-L,B02NYG8DKY,dog bed large,163018,8.0,4.0,True
+client_b,2026-06-22,LM-DB-L,B02NYG8DKY,memory foam dog bed,47684,6.0,3.0,True
+client_b,2026-06-22,LM-DB-L,B02NYG8DKY,washable dog bed,21053,8.0,8.0,True
+client_b,2026-06-22,LM-DB-L,B02NYG8DKY,dog crate bed,57810,50.0,,True
+client_b,2026-06-29,LM-DB-L,B02NYG8DKY,orthopedic dog bed,88051,1.0,8.0,True
+client_b,2026-06-29,LM-DB-L,B02NYG8DKY,dog bed large,164466,8.0,9.0,True
+client_b,2026-06-29,LM-DB-L,B02NYG8DKY,memory foam dog bed,49052,7.0,7.0,True
+client_b,2026-06-29,LM-DB-L,B02NYG8DKY,washable dog bed,21421,8.0,6.0,True
+client_b,2026-06-29,LM-DB-L,B02NYG8DKY,dog crate bed,57541,,,False
+client_b,2026-07-06,LM-DB-L,B02NYG8DKY,orthopedic dog bed,90939,2.0,11.0,True
+client_b,2026-07-06,LM-DB-L,B02NYG8DKY,dog bed large,166600,7.0,5.0,True
+client_b,2026-07-06,LM-DB-L,B02NYG8DKY,memory foam dog bed,49298,7.0,9.0,True
+client_b,2026-07-06,LM-DB-L,B02NYG8DKY,washable dog bed,22166,7.0,1.0,True
+client_b,2026-07-06,LM-DB-L,B02NYG8DKY,dog crate bed,63923,,,False
+client_b,2026-07-13,LM-DB-L,B02NYG8DKY,orthopedic dog bed,89449,1.0,11.0,True
+client_b,2026-07-13,LM-DB-L,B02NYG8DKY,dog bed large,169090,7.0,2.0,True
+client_b,2026-07-13,LM-DB-L,B02NYG8DKY,memory foam dog bed,50200,8.0,9.0,True
+client_b,2026-07-13,LM-DB-L,B02NYG8DKY,washable dog bed,23251,8.0,10.0,True
+client_b,2026-07-13,LM-DB-L,B02NYG8DKY,dog crate bed,61437,61.0,,True
+client_b,2026-07-20,LM-DB-L,B02NYG8DKY,orthopedic dog bed,95725,2.0,9.0,True
+client_b,2026-07-20,LM-DB-L,B02NYG8DKY,dog bed large,160298,7.0,4.0,True
+client_b,2026-07-20,LM-DB-L,B02NYG8DKY,memory foam dog bed,50940,6.0,4.0,True
+client_b,2026-07-20,LM-DB-L,B02NYG8DKY,washable dog bed,22340,8.0,2.0,True
+client_b,2026-07-20,LM-DB-L,B02NYG8DKY,dog crate bed,59591,,,False
+client_b,2026-07-27,LM-DB-L,B02NYG8DKY,orthopedic dog bed,93516,2.0,9.0,True
+client_b,2026-07-27,LM-DB-L,B02NYG8DKY,dog bed large,176320,7.0,6.0,True
+client_b,2026-07-27,LM-DB-L,B02NYG8DKY,memory foam dog bed,51099,8.0,7.0,True
+client_b,2026-07-27,LM-DB-L,B02NYG8DKY,washable dog bed,21601,7.0,6.0,True
+client_b,2026-07-27,LM-DB-L,B02NYG8DKY,dog crate bed,60016,,,False
+client_b,2026-08-03,LM-DB-L,B02NYG8DKY,orthopedic dog bed,85103,1.0,1.0,True
+client_b,2026-08-03,LM-DB-L,B02NYG8DKY,dog bed large,167567,7.0,4.0,True
+client_b,2026-08-03,LM-DB-L,B02NYG8DKY,memory foam dog bed,49561,7.0,5.0,True
+client_b,2026-08-03,LM-DB-L,B02NYG8DKY,washable dog bed,22271,7.0,7.0,True
+client_b,2026-08-03,LM-DB-L,B02NYG8DKY,dog crate bed,61260,,,False
+client_b,2026-08-10,LM-DB-L,B02NYG8DKY,orthopedic dog bed,88504,2.0,6.0,True
+client_b,2026-08-10,LM-DB-L,B02NYG8DKY,dog bed large,156044,8.0,3.0,True
+client_b,2026-08-10,LM-DB-L,B02NYG8DKY,memory foam dog bed,45813,6.0,9.0,True
+client_b,2026-08-10,LM-DB-L,B02NYG8DKY,washable dog bed,20805,7.0,9.0,True
+client_b,2026-08-10,LM-DB-L,B02NYG8DKY,dog crate bed,58480,57.0,,True
+client_b,2026-08-17,LM-DB-L,B02NYG8DKY,orthopedic dog bed,91523,2.0,5.0,True
+client_b,2026-08-17,LM-DB-L,B02NYG8DKY,dog bed large,162899,7.0,8.0,True
+client_b,2026-08-17,LM-DB-L,B02NYG8DKY,memory foam dog bed,46983,7.0,2.0,True
+client_b,2026-08-17,LM-DB-L,B02NYG8DKY,washable dog bed,21803,8.0,2.0,True
+client_b,2026-08-17,LM-DB-L,B02NYG8DKY,dog crate bed,60737,,,False
+client_b,2026-08-24,LM-DB-L,B02NYG8DKY,orthopedic dog bed,88825,1.0,11.0,True
+client_b,2026-08-24,LM-DB-L,B02NYG8DKY,dog bed large,164447,8.0,2.0,True
+client_b,2026-08-24,LM-DB-L,B02NYG8DKY,memory foam dog bed,46326,6.0,4.0,True
+client_b,2026-08-24,LM-DB-L,B02NYG8DKY,washable dog bed,21060,8.0,8.0,True
+client_b,2026-08-24,LM-DB-L,B02NYG8DKY,dog crate bed,55864,,,False
+client_b,2026-08-31,LM-DB-L,B02NYG8DKY,orthopedic dog bed,88298,1.0,7.0,True
+client_b,2026-08-31,LM-DB-L,B02NYG8DKY,dog bed large,152535,7.0,3.0,True
+client_b,2026-08-31,LM-DB-L,B02NYG8DKY,memory foam dog bed,46830,6.0,10.0,True
+client_b,2026-08-31,LM-DB-L,B02NYG8DKY,washable dog bed,21425,8.0,3.0,True
+client_b,2026-08-31,LM-DB-L,B02NYG8DKY,dog crate bed,59951,59.0,,True

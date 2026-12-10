@@ -1,0 +1,11 @@
+client_id,sku,keyword,search_volume_monthly,relevance_score,in_title,in_bullets,in_backend,latest_rank,is_indexed
+client_b,LM-SP-32,cat scratcher,110000,0.9,0,0,0,,0
+client_b,LM-PZ-L2,dog toys for boredom,60500,0.8,0,0,0,12.0,1
+client_b,LM-HR-01,lint roller for pet hair,90500,0.9,0,0,0,,0
+client_b,LM-SF-01,slow feeder dog bowl,110000,1.0,0,0,0,61.0,1
+client_b,LM-SF-01,dog bowl,201000,0.8,0,0,0,,0
+client_b,LM-SF-01,puzzle feeder for dogs,18100,0.9,0,0,0,,0
+client_b,LM-SF-01,anti gulp dog bowl,9900,1.0,0,0,0,32.0,1
+client_b,LM-GB-01,dog brush,201000,1.0,0,0,0,,0
+client_b,LM-GB-01,deshedding brush,60500,1.0,0,0,0,33.0,1
+client_b,LM-GB-01,cat brush,90500,0.9,0,0,0,,0

@@ -1,0 +1,108 @@
+// =====================================================================
+// Client B · Lumora Pet Supplies · Power BI measures
+// Model: star schema (see data_model.md). Fact tables:
+//   'Daily SKU PnL' (daily_sku_pnl.csv), 'Campaign Performance', 'Keyword Performance',
+//   'Search Terms', 'Inventory Health', 'Forecast Daily', 'Forecast Summary', 'AI Alerts'
+// Dimensions: 'Date' (dim_date.csv, marked as date table), 'Product' (dim_product.csv)
+// Create a measure table named _Measures and paste these in display folders.
+// =====================================================================
+
+// ---------- Sales & Profitability ----------
+Gross Sales = SUM ( 'Daily SKU PnL'[gross_sales] )
+Promotions = SUM ( 'Daily SKU PnL'[promotions] )
+Refunds = SUM ( 'Daily SKU PnL'[refunds] )
+Net Sales = [Gross Sales] - [Promotions] - [Refunds]
+Units = SUM ( 'Daily SKU PnL'[units] )
+Orders = SUM ( 'Daily SKU PnL'[orders] )
+Referral Fees = SUM ( 'Daily SKU PnL'[referral_fees] )
+FBA Fees = SUM ( 'Daily SKU PnL'[fba_fees] )
+Storage Fees = SUM ( 'Daily SKU PnL'[storage_fees] )
+Amazon Fees =
+    SUM ( 'Daily SKU PnL'[referral_fees] ) + SUM ( 'Daily SKU PnL'[fba_fees] )
+        + SUM ( 'Daily SKU PnL'[refund_fees] ) + SUM ( 'Daily SKU PnL'[storage_fees] )
+        + SUM ( 'Daily SKU PnL'[other_fees] )
+COGS = SUM ( 'Daily SKU PnL'[cogs] )
+Ad Spend = SUM ( 'Daily SKU PnL'[ad_spend] )
+Contribution = [Net Sales] - [Amazon Fees] - [COGS]
+Net Profit = [Contribution] - [Ad Spend]
+Net Margin % = DIVIDE ( [Net Profit], [Net Sales] )
+Profit per Unit = DIVIDE ( [Net Profit], [Units] )
+Fee % of Sales = DIVIDE ( [Amazon Fees], [Gross Sales] )
+Return Rate = DIVIDE ( SUM ( 'Daily SKU PnL'[returned_units] ), [Units] )
+Average Selling Price = DIVIDE ( [Gross Sales], [Units] )
+
+// ---------- Time intelligence ----------
+// Rolling windows anchored on the last date with data (not TODAY) so the report works on any snapshot
+Last Data Date = CALCULATE ( MAX ( 'Daily SKU PnL'[date] ), ALL ( 'Daily SKU PnL' ) )
+Sales L30 =
+    VAR _end = [Last Data Date]
+    RETURN CALCULATE ( [Gross Sales], DATESBETWEEN ( 'Date'[date_key], _end - 29, _end ) )
+Sales Prior 30 =
+    VAR _end = [Last Data Date] - 30
+    RETURN CALCULATE ( [Gross Sales], DATESBETWEEN ( 'Date'[date_key], _end - 29, _end ) )
+Sales Δ % L30 = DIVIDE ( [Sales L30] - [Sales Prior 30], [Sales Prior 30] )
+Net Profit L30 =
+    VAR _end = [Last Data Date]
+    RETURN CALCULATE ( [Net Profit], DATESBETWEEN ( 'Date'[date_key], _end - 29, _end ) )
+Net Profit Prior 30 =
+    VAR _end = [Last Data Date] - 30
+    RETURN CALCULATE ( [Net Profit], DATESBETWEEN ( 'Date'[date_key], _end - 29, _end ) )
+Net Profit Δ % L30 = DIVIDE ( [Net Profit L30] - [Net Profit Prior 30], ABS ( [Net Profit Prior 30] ) )
+Sales MTD = TOTALMTD ( [Gross Sales], 'Date'[date_key] )
+Sales WoW % =
+    VAR _cur = CALCULATE ( [Gross Sales], DATESINPERIOD ( 'Date'[date_key], [Last Data Date], -7, DAY ) )
+    VAR _prev = CALCULATE ( [Gross Sales], DATESINPERIOD ( 'Date'[date_key], [Last Data Date] - 7, -7, DAY ) )
+    RETURN DIVIDE ( _cur - _prev, _prev )
+
+// ---------- Advertising ----------
+Ad Sales = SUM ( 'Daily SKU PnL'[ad_sales] )
+Ad Clicks = SUM ( 'Daily SKU PnL'[ad_clicks] )
+Ad Impressions = SUM ( 'Daily SKU PnL'[ad_impressions] )
+Ad Orders = SUM ( 'Daily SKU PnL'[ad_orders] )
+ACOS = DIVIDE ( [Ad Spend], [Ad Sales] )
+ROAS = DIVIDE ( [Ad Sales], [Ad Spend] )
+TACOS = DIVIDE ( [Ad Spend], [Gross Sales] )
+CPC = DIVIDE ( [Ad Spend], [Ad Clicks] )
+CTR = DIVIDE ( [Ad Clicks], [Ad Impressions] )
+Ad CVR = DIVIDE ( [Ad Orders], [Ad Clicks] )
+Organic Sales Share = 1 - DIVIDE ( [Ad Sales], [Gross Sales] )
+Break-even ACOS = DIVIDE ( [Contribution], [Net Sales] )
+ACOS vs Break-even = [ACOS] - [Break-even ACOS]
+ACOS Status = IF ( [ACOS] > [Break-even ACOS], "Above break-even", "Profitable" )
+Suggested Bid Change % =
+    IF ( [ACOS] > [Break-even ACOS], MAX ( -0.40, DIVIDE ( [Break-even ACOS], [ACOS] ) - 1 ), 0 )
+Wasted Spend =
+    CALCULATE ( SUM ( 'Search Terms'[spend] ), 'Search Terms'[is_wasted_spend] = 1 )
+Negative Keyword Candidates =
+    CALCULATE ( DISTINCTCOUNT ( 'Search Terms'[customer_search_term] ),
+        'Search Terms'[recommendation] = "Add as negative exact" )
+
+// ---------- Inventory & Forecast ----------
+On Hand Units = SUM ( 'Inventory Health'[fulfillable_units] )
+Inbound Units = SUM ( 'Inventory Health'[inbound_units] )
+Avg Daily Units L30 = SUM ( 'Inventory Health'[avg_daily_units_l30] )
+Days of Cover = DIVIDE ( [On Hand Units], [Avg Daily Units L30] )
+Stock Status = SELECTEDVALUE ( 'Inventory Health'[stock_status], "Multiple" )
+Forecast Units 7d = SUM ( 'Forecast Summary'[units_7d] )
+Forecast Units 30d = SUM ( 'Forecast Summary'[units_30d] )
+Forecast Units 90d = SUM ( 'Forecast Summary'[units_90d] )
+Forecast Sales 30d = SUM ( 'Forecast Summary'[revenue_30d] )
+Forecast Profit 30d = SUM ( 'Forecast Summary'[net_profit_30d] )
+Forecast Ad Spend 30d = SUM ( 'Forecast Summary'[ad_spend_30d] )
+Recommended Reorder Units = SUM ( 'Forecast Summary'[recommended_reorder_units] )
+Forecast WAPE = AVERAGE ( 'Forecast Summary'[backtest_wape] )
+// Actual + forecast on one line: use 'Forecast Daily'[units_forecast] for dates after [Last Data Date]
+Units Actual or Forecast =
+    VAR _d = MAX ( 'Date'[date_key] )
+    RETURN IF ( _d <= [Last Data Date], [Units], SUM ( 'Forecast Daily'[units_forecast] ) )
+
+// ---------- AI Analyst ----------
+Red Alerts = CALCULATE ( COUNTROWS ( 'AI Alerts' ), 'AI Alerts'[severity] = "RED" )
+Yellow Alerts = CALCULATE ( COUNTROWS ( 'AI Alerts' ), 'AI Alerts'[severity] = "YELLOW" )
+Green Alerts = CALCULATE ( COUNTROWS ( 'AI Alerts' ), 'AI Alerts'[severity] = "GREEN" )
+Profit at Stake (Red) =
+    CALCULATE ( SUMX ( 'AI Alerts', ABS ( 'AI Alerts'[est_monthly_impact_usd] ) ), 'AI Alerts'[severity] = "RED" )
+Severity Colour =
+    SWITCH ( SELECTEDVALUE ( 'AI Alerts'[severity] ),
+        "RED", "#dc3c3d", "YELLOW", "#fbb315", "GREEN", "#0aac23", "#c9c9c9" )
+Profit Bar Colour = IF ( [Net Profit] < 0, "#ec4647", "#257de0" )

@@ -1,0 +1,11 @@
+client_id,sku,title_length,bullet_count,description_length,image_count,has_video,has_aplus,star_rating,review_count,keyword_coverage,listing_score
+client_a,NP-CB-3PC,122,5,1600,8,1,1,4.7,3120,1.0,100.0
+client_a,NP-BM-2PK,73,5,1600,6,0,1,4.5,1840,1.0,89.0
+client_a,NP-GP-SS,91,5,1600,7,0,1,4.6,2210,0.9144118110649924,92.0
+client_a,NP-FS-10,113,5,1600,9,1,1,4.6,4050,1.0,98.8
+client_a,NP-WB-32,95,5,1600,7,0,1,4.1,1675,1.0,87.5
+client_a,NP-PK-1L,95,5,1600,8,1,1,4.7,860,1.0,99.3
+client_a,NP-HK-01,65,4,650,5,0,0,4.3,410,0.7779349363507779,61.8
+client_a,NP-KS-01,25,3,180,3,0,0,4.2,290,0.697409019823323,42.2
+client_a,NP-SR-24,84,5,1600,7,0,1,4.5,980,0.9159020119538682,90.7
+client_a,NP-US-12,96,5,1600,8,0,1,4.6,1530,1.0,93.8

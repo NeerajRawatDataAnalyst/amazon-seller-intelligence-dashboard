@@ -1,0 +1,750 @@
+client_id,sku,campaign_id,keyword_text,match_type,customer_search_term,impressions,clicks,spend,ad_orders,ad_sales,campaign_name,acos,cvr,breakeven_acos,is_wasted_spend,recommendation
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,baking mat,4966,26,13.91,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,180,6,3.24,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,cookie sheet,5238,28,16.05,1,12.99,SP | BM-2PK | Auto,1.2356,0.0357,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,450,15,8.54,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,macaron mat,2019,10,5.56,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Monitor
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,non stick baking sheet liner,1844,11,6.0,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Monitor
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,540,18,9.7,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,silicone baking mat,15972,80,45.07,7,90.93,SP | BM-2PK | Auto,0.4957,0.0875,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,baking mat,7712,38,22.05,2,25.98,SP | BM-2PK | Auto,0.8487,0.0526,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,420,14,7.88,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,cookie sheet,3821,19,11.05,1,12.99,SP | BM-2PK | Auto,0.8507,0.0526,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,600,20,11.79,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,macaron mat,1159,6,3.5,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,non stick baking sheet liner,1738,8,4.86,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,1170,39,22.43,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,silicone baking mat,12849,66,38.4,8,103.92,SP | BM-2PK | Auto,0.3695,0.1212,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,baking mat,5343,27,14.82,2,25.98,SP | BM-2PK | Auto,0.5704,0.0741,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,150,5,2.36,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,cookie sheet,5408,27,14.8,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,270,9,4.83,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,macaron mat,668,4,2.25,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,non stick baking sheet liner,1367,7,3.73,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,630,21,10.54,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,silicone baking mat,12086,60,32.83,4,51.96,SP | BM-2PK | Auto,0.6318,0.0667,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,baking mat,5402,26,14.72,3,38.97,SP | BM-2PK | Auto,0.3777,0.1154,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,270,9,5.21,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,cookie sheet,3388,18,9.86,1,12.99,SP | BM-2PK | Auto,0.759,0.0556,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,420,14,7.86,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,macaron mat,1445,8,3.91,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,non stick baking sheet liner,1072,6,3.48,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,840,28,16.14,0,0.0,SP | BM-2PK | Auto,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100004,complements,TARGETING_EXPRESSION_PREDEFINED,silicone baking mat,10824,58,31.92,6,77.94,SP | BM-2PK | Auto,0.4095,0.1034,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100005,silicone baking mat,EXACT,baking sheet pan,120,4,3.26,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100005,silicone baking mat,EXACT,herb garden kit,360,12,10.69,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100005,silicone baking mat,EXACT,plastic food containers,660,22,19.71,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100005,silicone baking mat,EXACT,silicone baking mat,179055,964,864.75,157,2039.43,SP | BM-2PK | Exact,0.424,0.1629,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100005,baking mat,EXACT,baking mat,193081,996,912.74,165,2143.35,SP | BM-2PK | Exact,0.4258,0.1657,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100005,baking mat,EXACT,baking sheet pan,120,4,3.66,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100005,baking mat,EXACT,herb garden kit,270,9,8.63,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100005,baking mat,EXACT,plastic food containers,510,17,14.39,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100005,cookie sheet,EXACT,baking sheet pan,90,3,2.8,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100005,cookie sheet,EXACT,cookie sheet,175767,918,805.16,7,90.93,SP | BM-2PK | Exact,8.8547,0.0076,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100005,cookie sheet,EXACT,herb garden kit,390,13,10.68,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100005,cookie sheet,EXACT,plastic food containers,570,19,17.31,0,0.0,SP | BM-2PK | Exact,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,baking mat,17929,94,63.44,9,116.91,SP | BM-2PK | Broad,0.5426,0.0957,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,baking sheet pan,480,16,11.57,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,cookie sheet,13056,70,47.12,2,25.98,SP | BM-2PK | Broad,1.8137,0.0286,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,herb garden kit,990,33,22.1,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,macaron mat,3022,17,11.79,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,non stick baking sheet liner,5399,28,19.16,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,plastic food containers,1530,51,33.1,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,silicone baking mat,BROAD,silicone baking mat,35104,193,129.93,15,194.85,SP | BM-2PK | Broad,0.6668,0.0777,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,baking mat,BROAD,baking mat,15707,85,59.44,10,129.9,SP | BM-2PK | Broad,0.4576,0.1176,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,baking mat,BROAD,baking sheet pan,240,8,5.56,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,0,Monitor
+client_a,NP-BM-2PK,100006,baking mat,BROAD,cookie sheet,15741,80,54.38,1,12.99,SP | BM-2PK | Broad,4.1863,0.0125,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,baking mat,BROAD,herb garden kit,900,30,21.41,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,baking mat,BROAD,macaron mat,3609,19,13.1,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,baking mat,BROAD,non stick baking sheet liner,3458,18,11.82,2,25.98,SP | BM-2PK | Broad,0.455,0.1111,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,baking mat,BROAD,plastic food containers,1830,61,42.29,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,baking mat,BROAD,silicone baking mat,34095,175,118.09,14,181.86,SP | BM-2PK | Broad,0.6493,0.08,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,baking mat,17281,91,60.22,3,38.97,SP | BM-2PK | Broad,1.5453,0.033,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,baking sheet pan,360,12,8.06,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,cookie sheet,12150,64,43.54,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,herb garden kit,1260,42,27.9,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,macaron mat,2611,13,8.61,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,non stick baking sheet liner,3556,19,12.35,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,plastic food containers,1920,64,42.2,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,cookie sheet,BROAD,silicone baking mat,37339,192,131.68,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,baking mat,16184,83,56.31,7,90.93,SP | BM-2PK | Broad,0.6193,0.0843,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,baking sheet pan,450,15,9.81,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,cookie sheet,12983,69,46.59,5,64.95,SP | BM-2PK | Broad,0.7173,0.0725,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,herb garden kit,1020,34,22.75,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,macaron mat,2886,15,10.43,2,25.98,SP | BM-2PK | Broad,0.4015,0.1333,0.1072,0,Lower bid / negative phrase
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,non stick baking sheet liner,3261,17,11.91,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,plastic food containers,1260,42,27.97,0,0.0,SP | BM-2PK | Broad,,0.0,0.1072,1,Add as negative exact
+client_a,NP-BM-2PK,100006,non stick baking sheet liner,BROAD,silicone baking mat,40496,214,143.55,15,194.85,SP | BM-2PK | Broad,0.7367,0.0701,0.1072,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,7264,38,30.71,2,73.98,SP | CB-3PC | Auto,0.4151,0.0526,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,5478,27,22.27,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,chopping board,1922,10,7.23,2,73.98,SP | CB-3PC | Auto,0.0977,0.2,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,5339,27,21.97,1,36.99,SP | CB-3PC | Auto,0.5939,0.037,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,7833,41,33.14,1,36.99,SP | CB-3PC | Auto,0.8959,0.0244,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,150,5,4.28,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,270,9,7.42,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,120,4,3.29,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,3604,18,13.99,1,36.99,SP | CB-3PC | Auto,0.3782,0.0556,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,6345,34,28.1,2,73.98,SP | CB-3PC | Auto,0.3798,0.0588,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,3916,20,15.9,1,36.99,SP | CB-3PC | Auto,0.4298,0.05,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,chopping board,1618,8,6.27,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,5715,29,23.62,3,110.97,SP | CB-3PC | Auto,0.2129,0.1034,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,3836,20,17.9,2,73.98,SP | CB-3PC | Auto,0.242,0.1,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,360,12,9.79,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,570,19,15.62,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,90,3,1.87,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,2570,14,11.74,4,147.96,SP | CB-3PC | Auto,0.0793,0.2857,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,4778,25,19.84,1,36.99,SP | CB-3PC | Auto,0.5364,0.04,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,3928,23,18.77,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,chopping board,1450,8,6.43,1,36.99,SP | CB-3PC | Auto,0.1738,0.125,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting board set,3639,22,18.48,2,73.98,SP | CB-3PC | Auto,0.2498,0.0909,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,6998,37,30.73,3,110.97,SP | CB-3PC | Auto,0.2769,0.0811,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,90,3,2.4,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,180,6,5.17,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,60,2,1.81,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,2479,13,10.73,3,110.97,SP | CB-3PC | Auto,0.0967,0.2308,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,4974,25,20.08,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,4930,26,20.07,2,73.98,SP | CB-3PC | Auto,0.2713,0.0769,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,chopping board,1519,8,6.99,2,73.98,SP | CB-3PC | Auto,0.0945,0.25,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,cutting board set,5034,26,21.19,1,36.99,SP | CB-3PC | Auto,0.5729,0.0385,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,4552,25,20.1,2,73.98,SP | CB-3PC | Auto,0.2717,0.08,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,180,6,4.6,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,510,17,13.56,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,90,3,2.18,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100001,complements,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,3319,18,14.53,0,0.0,SP | CB-3PC | Auto,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100002,cutting boards for kitchen,EXACT,cutting boards for kitchen,157362,848,1128.84,138,5104.62,SP | CB-3PC | Exact,0.2211,0.1627,0.3636,0,Monitor
+client_a,NP-CB-3PC,100002,cutting boards for kitchen,EXACT,electric knife sharpener,270,9,12.55,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100002,cutting boards for kitchen,EXACT,plastic cutting board,330,11,14.58,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,1,Monitor
+client_a,NP-CB-3PC,100002,cutting boards for kitchen,EXACT,plastic food containers,90,3,3.8,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100002,bamboo cutting board,EXACT,bamboo cutting board,159996,856,1112.15,170,6288.3,SP | CB-3PC | Exact,0.1769,0.1986,0.3636,0,Monitor
+client_a,NP-CB-3PC,100002,bamboo cutting board,EXACT,electric knife sharpener,210,7,8.02,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100002,bamboo cutting board,EXACT,plastic cutting board,450,15,20.65,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100002,bamboo cutting board,EXACT,plastic food containers,60,2,2.71,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100002,charcuterie board,EXACT,charcuterie board,157362,842,1108.26,18,665.82,SP | CB-3PC | Exact,1.6645,0.0214,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100002,charcuterie board,EXACT,electric knife sharpener,330,11,14.72,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,1,Monitor
+client_a,NP-CB-3PC,100002,charcuterie board,EXACT,plastic cutting board,330,11,14.89,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,1,Monitor
+client_a,NP-CB-3PC,100002,charcuterie board,EXACT,plastic food containers,30,1,0.97,0,0.0,SP | CB-3PC | Exact,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,bamboo cutting board,15782,86,84.78,8,295.92,SP | CB-3PC | Broad,0.2865,0.093,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,charcuterie board,12935,64,62.56,6,221.94,SP | CB-3PC | Broad,0.2819,0.0938,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,chopping board,4517,24,23.07,2,73.98,SP | CB-3PC | Broad,0.3118,0.0833,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,cutting board set,11256,58,57.01,10,369.9,SP | CB-3PC | Broad,0.1541,0.1724,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,cutting boards for kitchen,16121,82,78.96,6,221.94,SP | CB-3PC | Broad,0.3558,0.0732,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,electric knife sharpener,270,9,8.67,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,plastic cutting board,450,15,14.88,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,plastic food containers,300,10,9.58,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Monitor
+client_a,NP-CB-3PC,100003,cutting boards for kitchen,BROAD,wood cutting board,10731,57,57.98,6,221.94,SP | CB-3PC | Broad,0.2612,0.1053,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,bamboo cutting board,13766,74,71.54,8,295.92,SP | CB-3PC | Broad,0.2418,0.1081,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,charcuterie board,13959,71,68.48,3,110.97,SP | CB-3PC | Broad,0.6171,0.0423,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,chopping board,2524,13,12.79,2,73.98,SP | CB-3PC | Broad,0.1729,0.1538,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,cutting board set,11447,59,58.31,2,73.98,SP | CB-3PC | Broad,0.7882,0.0339,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,cutting boards for kitchen,14962,80,76.92,10,369.9,SP | CB-3PC | Broad,0.2079,0.125,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,electric knife sharpener,240,8,8.3,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,plastic cutting board,960,32,31.12,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,plastic food containers,90,3,3.06,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,bamboo cutting board,BROAD,wood cutting board,7773,45,42.86,5,184.95,SP | CB-3PC | Broad,0.2317,0.1111,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,bamboo cutting board,14739,79,75.99,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,charcuterie board,11568,58,58.49,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,chopping board,4571,24,24.72,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,cutting board set,10428,53,52.85,2,73.98,SP | CB-3PC | Broad,0.7144,0.0377,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,cutting boards for kitchen,19079,102,97.86,4,147.96,SP | CB-3PC | Broad,0.6614,0.0392,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,electric knife sharpener,420,14,13.08,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,plastic cutting board,570,19,19.01,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,plastic food containers,90,3,2.8,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,charcuterie board,BROAD,wood cutting board,8892,46,44.71,1,36.99,SP | CB-3PC | Broad,1.2087,0.0217,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,bamboo cutting board,18700,97,100.19,8,295.92,SP | CB-3PC | Broad,0.3386,0.0825,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,charcuterie board,14528,74,72.25,3,110.97,SP | CB-3PC | Broad,0.6511,0.0405,0.3636,0,Lower bid / negative phrase
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,chopping board,3020,16,16.22,3,110.97,SP | CB-3PC | Broad,0.1462,0.1875,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,cutting board set,12713,69,69.67,11,406.89,SP | CB-3PC | Broad,0.1712,0.1594,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,cutting boards for kitchen,15266,85,84.75,8,295.92,SP | CB-3PC | Broad,0.2864,0.0941,0.3636,0,Harvest to exact campaign
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,electric knife sharpener,120,4,3.81,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,plastic cutting board,660,22,22.13,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,1,Add as negative exact
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,plastic food containers,240,8,7.48,0,0.0,SP | CB-3PC | Broad,,0.0,0.3636,0,Monitor
+client_a,NP-CB-3PC,100003,cutting board set,BROAD,wood cutting board,12455,63,65.76,5,184.95,SP | CB-3PC | Broad,0.3556,0.0794,0.3636,0,Monitor
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,food storage containers,9518,51,45.49,2,79.98,SP | FS-10 | Auto,0.5688,0.0392,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,glass containers with lids,3142,17,15.02,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,glass food storage containers,7995,41,35.81,2,79.98,SP | FS-10 | Auto,0.4477,0.0488,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,270,9,8.55,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,meal prep containers,8518,43,39.19,6,239.94,SP | FS-10 | Auto,0.1633,0.1395,0.2728,0,Harvest to exact campaign
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,180,6,5.63,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,pyrex containers,1867,9,7.86,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,60,2,1.57,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,food storage containers,8859,46,39.59,3,119.97,SP | FS-10 | Auto,0.33,0.0652,0.2728,0,Monitor
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,glass containers with lids,3234,16,13.77,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,glass food storage containers,4000,21,17.27,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,420,14,11.18,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,meal prep containers,6231,31,27.19,4,159.96,SP | FS-10 | Auto,0.17,0.129,0.2728,0,Harvest to exact campaign
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,420,14,11.87,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,pyrex containers,1276,6,4.86,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,120,4,2.86,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,food storage containers,10323,54,47.36,5,199.95,SP | FS-10 | Auto,0.2369,0.0926,0.2728,0,Monitor
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,glass containers with lids,2923,15,13.23,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,glass food storage containers,4167,22,19.11,2,79.98,SP | FS-10 | Auto,0.2389,0.0909,0.2728,0,Monitor
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,210,7,5.82,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,meal prep containers,4851,27,23.36,3,119.97,SP | FS-10 | Auto,0.1947,0.1111,0.2728,0,Harvest to exact campaign
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,60,2,1.84,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,pyrex containers,492,3,2.98,1,39.99,SP | FS-10 | Auto,0.0745,0.3333,0.2728,0,Monitor
+client_a,NP-FS-10,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,60,2,1.96,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,food storage containers,7771,39,35.28,2,79.98,SP | FS-10 | Auto,0.4411,0.0513,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,glass containers with lids,2778,14,12.09,1,39.99,SP | FS-10 | Auto,0.3023,0.0714,0.2728,0,Monitor
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,glass food storage containers,4261,24,20.73,2,79.98,SP | FS-10 | Auto,0.2592,0.0833,0.2728,0,Monitor
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,360,12,9.52,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,meal prep containers,6895,36,31.53,5,199.95,SP | FS-10 | Auto,0.1577,0.1389,0.2728,0,Harvest to exact campaign
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,240,8,6.48,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,pyrex containers,604,3,2.65,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100010,complements,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,150,5,4.23,0,0.0,SP | FS-10 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100011,food storage containers,EXACT,food storage containers,147931,768,1092.13,104,4158.96,SP | FS-10 | Exact,0.2626,0.1354,0.2728,0,Monitor
+client_a,NP-FS-10,100011,food storage containers,EXACT,herb garden kit,270,9,12.3,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100011,food storage containers,EXACT,plastic food containers,210,7,9.46,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100011,food storage containers,EXACT,wooden spoons,210,7,10.56,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100011,meal prep containers,EXACT,herb garden kit,510,17,24.86,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100011,meal prep containers,EXACT,meal prep containers,137179,769,1106.83,86,3439.14,SP | FS-10 | Exact,0.3218,0.1118,0.2728,0,Monitor
+client_a,NP-FS-10,100011,meal prep containers,EXACT,plastic food containers,240,8,11.57,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100011,meal prep containers,EXACT,wooden spoons,60,2,2.99,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100011,glass food storage containers,EXACT,glass food storage containers,148108,793,1113.09,120,4798.8,SP | FS-10 | Exact,0.232,0.1513,0.2728,0,Monitor
+client_a,NP-FS-10,100011,glass food storage containers,EXACT,herb garden kit,450,15,21.19,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100011,glass food storage containers,EXACT,plastic food containers,240,8,12.07,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100011,glass food storage containers,EXACT,wooden spoons,90,3,4.58,0,0.0,SP | FS-10 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100012,food storage containers,BROAD,food storage containers,22469,113,122.51,10,399.9,SP | FS-10 | Broad,0.3064,0.0885,0.2728,0,Monitor
+client_a,NP-FS-10,100012,food storage containers,BROAD,glass containers with lids,9713,51,53.43,2,79.98,SP | FS-10 | Broad,0.668,0.0392,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100012,food storage containers,BROAD,glass food storage containers,13468,71,78.59,4,159.96,SP | FS-10 | Broad,0.4913,0.0563,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100012,food storage containers,BROAD,herb garden kit,570,19,21.2,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100012,food storage containers,BROAD,meal prep containers,18181,101,110.45,7,279.93,SP | FS-10 | Broad,0.3946,0.0693,0.2728,0,Monitor
+client_a,NP-FS-10,100012,food storage containers,BROAD,plastic food containers,390,13,13.94,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100012,food storage containers,BROAD,pyrex containers,4394,23,25.47,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100012,food storage containers,BROAD,wooden spoons,180,6,6.23,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100012,meal prep containers,BROAD,food storage containers,22791,120,126.3,7,279.93,SP | FS-10 | Broad,0.4512,0.0583,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100012,meal prep containers,BROAD,glass containers with lids,6845,37,38.29,3,119.97,SP | FS-10 | Broad,0.3192,0.0811,0.2728,0,Monitor
+client_a,NP-FS-10,100012,meal prep containers,BROAD,glass food storage containers,14216,79,81.32,8,319.92,SP | FS-10 | Broad,0.2542,0.1013,0.2728,0,Monitor
+client_a,NP-FS-10,100012,meal prep containers,BROAD,herb garden kit,720,24,24.47,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100012,meal prep containers,BROAD,meal prep containers,16874,89,94.97,6,239.94,SP | FS-10 | Broad,0.3958,0.0674,0.2728,0,Monitor
+client_a,NP-FS-10,100012,meal prep containers,BROAD,plastic food containers,330,11,12.29,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Monitor
+client_a,NP-FS-10,100012,meal prep containers,BROAD,pyrex containers,4641,24,23.78,2,79.98,SP | FS-10 | Broad,0.2973,0.0833,0.2728,0,Monitor
+client_a,NP-FS-10,100012,meal prep containers,BROAD,wooden spoons,120,4,4.55,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,food storage containers,23129,122,131.7,15,599.85,SP | FS-10 | Broad,0.2196,0.123,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,glass containers with lids,7976,39,40.62,1,39.99,SP | FS-10 | Broad,1.0158,0.0256,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,glass food storage containers,14748,74,79.32,9,359.91,SP | FS-10 | Broad,0.2204,0.1216,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,herb garden kit,510,17,19.42,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,meal prep containers,18141,94,99.03,16,639.84,SP | FS-10 | Broad,0.1548,0.1702,0.2728,0,Harvest to exact campaign
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,plastic food containers,210,7,6.97,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,pyrex containers,5162,26,27.35,1,39.99,SP | FS-10 | Broad,0.6839,0.0385,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100012,glass food storage containers,BROAD,wooden spoons,240,8,8.15,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,food storage containers,21573,117,127.73,14,559.86,SP | FS-10 | Broad,0.2281,0.1197,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,glass containers with lids,6871,38,40.73,1,39.99,SP | FS-10 | Broad,1.0185,0.0263,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,glass food storage containers,14092,71,78.37,3,119.97,SP | FS-10 | Broad,0.6532,0.0423,0.2728,0,Lower bid / negative phrase
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,herb garden kit,870,29,31.7,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,meal prep containers,18296,96,103.03,9,359.91,SP | FS-10 | Broad,0.2863,0.0938,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,plastic food containers,150,5,5.46,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,pyrex containers,3277,19,20.71,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-FS-10,100012,glass containers with lids,BROAD,wooden spoons,90,3,3.77,0,0.0,SP | FS-10 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,150,5,3.2,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,electric kettle,150,5,3.15,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic crusher,684,3,1.52,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic mincer,3215,17,9.04,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,1,Add as negative exact
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic peeler,555,3,2.09,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic powder,30,1,0.54,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic press,8519,45,27.85,3,59.97,SP | GP-SS | Auto,0.4644,0.0667,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic rocker,319,2,1.19,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,210,7,3.68,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,electric kettle,420,14,7.72,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,1,Add as negative exact
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic crusher,1006,6,3.25,1,19.99,SP | GP-SS | Auto,0.1626,0.1667,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic mincer,3341,17,9.71,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,1,Add as negative exact
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic peeler,1254,6,3.4,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic powder,120,4,2.04,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic press,10358,56,33.54,4,79.96,SP | GP-SS | Auto,0.4195,0.0714,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic rocker,403,2,1.37,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,30,1,0.66,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,electric kettle,150,5,2.87,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic crusher,727,4,2.24,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic mincer,2462,13,7.88,3,59.97,SP | GP-SS | Auto,0.1314,0.2308,0.3712,0,Harvest to exact campaign
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic peeler,599,4,2.43,1,19.99,SP | GP-SS | Auto,0.1216,0.25,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic powder,90,3,2.01,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic press,11296,59,33.37,3,59.97,SP | GP-SS | Auto,0.5564,0.0508,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic rocker,418,2,0.97,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,240,8,4.81,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,electric kettle,240,8,3.94,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,garlic crusher,1058,6,3.64,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,garlic mincer,2377,14,9.49,2,39.98,SP | GP-SS | Auto,0.2374,0.1429,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,garlic peeler,773,4,2.32,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,garlic powder,150,5,3.15,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,garlic press,6039,35,20.59,3,59.97,SP | GP-SS | Auto,0.3433,0.0857,0.3712,0,Monitor
+client_a,NP-GP-SS,100007,complements,TARGETING_EXPRESSION_PREDEFINED,garlic rocker,460,3,1.76,0,0.0,SP | GP-SS | Auto,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic press,EXACT,baking sheet pan,150,5,4.73,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic press,EXACT,electric kettle,270,9,8.56,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic press,EXACT,garlic powder,30,1,1.22,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic press,EXACT,garlic press,80478,442,408.97,54,1079.46,SP | GP-SS | Exact,0.3789,0.1222,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic mincer,EXACT,baking sheet pan,150,5,5.04,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic mincer,EXACT,electric kettle,60,2,1.9,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic mincer,EXACT,garlic mincer,93474,497,475.44,60,1199.4,SP | GP-SS | Exact,0.3964,0.1207,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic mincer,EXACT,garlic powder,30,1,1.28,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic crusher,EXACT,baking sheet pan,120,4,3.97,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic crusher,EXACT,electric kettle,210,7,5.98,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic crusher,EXACT,garlic crusher,92162,493,464.61,55,1099.45,SP | GP-SS | Exact,0.4226,0.1116,0.3712,0,Monitor
+client_a,NP-GP-SS,100008,garlic crusher,EXACT,garlic powder,90,3,2.77,0,0.0,SP | GP-SS | Exact,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic press,BROAD,baking sheet pan,210,7,4.87,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic press,BROAD,electric kettle,330,11,7.37,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Monitor
+client_a,NP-GP-SS,100009,garlic press,BROAD,garlic crusher,2613,14,9.97,4,79.96,SP | GP-SS | Broad,0.1247,0.2857,0.3712,0,Harvest to exact campaign
+client_a,NP-GP-SS,100009,garlic press,BROAD,garlic mincer,8669,45,32.09,5,99.95,SP | GP-SS | Broad,0.3211,0.1111,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic press,BROAD,garlic peeler,2301,10,6.8,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Monitor
+client_a,NP-GP-SS,100009,garlic press,BROAD,garlic powder,120,4,2.77,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic press,BROAD,garlic press,27354,149,103.59,13,259.87,SP | GP-SS | Broad,0.3986,0.0872,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic press,BROAD,garlic rocker,613,4,3.2,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,baking sheet pan,150,5,3.61,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,electric kettle,300,10,7.12,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Monitor
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,garlic crusher,2190,11,8.15,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Monitor
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,garlic mincer,7304,38,28.05,5,99.95,SP | GP-SS | Broad,0.2806,0.1316,0.3712,0,Harvest to exact campaign
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,garlic peeler,2904,15,11.09,1,19.99,SP | GP-SS | Broad,0.5548,0.0667,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,garlic powder,60,2,1.36,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,garlic press,28603,155,108.67,8,159.92,SP | GP-SS | Broad,0.6795,0.0516,0.3712,0,Lower bid / negative phrase
+client_a,NP-GP-SS,100009,garlic mincer,BROAD,garlic rocker,1175,7,5.21,3,59.97,SP | GP-SS | Broad,0.0869,0.4286,0.3712,0,Harvest to exact campaign
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,baking sheet pan,270,9,6.01,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,electric kettle,300,10,6.45,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Monitor
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,garlic crusher,2980,15,10.82,3,59.97,SP | GP-SS | Broad,0.1804,0.2,0.3712,0,Harvest to exact campaign
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,garlic mincer,6402,36,25.53,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Add as negative exact
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,garlic peeler,875,5,4.31,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,garlic powder,180,6,4.43,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,garlic press,29206,146,104.53,10,199.9,SP | GP-SS | Broad,0.5229,0.0685,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic crusher,BROAD,garlic rocker,949,6,4.13,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,baking sheet pan,330,11,6.93,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Monitor
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,electric kettle,360,12,8.46,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Add as negative exact
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,garlic crusher,2413,12,8.74,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,1,Add as negative exact
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,garlic mincer,6662,38,27.53,2,39.98,SP | GP-SS | Broad,0.6886,0.0526,0.3712,0,Lower bid / negative phrase
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,garlic peeler,1538,8,5.08,1,19.99,SP | GP-SS | Broad,0.2541,0.125,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,garlic powder,120,4,2.89,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,garlic press,29865,159,108.91,4,79.96,SP | GP-SS | Broad,1.3621,0.0252,0.3712,0,Lower bid / negative phrase
+client_a,NP-GP-SS,100009,garlic peeler,BROAD,garlic rocker,1207,6,4.33,0,0.0,SP | GP-SS | Broad,,0.0,0.3712,0,Monitor
+client_a,NP-HK-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,asparagus keeper,534,3,1.88,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,cilantro keeper,147,1,0.61,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,herb keeper,1742,9,5.28,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,herb saver,1027,6,3.41,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,produce saver,662,4,1.98,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,asparagus keeper,251,1,0.74,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,cilantro keeper,213,1,0.66,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic powder,180,6,3.69,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,herb keeper,445,3,1.76,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,herb saver,229,1,0.59,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,produce saver,388,2,1.24,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,60,2,1.18,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,asparagus keeper,195,1,0.67,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,cilantro keeper,394,2,1.38,2,43.98,SP | HK-01 | Auto,0.0314,1.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic powder,30,1,0.69,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,herb keeper,2570,13,8.09,2,43.98,SP | HK-01 | Auto,0.1839,0.1538,0.1779,0,Monitor
+client_a,NP-HK-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,herb saver,1062,6,3.69,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,produce saver,2304,13,8.15,1,21.99,SP | HK-01 | Auto,0.3706,0.0769,0.1779,0,Monitor
+client_a,NP-HK-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,asparagus keeper,644,3,1.87,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,cilantro keeper,388,2,1.5,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,herb keeper,1732,10,6.44,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,1,Monitor
+client_a,NP-HK-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,herb saver,1244,7,4.03,1,21.99,SP | HK-01 | Auto,0.1833,0.1429,0.1779,0,Monitor
+client_a,NP-HK-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,0.83,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,produce saver,1201,6,3.52,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,60,2,1.45,0,0.0,SP | HK-01 | Auto,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100020,produce saver,EXACT,produce saver,25733,130,128.44,2,43.98,SP | HK-01 | Exact,2.9204,0.0154,0.1779,0,Lower bid / negative phrase
+client_a,NP-HK-01,100020,herb keeper,EXACT,garlic powder,90,3,2.96,0,0.0,SP | HK-01 | Exact,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100020,herb keeper,EXACT,herb keeper,35096,192,194.79,21,461.79,SP | HK-01 | Exact,0.4218,0.1094,0.1779,0,Lower bid / negative phrase
+client_a,NP-HK-01,100020,herb keeper,EXACT,plastic cutting board,30,1,0.77,0,0.0,SP | HK-01 | Exact,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100020,herb saver,EXACT,garlic powder,90,3,3.48,0,0.0,SP | HK-01 | Exact,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100020,herb saver,EXACT,herb saver,31329,162,163.51,16,351.84,SP | HK-01 | Exact,0.4647,0.0988,0.1779,0,Lower bid / negative phrase
+client_a,NP-HK-01,100020,herb saver,EXACT,plastic cutting board,30,1,1.1,0,0.0,SP | HK-01 | Exact,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100020,herb saver,EXACT,wooden spoons,30,1,0.98,0,0.0,SP | HK-01 | Exact,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,produce saver,BROAD,asparagus keeper,626,3,2.16,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,produce saver,BROAD,cilantro keeper,1380,8,6.07,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,produce saver,BROAD,garlic powder,120,4,2.99,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,produce saver,BROAD,herb keeper,3943,23,18.74,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,1,Add as negative exact
+client_a,NP-HK-01,100021,produce saver,BROAD,herb saver,1888,10,8.32,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,1,Monitor
+client_a,NP-HK-01,100021,produce saver,BROAD,plastic cutting board,30,1,1.02,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,produce saver,BROAD,produce saver,3901,21,16.26,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,1,Add as negative exact
+client_a,NP-HK-01,100021,produce saver,BROAD,wooden spoons,120,4,3.0,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb keeper,BROAD,asparagus keeper,456,2,1.44,1,21.99,SP | HK-01 | Broad,0.0655,0.5,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb keeper,BROAD,cilantro keeper,1263,7,4.92,1,21.99,SP | HK-01 | Broad,0.2237,0.1429,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb keeper,BROAD,garlic powder,60,2,1.51,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb keeper,BROAD,herb keeper,4026,20,14.99,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,1,Add as negative exact
+client_a,NP-HK-01,100021,herb keeper,BROAD,herb saver,2510,13,9.51,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,1,Add as negative exact
+client_a,NP-HK-01,100021,herb keeper,BROAD,plastic cutting board,30,1,0.56,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb keeper,BROAD,produce saver,4418,25,17.87,1,21.99,SP | HK-01 | Broad,0.8126,0.04,0.1779,0,Lower bid / negative phrase
+client_a,NP-HK-01,100021,herb saver,BROAD,asparagus keeper,1517,8,6.26,1,21.99,SP | HK-01 | Broad,0.2847,0.125,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb saver,BROAD,cilantro keeper,1451,7,5.25,1,21.99,SP | HK-01 | Broad,0.2387,0.1429,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb saver,BROAD,garlic powder,60,2,1.61,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb saver,BROAD,herb keeper,5904,30,22.99,4,87.96,SP | HK-01 | Broad,0.2614,0.1333,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb saver,BROAD,herb saver,4125,21,15.01,4,87.96,SP | HK-01 | Broad,0.1706,0.1905,0.1779,0,Monitor
+client_a,NP-HK-01,100021,herb saver,BROAD,produce saver,3855,22,16.45,2,43.98,SP | HK-01 | Broad,0.374,0.0909,0.1779,0,Lower bid / negative phrase
+client_a,NP-HK-01,100021,herb saver,BROAD,wooden spoons,60,2,1.85,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,cilantro keeper,BROAD,asparagus keeper,820,4,3.14,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,cilantro keeper,BROAD,cilantro keeper,1808,9,6.62,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,cilantro keeper,BROAD,garlic powder,120,4,2.68,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-HK-01,100021,cilantro keeper,BROAD,herb keeper,1926,12,9.24,1,21.99,SP | HK-01 | Broad,0.4202,0.0833,0.1779,0,Monitor
+client_a,NP-HK-01,100021,cilantro keeper,BROAD,herb saver,3049,16,12.25,1,21.99,SP | HK-01 | Broad,0.5571,0.0625,0.1779,0,Lower bid / negative phrase
+client_a,NP-HK-01,100021,cilantro keeper,BROAD,produce saver,3006,16,11.88,1,21.99,SP | HK-01 | Broad,0.5402,0.0625,0.1779,0,Lower bid / negative phrase
+client_a,NP-HK-01,100021,cilantro keeper,BROAD,wooden spoons,30,1,1.0,0,0.0,SP | HK-01 | Broad,,0.0,0.1779,0,Monitor
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,3 stage knife sharpener,748,4,2.14,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,60,2,0.99,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic powder,90,3,1.42,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,kitchen knife sharpener,2248,11,5.98,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,1,Monitor
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,knife sharpener,11415,60,35.12,2,35.98,SP | KS-01 | Auto,0.9761,0.0333,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,knife sharpening tool,813,5,2.66,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,spice set,270,9,5.33,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,whetstone,1906,9,4.76,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,3 stage knife sharpener,315,2,1.09,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,120,4,2.15,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic powder,150,5,2.4,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,kitchen knife sharpener,2500,13,7.68,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,knife sharpener,10803,55,30.67,1,17.99,SP | KS-01 | Auto,1.7048,0.0182,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,knife sharpening tool,1166,5,3.22,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,spice set,360,12,6.18,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,whetstone,1691,9,5.04,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,3 stage knife sharpener,704,4,2.04,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic powder,90,3,1.53,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,kitchen knife sharpener,1212,7,4.21,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,knife sharpener,8080,43,24.5,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,knife sharpening tool,802,4,2.31,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,spice set,180,6,3.42,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,whetstone,1461,8,4.17,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,3 stage knife sharpener,329,2,1.09,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,90,3,1.96,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,garlic powder,210,7,3.86,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,kitchen knife sharpener,3155,16,9.11,1,17.99,SP | KS-01 | Auto,0.5064,0.0625,0.3423,0,Monitor
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,knife sharpener,8739,45,25.07,2,35.98,SP | KS-01 | Auto,0.6968,0.0444,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,knife sharpening tool,1385,8,4.4,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,spice set,330,11,5.93,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,1,Monitor
+client_a,NP-KS-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,whetstone,2337,13,6.96,0,0.0,SP | KS-01 | Auto,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100023,knife sharpener,EXACT,electric knife sharpener,60,2,1.68,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100023,knife sharpener,EXACT,garlic powder,210,7,5.94,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100023,knife sharpener,EXACT,knife sharpener,86753,449,410.43,36,647.64,SP | KS-01 | Exact,0.6337,0.0802,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100023,knife sharpener,EXACT,spice set,270,9,7.95,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100023,kitchen knife sharpener,EXACT,electric knife sharpener,120,4,3.35,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100023,kitchen knife sharpener,EXACT,garlic powder,180,6,4.8,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100023,kitchen knife sharpener,EXACT,kitchen knife sharpener,87405,463,410.91,34,611.66,SP | KS-01 | Exact,0.6718,0.0734,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100023,kitchen knife sharpener,EXACT,spice set,420,14,12.12,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100023,whetstone,EXACT,electric knife sharpener,30,1,0.79,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100023,whetstone,EXACT,garlic powder,90,3,2.26,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100023,whetstone,EXACT,spice set,420,14,12.91,0,0.0,SP | KS-01 | Exact,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100023,whetstone,EXACT,whetstone,90199,472,430.72,2,35.98,SP | KS-01 | Exact,11.9711,0.0042,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100024,knife sharpener,BROAD,3 stage knife sharpener,1768,9,5.89,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpener,BROAD,electric knife sharpener,180,6,4.07,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpener,BROAD,garlic powder,240,8,5.13,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpener,BROAD,kitchen knife sharpener,4888,26,17.11,2,35.98,SP | KS-01 | Broad,0.4755,0.0769,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpener,BROAD,knife sharpener,24854,141,95.63,2,35.98,SP | KS-01 | Broad,2.6579,0.0142,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100024,knife sharpener,BROAD,knife sharpening tool,1927,12,7.54,1,17.99,SP | KS-01 | Broad,0.4191,0.0833,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpener,BROAD,spice set,390,13,8.41,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,knife sharpener,BROAD,whetstone,4978,27,17.32,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,kitchen knife sharpener,BROAD,3 stage knife sharpener,2860,14,9.67,1,17.99,SP | KS-01 | Broad,0.5375,0.0714,0.3423,0,Monitor
+client_a,NP-KS-01,100024,kitchen knife sharpener,BROAD,garlic powder,210,7,4.76,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,kitchen knife sharpener,BROAD,kitchen knife sharpener,5391,29,19.48,1,17.99,SP | KS-01 | Broad,1.0828,0.0345,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100024,kitchen knife sharpener,BROAD,knife sharpener,27395,146,99.53,6,107.94,SP | KS-01 | Broad,0.9221,0.0411,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100024,kitchen knife sharpener,BROAD,knife sharpening tool,3570,19,13.13,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,kitchen knife sharpener,BROAD,spice set,330,11,7.85,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Monitor
+client_a,NP-KS-01,100024,kitchen knife sharpener,BROAD,whetstone,4616,25,17.17,2,35.98,SP | KS-01 | Broad,0.4772,0.08,0.3423,0,Monitor
+client_a,NP-KS-01,100024,whetstone,BROAD,3 stage knife sharpener,2934,15,9.94,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,whetstone,BROAD,electric knife sharpener,150,5,3.17,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,whetstone,BROAD,garlic powder,240,8,5.16,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,whetstone,BROAD,kitchen knife sharpener,6625,37,24.57,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,whetstone,BROAD,knife sharpener,25172,132,86.78,2,35.98,SP | KS-01 | Broad,2.4119,0.0152,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100024,whetstone,BROAD,knife sharpening tool,3388,19,12.4,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,whetstone,BROAD,spice set,300,10,6.67,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Monitor
+client_a,NP-KS-01,100024,whetstone,BROAD,whetstone,6911,39,26.06,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,3 stage knife sharpener,3426,19,12.82,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,electric knife sharpener,60,2,1.33,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,garlic powder,240,8,5.68,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,kitchen knife sharpener,4775,25,16.26,3,53.97,SP | KS-01 | Broad,0.3013,0.12,0.3423,0,Monitor
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,knife sharpener,20420,108,71.38,3,53.97,SP | KS-01 | Broad,1.3226,0.0278,0.3423,0,Lower bid / negative phrase
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,knife sharpening tool,2626,14,10.33,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,spice set,330,11,7.13,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Monitor
+client_a,NP-KS-01,100024,knife sharpening tool,BROAD,whetstone,8048,43,28.25,0,0.0,SP | KS-01 | Broad,,0.0,0.3423,1,Add as negative exact
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,coffee kettle,3988,21,20.44,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,180,6,6.54,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,gooseneck kettle,5733,31,30.28,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,120,4,4.22,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,30,1,1.02,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,pour over coffee maker,3039,16,15.78,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,pour over kettle,3302,19,18.61,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,tea kettle stovetop,5012,27,28.34,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,coffee kettle,3979,19,19.2,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,210,7,6.77,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,gooseneck kettle,5028,26,24.11,1,44.99,SP | PK-1L | Auto,0.5359,0.0385,0.3543,0,Lower bid / negative phrase
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,0.98,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,120,4,4.34,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,pour over coffee maker,963,6,6.02,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,pour over kettle,2539,13,12.31,1,44.99,SP | PK-1L | Auto,0.2736,0.0769,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,tea kettle stovetop,2791,15,13.88,1,44.99,SP | PK-1L | Auto,0.3085,0.0667,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,coffee kettle,2956,15,13.96,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,120,4,4.19,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,gooseneck kettle,5547,28,26.81,3,134.97,SP | PK-1L | Auto,0.1986,0.1071,0.3543,0,Harvest to exact campaign
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,1.23,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,60,2,1.96,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,pour over coffee maker,2887,15,14.74,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,pour over kettle,2152,11,11.45,1,44.99,SP | PK-1L | Auto,0.2545,0.0909,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,tea kettle stovetop,3451,18,17.06,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,coffee kettle,4099,22,22.4,1,44.99,SP | PK-1L | Auto,0.4979,0.0455,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,330,11,10.27,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Monitor
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,gooseneck kettle,3998,21,21.28,2,89.98,SP | PK-1L | Auto,0.2365,0.0952,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,0.79,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,330,11,10.98,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Monitor
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,pour over coffee maker,2392,12,11.57,2,89.98,SP | PK-1L | Auto,0.1286,0.1667,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,pour over kettle,1135,7,6.33,1,44.99,SP | PK-1L | Auto,0.1407,0.1429,0.3543,0,Monitor
+client_a,NP-PK-1L,100016,complements,TARGETING_EXPRESSION_PREDEFINED,tea kettle stovetop,2829,15,14.23,0,0.0,SP | PK-1L | Auto,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100017,gooseneck kettle,EXACT,electric knife sharpener,270,9,13.85,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,gooseneck kettle,EXACT,gooseneck kettle,101930,542,843.5,63,2834.37,SP | PK-1L | Exact,0.2976,0.1162,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,gooseneck kettle,EXACT,plastic cutting board,30,1,1.82,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,gooseneck kettle,EXACT,plastic food containers,90,3,4.81,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,tea kettle stovetop,EXACT,electric knife sharpener,180,6,10.66,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,tea kettle stovetop,EXACT,plastic cutting board,90,3,4.51,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,tea kettle stovetop,EXACT,plastic food containers,150,5,9.49,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,tea kettle stovetop,EXACT,tea kettle stovetop,103247,540,831.23,13,584.87,SP | PK-1L | Exact,1.4212,0.0241,0.3543,0,Lower bid / negative phrase
+client_a,NP-PK-1L,100017,coffee kettle,EXACT,coffee kettle,104284,531,810.86,49,2204.51,SP | PK-1L | Exact,0.3678,0.0923,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,coffee kettle,EXACT,electric knife sharpener,120,4,6.25,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,coffee kettle,EXACT,plastic cutting board,30,1,1.46,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100017,coffee kettle,EXACT,plastic food containers,90,3,4.58,0,0.0,SP | PK-1L | Exact,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,coffee kettle,7448,38,43.52,4,179.96,SP | PK-1L | Broad,0.2418,0.1053,0.3543,0,Harvest to exact campaign
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,electric knife sharpener,480,16,17.61,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,gooseneck kettle,15632,82,92.67,10,449.9,SP | PK-1L | Broad,0.206,0.122,0.3543,0,Harvest to exact campaign
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,plastic cutting board,60,2,2.09,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,plastic food containers,300,10,11.5,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Monitor
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,pour over coffee maker,5991,31,33.55,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,pour over kettle,7752,40,44.18,7,314.93,SP | PK-1L | Broad,0.1403,0.175,0.3543,0,Harvest to exact campaign
+client_a,NP-PK-1L,100018,gooseneck kettle,BROAD,tea kettle stovetop,10451,53,60.89,2,89.98,SP | PK-1L | Broad,0.6767,0.0377,0.3543,0,Lower bid / negative phrase
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,coffee kettle,8543,48,53.69,3,134.97,SP | PK-1L | Broad,0.3978,0.0625,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,electric knife sharpener,600,20,21.54,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,gooseneck kettle,14811,76,87.4,1,44.99,SP | PK-1L | Broad,1.9427,0.0132,0.3543,0,Lower bid / negative phrase
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,plastic cutting board,90,3,3.23,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,plastic food containers,210,7,7.88,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,pour over coffee maker,7224,37,42.22,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,pour over kettle,10834,58,68.53,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,tea kettle stovetop,BROAD,tea kettle stovetop,9490,52,56.96,1,44.99,SP | PK-1L | Broad,1.2661,0.0192,0.3543,0,Lower bid / negative phrase
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,coffee kettle,8915,45,51.21,2,89.98,SP | PK-1L | Broad,0.5691,0.0444,0.3543,0,Lower bid / negative phrase
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,electric knife sharpener,390,13,14.14,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,gooseneck kettle,18640,93,106.75,5,224.95,SP | PK-1L | Broad,0.4745,0.0538,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,plastic cutting board,150,5,4.96,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,plastic food containers,90,3,3.65,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,pour over coffee maker,4887,26,28.55,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,pour over kettle,8177,42,47.15,4,179.96,SP | PK-1L | Broad,0.262,0.0952,0.3543,0,Harvest to exact campaign
+client_a,NP-PK-1L,100018,coffee kettle,BROAD,tea kettle stovetop,11901,62,69.6,3,134.97,SP | PK-1L | Broad,0.5157,0.0484,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,coffee kettle,10328,55,61.54,2,89.98,SP | PK-1L | Broad,0.6839,0.0364,0.3543,0,Lower bid / negative phrase
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,electric knife sharpener,600,20,24.15,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,1,Add as negative exact
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,gooseneck kettle,13676,70,79.9,6,269.94,SP | PK-1L | Broad,0.296,0.0857,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,plastic cutting board,120,4,4.8,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,plastic food containers,150,5,5.52,0,0.0,SP | PK-1L | Broad,,0.0,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,pour over coffee maker,5084,24,27.43,2,89.98,SP | PK-1L | Broad,0.3048,0.0833,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,pour over kettle,9499,47,54.83,3,134.97,SP | PK-1L | Broad,0.4062,0.0638,0.3543,0,Monitor
+client_a,NP-PK-1L,100018,pour over kettle,BROAD,tea kettle stovetop,7840,44,50.11,5,224.95,SP | PK-1L | Broad,0.2228,0.1136,0.3543,0,Harvest to exact campaign
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,garlic powder,30,1,0.65,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,30,1,0.55,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,spice drawer organizer,873,5,3.79,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,spice jars,1180,6,4.64,1,29.99,SP | SR-24 | Auto,0.1547,0.1667,0.2728,0,Monitor
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,spice organizer,3142,17,12.15,3,89.97,SP | SR-24 | Auto,0.135,0.1765,0.2728,0,Harvest to exact campaign
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,spice rack,7230,38,28.88,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,spice rack organizer for cabinet,2157,11,7.65,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,1,Monitor
+client_a,NP-SR-24,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,30,1,0.71,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,garlic powder,420,14,10.37,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,180,6,4.18,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,spice drawer organizer,797,5,3.65,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,spice jars,1228,7,5.41,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,spice organizer,1625,9,6.18,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,spice rack,4826,25,19.27,1,29.99,SP | SR-24 | Auto,0.6425,0.04,0.2728,0,Lower bid / negative phrase
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,spice rack organizer for cabinet,2520,13,10.01,2,59.98,SP | SR-24 | Auto,0.1669,0.1538,0.2728,0,Monitor
+client_a,NP-SR-24,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,90,3,2.36,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,garlic powder,150,5,3.99,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,60,2,1.26,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,spice drawer organizer,1045,5,3.87,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,spice jars,279,2,1.44,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,spice organizer,2403,13,10.32,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,spice rack,4990,26,19.64,4,119.96,SP | SR-24 | Auto,0.1637,0.1538,0.2728,0,Harvest to exact campaign
+client_a,NP-SR-24,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,spice rack organizer for cabinet,1576,9,7.22,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,garlic powder,330,11,7.93,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,1,Monitor
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,240,8,5.96,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,spice drawer organizer,585,3,2.23,1,29.99,SP | SR-24 | Auto,0.0744,0.3333,0.2728,0,Monitor
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,spice jars,1282,7,4.87,1,29.99,SP | SR-24 | Auto,0.1624,0.1429,0.2728,0,Monitor
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,spice organizer,3333,20,14.8,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,spice rack,6649,37,28.74,4,119.96,SP | SR-24 | Auto,0.2396,0.1081,0.2728,0,Monitor
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,spice rack organizer for cabinet,1226,7,4.73,1,29.99,SP | SR-24 | Auto,0.1577,0.1429,0.2728,0,Monitor
+client_a,NP-SR-24,100025,complements,TARGETING_EXPRESSION_PREDEFINED,wooden spoons,60,2,1.62,0,0.0,SP | SR-24 | Auto,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack,EXACT,garlic powder,270,9,11.53,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack,EXACT,plastic food containers,90,3,3.51,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack,EXACT,spice rack,81864,434,515.33,52,1559.48,SP | SR-24 | Exact,0.3304,0.1198,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack,EXACT,wooden spoons,150,5,6.0,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice organizer,EXACT,garlic powder,240,8,8.41,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice organizer,EXACT,plastic food containers,210,7,8.56,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice organizer,EXACT,spice organizer,81086,435,506.69,64,1919.36,SP | SR-24 | Exact,0.264,0.1471,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice organizer,EXACT,wooden spoons,90,3,4.08,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack organizer for cabinet,EXACT,garlic powder,270,9,10.15,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack organizer for cabinet,EXACT,plastic food containers,30,1,1.26,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack organizer for cabinet,EXACT,spice rack organizer for cabinet,76188,407,490.94,52,1559.48,SP | SR-24 | Exact,0.3148,0.1278,0.2728,0,Monitor
+client_a,NP-SR-24,100026,spice rack organizer for cabinet,EXACT,wooden spoons,30,1,1.4,0,0.0,SP | SR-24 | Exact,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack,BROAD,garlic powder,240,8,7.18,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack,BROAD,plastic food containers,270,9,7.72,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack,BROAD,spice drawer organizer,2616,14,13.2,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice rack,BROAD,spice jars,2828,16,13.27,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice rack,BROAD,spice organizer,5819,30,24.88,3,89.97,SP | SR-24 | Broad,0.2765,0.1,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack,BROAD,spice rack,19319,105,91.86,9,269.91,SP | SR-24 | Broad,0.3403,0.0857,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack,BROAD,spice rack organizer for cabinet,3396,18,16.35,2,59.98,SP | SR-24 | Broad,0.2726,0.1111,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack,BROAD,wooden spoons,90,3,2.4,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice organizer,BROAD,garlic powder,420,14,12.89,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice organizer,BROAD,plastic food containers,180,6,5.98,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice organizer,BROAD,spice drawer organizer,3142,16,14.93,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice organizer,BROAD,spice jars,3619,20,17.99,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice organizer,BROAD,spice organizer,7984,42,38.81,4,119.96,SP | SR-24 | Broad,0.3235,0.0952,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice organizer,BROAD,spice rack,18228,95,87.29,10,299.9,SP | SR-24 | Broad,0.2911,0.1053,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice organizer,BROAD,spice rack organizer for cabinet,4407,23,21.1,3,89.97,SP | SR-24 | Broad,0.2345,0.1304,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice organizer,BROAD,wooden spoons,30,1,0.71,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,garlic powder,300,10,9.89,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Monitor
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,plastic food containers,180,6,5.43,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,spice drawer organizer,2416,13,11.08,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,spice jars,4293,23,19.62,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,spice organizer,6947,36,32.75,4,119.96,SP | SR-24 | Broad,0.273,0.1111,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,spice rack,21492,114,98.15,5,149.95,SP | SR-24 | Broad,0.6546,0.0439,0.2728,0,Lower bid / negative phrase
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,spice rack organizer for cabinet,4189,22,17.85,2,59.98,SP | SR-24 | Broad,0.2976,0.0909,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice rack organizer for cabinet,BROAD,wooden spoons,90,3,2.37,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice jars,BROAD,garlic powder,330,11,11.05,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Monitor
+client_a,NP-SR-24,100027,spice jars,BROAD,plastic food containers,180,6,5.85,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-SR-24,100027,spice jars,BROAD,spice drawer organizer,2061,11,10.36,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Monitor
+client_a,NP-SR-24,100027,spice jars,BROAD,spice jars,3538,19,16.8,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice jars,BROAD,spice organizer,6615,34,30.1,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice jars,BROAD,spice rack,22806,116,103.29,2,59.98,SP | SR-24 | Broad,1.7221,0.0172,0.2728,0,Lower bid / negative phrase
+client_a,NP-SR-24,100027,spice jars,BROAD,spice rack organizer for cabinet,3656,19,16.29,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,1,Add as negative exact
+client_a,NP-SR-24,100027,spice jars,BROAD,wooden spoons,60,2,1.75,0,0.0,SP | SR-24 | Broad,,0.0,0.2728,0,Monitor
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,30,1,0.76,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,cooking utensils,4960,25,17.74,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,electric kettle,90,3,2.09,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,kitchen gadgets,1223,6,4.34,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,kitchen utensil set,5343,28,20.49,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,180,6,4.52,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,silicone cooking utensils set,2761,16,11.02,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,spatula set,1217,7,5.36,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,90,3,1.96,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,cooking utensils,4902,26,18.23,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,electric kettle,390,13,8.89,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,kitchen gadgets,2076,11,7.98,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Monitor
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,kitchen utensil set,3895,22,15.46,2,55.98,SP | US-12 | Auto,0.2762,0.0909,0.3185,0,Monitor
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,180,6,4.39,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,silicone cooking utensils set,1956,11,7.91,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Monitor
+client_a,NP-US-12,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,spatula set,1193,7,5.01,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,cooking utensils,4084,21,13.93,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,electric kettle,120,4,2.71,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,kitchen gadgets,1362,8,5.41,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,kitchen utensil set,6369,34,24.11,1,27.99,SP | US-12 | Auto,0.8614,0.0294,0.3185,0,Lower bid / negative phrase
+client_a,NP-US-12,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,60,2,1.61,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,silicone cooking utensils set,2112,13,8.95,1,27.99,SP | US-12 | Auto,0.3198,0.0769,0.3185,0,Monitor
+client_a,NP-US-12,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,spatula set,1726,9,6.78,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,60,2,1.31,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,cooking utensils,3425,18,13.15,1,27.99,SP | US-12 | Auto,0.4698,0.0556,0.3185,0,Monitor
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,electric kettle,330,11,8.14,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Monitor
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,kitchen gadgets,2449,12,8.53,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,kitchen utensil set,5015,27,19.15,0,0.0,SP | US-12 | Auto,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,210,7,5.35,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,silicone cooking utensils set,2584,14,10.01,1,27.99,SP | US-12 | Auto,0.3576,0.0714,0.3185,0,Monitor
+client_a,NP-US-12,100028,complements,TARGETING_EXPRESSION_PREDEFINED,spatula set,1525,9,6.57,0,0.0,SP | US-12 | Auto,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,kitchen utensil set,EXACT,baking sheet pan,30,1,1.27,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,kitchen utensil set,EXACT,electric kettle,180,6,7.48,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,kitchen utensil set,EXACT,kitchen utensil set,90505,484,565.5,71,1987.29,SP | US-12 | Exact,0.2846,0.1467,0.3185,0,Monitor
+client_a,NP-US-12,100029,kitchen utensil set,EXACT,plastic cutting board,90,3,3.3,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,cooking utensils,EXACT,baking sheet pan,120,4,4.35,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,cooking utensils,EXACT,cooking utensils,97399,504,579.05,62,1735.38,SP | US-12 | Exact,0.3337,0.123,0.3185,0,Monitor
+client_a,NP-US-12,100029,cooking utensils,EXACT,electric kettle,210,7,7.51,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,cooking utensils,EXACT,plastic cutting board,60,2,2.04,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,silicone cooking utensils set,EXACT,baking sheet pan,60,2,2.23,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,silicone cooking utensils set,EXACT,electric kettle,240,8,8.67,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,silicone cooking utensils set,EXACT,plastic cutting board,60,2,2.14,0,0.0,SP | US-12 | Exact,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100029,silicone cooking utensils set,EXACT,silicone cooking utensils set,91327,473,548.93,72,2015.28,SP | US-12 | Exact,0.2724,0.1522,0.3185,0,Monitor
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,baking sheet pan,120,4,3.29,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,cooking utensils,14435,74,63.47,10,279.9,SP | US-12 | Broad,0.2268,0.1351,0.3185,0,Harvest to exact campaign
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,electric kettle,210,7,6.14,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,kitchen gadgets,4088,21,16.9,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,kitchen utensil set,13242,70,59.68,12,335.88,SP | US-12 | Broad,0.1777,0.1714,0.3185,0,Harvest to exact campaign
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,plastic cutting board,180,6,4.79,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,silicone cooking utensils set,8375,46,38.73,1,27.99,SP | US-12 | Broad,1.3837,0.0217,0.3185,0,Lower bid / negative phrase
+client_a,NP-US-12,100030,kitchen utensil set,BROAD,spatula set,1560,8,7.24,1,27.99,SP | US-12 | Broad,0.2587,0.125,0.3185,0,Monitor
+client_a,NP-US-12,100030,cooking utensils,BROAD,baking sheet pan,60,2,1.89,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,cooking utensils,BROAD,cooking utensils,11310,57,49.93,4,111.96,SP | US-12 | Broad,0.446,0.0702,0.3185,0,Monitor
+client_a,NP-US-12,100030,cooking utensils,BROAD,electric kettle,330,11,9.46,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Monitor
+client_a,NP-US-12,100030,cooking utensils,BROAD,kitchen gadgets,4053,21,18.6,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100030,cooking utensils,BROAD,kitchen utensil set,20963,109,94.41,8,223.92,SP | US-12 | Broad,0.4216,0.0734,0.3185,0,Monitor
+client_a,NP-US-12,100030,cooking utensils,BROAD,plastic cutting board,240,8,7.43,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,cooking utensils,BROAD,silicone cooking utensils set,6572,36,31.26,2,55.98,SP | US-12 | Broad,0.5584,0.0556,0.3185,0,Lower bid / negative phrase
+client_a,NP-US-12,100030,cooking utensils,BROAD,spatula set,1973,11,9.0,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Monitor
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,baking sheet pan,120,4,2.78,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,cooking utensils,14829,77,65.53,5,139.95,SP | US-12 | Broad,0.4682,0.0649,0.3185,0,Monitor
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,electric kettle,240,8,7.05,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,kitchen gadgets,4788,24,20.33,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,kitchen utensil set,16910,86,74.87,6,167.94,SP | US-12 | Broad,0.4458,0.0698,0.3185,0,Monitor
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,plastic cutting board,210,7,6.52,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,silicone cooking utensils set,10074,54,46.75,1,27.99,SP | US-12 | Broad,1.6702,0.0185,0.3185,0,Lower bid / negative phrase
+client_a,NP-US-12,100030,silicone cooking utensils set,BROAD,spatula set,3554,20,17.51,2,55.98,SP | US-12 | Broad,0.3128,0.1,0.3185,0,Monitor
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,baking sheet pan,210,7,6.19,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,cooking utensils,12916,67,58.56,2,55.98,SP | US-12 | Broad,1.0461,0.0299,0.3185,0,Lower bid / negative phrase
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,electric kettle,390,13,11.74,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,kitchen gadgets,4467,26,23.54,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,kitchen utensil set,16776,84,73.69,2,55.98,SP | US-12 | Broad,1.3164,0.0238,0.3185,0,Lower bid / negative phrase
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,plastic cutting board,150,5,4.38,0,0.0,SP | US-12 | Broad,,0.0,0.3185,0,Monitor
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,silicone cooking utensils set,6805,35,31.05,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Add as negative exact
+client_a,NP-US-12,100030,kitchen gadgets,BROAD,spatula set,2206,11,10.3,0,0.0,SP | US-12 | Broad,,0.0,0.3185,1,Monitor
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,32 oz water bottle,3809,21,14.72,1,24.99,SP | WB-32 | Auto,0.589,0.0476,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,240,8,5.44,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,30,1,0.9,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,hydro flask,5208,26,18.9,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,insulated water bottle,7567,41,28.33,2,49.98,SP | WB-32 | Auto,0.5668,0.0488,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,120,4,2.61,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,stainless steel water bottle,3583,20,14.47,1,24.99,SP | WB-32 | Auto,0.579,0.05,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,water bottle with straw,5764,30,19.68,1,24.99,SP | WB-32 | Auto,0.7875,0.0333,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,32 oz water bottle,3445,17,12.33,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,450,15,9.77,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,90,3,2.18,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,hydro flask,6675,33,22.32,1,24.99,SP | WB-32 | Auto,0.8932,0.0303,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,insulated water bottle,7264,37,24.43,1,24.99,SP | WB-32 | Auto,0.9776,0.027,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,270,9,5.96,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,stainless steel water bottle,3217,17,10.56,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,water bottle with straw,3682,20,13.94,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,32 oz water bottle,3797,20,12.94,1,24.99,SP | WB-32 | Auto,0.5178,0.05,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,240,8,5.35,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,30,1,0.57,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,hydro flask,4762,25,16.43,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,insulated water bottle,10041,51,33.87,1,24.99,SP | WB-32 | Auto,1.3553,0.0196,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,60,2,1.36,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,stainless steel water bottle,4040,21,14.22,1,24.99,SP | WB-32 | Auto,0.569,0.0476,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,water bottle with straw,4740,22,15.21,3,74.97,SP | WB-32 | Auto,0.2029,0.1364,0.2264,0,Monitor
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,32 oz water bottle,4400,23,14.91,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,baking sheet pan,510,17,11.41,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,herb garden kit,150,5,3.39,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,hydro flask,5226,27,18.71,1,24.99,SP | WB-32 | Auto,0.7487,0.037,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,insulated water bottle,6978,35,23.64,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,240,8,5.32,0,0.0,SP | WB-32 | Auto,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,stainless steel water bottle,2377,13,8.76,1,24.99,SP | WB-32 | Auto,0.3505,0.0769,0.2264,0,Monitor
+client_a,NP-WB-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,water bottle with straw,3708,21,13.82,2,49.98,SP | WB-32 | Auto,0.2765,0.0952,0.2264,0,Monitor
+client_a,NP-WB-32,100014,insulated water bottle,EXACT,baking sheet pan,420,14,15.79,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100014,insulated water bottle,EXACT,herb garden kit,90,3,3.23,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100014,insulated water bottle,EXACT,insulated water bottle,131962,721,779.38,84,2099.16,SP | WB-32 | Exact,0.3713,0.1165,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100014,insulated water bottle,EXACT,plastic food containers,150,5,5.57,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100014,hydro flask,EXACT,baking sheet pan,390,13,14.3,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100014,hydro flask,EXACT,hydro flask,140492,733,791.15,5,124.95,SP | WB-32 | Exact,6.3317,0.0068,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100014,hydro flask,EXACT,plastic food containers,240,8,8.89,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100014,water bottle with straw,EXACT,baking sheet pan,210,7,8.24,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100014,water bottle with straw,EXACT,herb garden kit,60,2,2.05,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100014,water bottle with straw,EXACT,plastic food containers,300,10,12.26,0,0.0,SP | WB-32 | Exact,,0.0,0.2264,1,Monitor
+client_a,NP-WB-32,100014,water bottle with straw,EXACT,water bottle with straw,143320,776,860.85,75,1874.25,SP | WB-32 | Exact,0.4593,0.0966,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,32 oz water bottle,10159,53,43.49,5,124.95,SP | WB-32 | Broad,0.3481,0.0943,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,baking sheet pan,690,23,18.53,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,herb garden kit,60,2,2.09,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,hydro flask,13114,71,56.88,3,74.97,SP | WB-32 | Broad,0.7587,0.0423,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,insulated water bottle,17994,98,80.74,7,174.93,SP | WB-32 | Broad,0.4616,0.0714,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,plastic food containers,450,15,11.85,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,stainless steel water bottle,6908,36,28.23,4,99.96,SP | WB-32 | Broad,0.2824,0.1111,0.2264,0,Monitor
+client_a,NP-WB-32,100015,insulated water bottle,BROAD,water bottle with straw,10823,55,45.02,2,49.98,SP | WB-32 | Broad,0.9008,0.0364,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,hydro flask,BROAD,32 oz water bottle,10717,55,44.89,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,hydro flask,BROAD,baking sheet pan,720,24,18.97,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,hydro flask,BROAD,herb garden kit,210,7,5.62,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100015,hydro flask,BROAD,hydro flask,15383,77,64.16,1,24.99,SP | WB-32 | Broad,2.5674,0.013,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,hydro flask,BROAD,insulated water bottle,19484,105,86.49,1,24.99,SP | WB-32 | Broad,3.461,0.0095,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,hydro flask,BROAD,plastic food containers,390,13,10.26,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,hydro flask,BROAD,stainless steel water bottle,9086,47,37.45,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,hydro flask,BROAD,water bottle with straw,8903,49,39.9,1,24.99,SP | WB-32 | Broad,1.5966,0.0204,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,32 oz water bottle,9743,51,41.33,1,24.99,SP | WB-32 | Broad,1.6539,0.0196,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,baking sheet pan,390,13,10.8,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,herb garden kit,60,2,2.08,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,hydro flask,14093,75,61.2,3,74.97,SP | WB-32 | Broad,0.8163,0.04,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,insulated water bottle,17006,90,71.96,6,149.94,SP | WB-32 | Broad,0.4799,0.0667,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,plastic food containers,210,7,5.35,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,stainless steel water bottle,8107,42,34.43,2,49.98,SP | WB-32 | Broad,0.6889,0.0476,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,water bottle with straw,BROAD,water bottle with straw,14583,74,60.49,1,24.99,SP | WB-32 | Broad,2.4206,0.0135,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,32 oz water bottle,11377,61,52.0,7,174.93,SP | WB-32 | Broad,0.2973,0.1148,0.2264,0,Monitor
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,baking sheet pan,540,18,14.71,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,herb garden kit,90,3,2.36,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,0,Monitor
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,hydro flask,16499,94,77.97,3,74.97,SP | WB-32 | Broad,1.04,0.0319,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,insulated water bottle,18396,93,79.02,7,174.93,SP | WB-32 | Broad,0.4517,0.0753,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,plastic food containers,480,16,12.7,0,0.0,SP | WB-32 | Broad,,0.0,0.2264,1,Add as negative exact
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,stainless steel water bottle,10261,54,44.65,2,49.98,SP | WB-32 | Broad,0.8934,0.037,0.2264,0,Lower bid / negative phrase
+client_a,NP-WB-32,100015,32 oz water bottle,BROAD,water bottle with straw,11363,59,49.64,4,99.96,SP | WB-32 | Broad,0.4966,0.0678,0.2264,0,Lower bid / negative phrase

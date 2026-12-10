@@ -1,0 +1,745 @@
+client_id,sku,campaign_id,keyword_text,match_type,customer_search_term,impressions,clicks,spend,ad_orders,ad_sales,campaign_name,acos,cvr,breakeven_acos,is_wasted_spend,recommendation
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,780,26,17.78,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,cat fountain,2620,15,10.27,2,59.98,SP | CF-2L | Auto,0.1712,0.1333,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,cat water bowl,631,3,2.08,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,cat water fountain,9778,50,35.23,4,119.96,SP | CF-2L | Auto,0.2937,0.08,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,1890,63,45.71,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,1260,42,29.97,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,pet water fountain,4377,23,16.64,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,water fountain for cats,1685,10,7.24,1,29.99,SP | CF-2L | Auto,0.2414,0.1,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,750,25,19.45,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat fountain,2635,15,10.54,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat water bowl,1056,5,3.62,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat water fountain,8884,44,32.27,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,2610,87,64.35,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,1350,45,34.08,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,pet water fountain,2333,12,8.81,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,water fountain for cats,566,3,2.31,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,750,25,20.17,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat fountain,3753,20,14.54,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat water bowl,2091,12,9.8,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat water fountain,9842,52,38.74,1,29.99,SP | CF-2L | Auto,1.2918,0.0192,0.3078,0,Lower bid / negative phrase
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,1980,66,48.86,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,1320,44,34.16,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,pet water fountain,5336,28,20.39,1,29.99,SP | CF-2L | Auto,0.6799,0.0357,0.3078,0,Lower bid / negative phrase
+client_b,LM-CF-2L,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,water fountain for cats,1473,8,5.84,1,29.99,SP | CF-2L | Auto,0.1947,0.125,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,720,24,17.07,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,cat fountain,3089,15,10.86,2,59.98,SP | CF-2L | Auto,0.1811,0.1333,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,cat water bowl,1960,10,7.38,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Monitor
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,cat water fountain,8770,46,34.16,3,89.97,SP | CF-2L | Auto,0.3797,0.0652,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,2520,84,61.07,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,1410,47,34.22,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,pet water fountain,2211,14,10.15,1,29.99,SP | CF-2L | Auto,0.3384,0.0714,0.3078,0,Monitor
+client_b,LM-CF-2L,100004,complements,TARGETING_EXPRESSION_PREDEFINED,water fountain for cats,1674,11,8.35,0,0.0,SP | CF-2L | Auto,,0.0,0.3078,1,Monitor
+client_b,LM-CF-2L,100005,cat water fountain,EXACT,automatic cat feeder,120,4,4.8,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,cat water fountain,EXACT,cat water fountain,249930,1320,1545.47,154,4618.46,SP | CF-2L | Exact,0.3346,0.1167,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,cat water fountain,EXACT,dog water bowl,510,17,18.34,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100005,cat water fountain,EXACT,fountain pump replacement,120,4,5.19,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,pet water fountain,EXACT,automatic cat feeder,270,9,10.32,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,pet water fountain,EXACT,dog water bowl,570,19,21.93,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100005,pet water fountain,EXACT,fountain pump replacement,270,9,10.67,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,pet water fountain,EXACT,pet water fountain,241484,1223,1412.26,163,4888.37,SP | CF-2L | Exact,0.2889,0.1333,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,cat fountain,EXACT,automatic cat feeder,120,4,5.15,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,cat fountain,EXACT,cat fountain,234580,1228,1486.28,170,5098.3,SP | CF-2L | Exact,0.2915,0.1384,0.3078,0,Monitor
+client_b,LM-CF-2L,100005,cat fountain,EXACT,dog water bowl,630,21,25.62,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100005,cat fountain,EXACT,fountain pump replacement,270,9,11.49,0,0.0,SP | CF-2L | Exact,,0.0,0.3078,0,Monitor
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,automatic cat feeder,1470,49,43.66,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,cat fountain,7949,41,36.02,8,239.92,SP | CF-2L | Broad,0.1501,0.1951,0.3078,0,Harvest to exact campaign
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,cat water bowl,5532,27,24.67,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,cat water fountain,29605,159,137.04,18,539.82,SP | CF-2L | Broad,0.2539,0.1132,0.3078,0,Monitor
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,dog water bowl,5670,189,166.11,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,fountain pump replacement,3300,110,96.11,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,pet water fountain,8252,41,36.51,6,179.94,SP | CF-2L | Broad,0.2029,0.1463,0.3078,0,Harvest to exact campaign
+client_b,LM-CF-2L,100006,cat water fountain,BROAD,water fountain for cats,3531,20,16.95,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,automatic cat feeder,1470,49,42.06,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,cat fountain,7657,40,35.05,5,149.95,SP | CF-2L | Broad,0.2337,0.125,0.3078,0,Harvest to exact campaign
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,cat water bowl,2587,14,13.29,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,cat water fountain,27231,145,128.41,15,449.85,SP | CF-2L | Broad,0.2855,0.1034,0.3078,0,Monitor
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,dog water bowl,4980,166,144.9,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,fountain pump replacement,3150,105,92.65,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,pet water fountain,8592,45,40.45,6,179.94,SP | CF-2L | Broad,0.2248,0.1333,0.3078,0,Harvest to exact campaign
+client_b,LM-CF-2L,100006,pet water fountain,BROAD,water fountain for cats,4389,25,22.61,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat fountain,BROAD,automatic cat feeder,1680,56,49.13,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat fountain,BROAD,cat fountain,7270,41,36.51,4,119.96,SP | CF-2L | Broad,0.3044,0.0976,0.3078,0,Monitor
+client_b,LM-CF-2L,100006,cat fountain,BROAD,cat water bowl,4682,23,20.0,1,29.99,SP | CF-2L | Broad,0.6669,0.0435,0.3078,0,Lower bid / negative phrase
+client_b,LM-CF-2L,100006,cat fountain,BROAD,cat water fountain,24652,130,118.33,12,359.88,SP | CF-2L | Broad,0.3288,0.0923,0.3078,0,Monitor
+client_b,LM-CF-2L,100006,cat fountain,BROAD,dog water bowl,5910,197,179.09,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat fountain,BROAD,fountain pump replacement,2910,97,88.44,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat fountain,BROAD,pet water fountain,11374,61,54.2,6,179.94,SP | CF-2L | Broad,0.3012,0.0984,0.3078,0,Monitor
+client_b,LM-CF-2L,100006,cat fountain,BROAD,water fountain for cats,2578,15,13.81,1,29.99,SP | CF-2L | Broad,0.4605,0.0667,0.3078,0,Monitor
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,automatic cat feeder,1590,53,47.16,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,cat fountain,9449,49,43.37,1,29.99,SP | CF-2L | Broad,1.4461,0.0204,0.3078,0,Lower bid / negative phrase
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,cat water bowl,5587,28,25.48,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,cat water fountain,32718,168,151.22,3,89.97,SP | CF-2L | Broad,1.6808,0.0179,0.3078,0,Lower bid / negative phrase
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,dog water bowl,5940,198,174.06,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,fountain pump replacement,3120,104,93.12,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,pet water fountain,11546,58,50.63,2,59.98,SP | CF-2L | Broad,0.8441,0.0345,0.3078,0,Lower bid / negative phrase
+client_b,LM-CF-2L,100006,cat water bowl,BROAD,water fountain for cats,2369,13,11.01,0,0.0,SP | CF-2L | Broad,,0.0,0.3078,1,Add as negative exact
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,cat toys,120,4,5.7,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,60,2,2.19,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,dog bed large,9174,49,63.11,1,71.99,SP | DB-L | Auto,0.8766,0.0204,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,dog crate bed,1610,10,13.82,0,0.0,SP | DB-L | Auto,,0.0,0.2723,1,Monitor
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,dog leash,210,7,8.23,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,memory foam dog bed,1919,10,13.28,2,143.98,SP | DB-L | Auto,0.0922,0.2,0.2723,0,Monitor
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,orthopedic dog bed,6165,32,43.98,4,287.96,SP | DB-L | Auto,0.1527,0.125,0.2723,0,Harvest to exact campaign
+client_b,LM-DB-L,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,washable dog bed,977,5,7.4,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat toys,420,14,17.99,0,0.0,SP | DB-L | Auto,,0.0,0.2723,1,Add as negative exact
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,150,5,7.53,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog bed large,10374,53,72.08,1,71.99,SP | DB-L | Auto,1.0013,0.0189,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog crate bed,909,5,6.09,1,71.99,SP | DB-L | Auto,0.0846,0.2,0.2723,0,Monitor
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog leash,270,9,12.01,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,memory foam dog bed,3155,17,22.53,0,0.0,SP | DB-L | Auto,,0.0,0.2723,1,Add as negative exact
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,orthopedic dog bed,5959,32,40.55,1,71.99,SP | DB-L | Auto,0.5633,0.0313,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,washable dog bed,1448,7,10.7,1,71.99,SP | DB-L | Auto,0.1486,0.1429,0.2723,0,Monitor
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat toys,210,7,10.14,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,60,2,3.0,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog bed large,10639,57,75.86,1,71.99,SP | DB-L | Auto,1.0538,0.0175,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog crate bed,2089,11,14.82,0,0.0,SP | DB-L | Auto,,0.0,0.2723,1,Monitor
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog leash,150,5,6.31,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,memory foam dog bed,1808,10,12.71,1,71.99,SP | DB-L | Auto,0.1766,0.1,0.2723,0,Monitor
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,orthopedic dog bed,6680,36,49.08,4,287.96,SP | DB-L | Auto,0.1704,0.1111,0.2723,0,Harvest to exact campaign
+client_b,LM-DB-L,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,washable dog bed,738,4,5.02,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,cat toys,330,11,15.52,0,0.0,SP | DB-L | Auto,,0.0,0.2723,1,Monitor
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,240,8,11.04,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,dog bed large,8185,43,58.77,0,0.0,SP | DB-L | Auto,,0.0,0.2723,1,Add as negative exact
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,dog crate bed,850,5,5.99,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,dog leash,180,6,7.98,0,0.0,SP | DB-L | Auto,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,memory foam dog bed,1631,9,11.88,1,71.99,SP | DB-L | Auto,0.165,0.1111,0.2723,0,Monitor
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,orthopedic dog bed,4141,22,29.21,2,143.98,SP | DB-L | Auto,0.2029,0.0909,0.2723,0,Monitor
+client_b,LM-DB-L,100001,complements,TARGETING_EXPRESSION_PREDEFINED,washable dog bed,1120,6,8.48,1,71.99,SP | DB-L | Auto,0.1178,0.1667,0.2723,0,Monitor
+client_b,LM-DB-L,100002,dog bed large,EXACT,cat toys,300,10,21.48,0,0.0,SP | DB-L | Exact,,0.0,0.2723,1,Monitor
+client_b,LM-DB-L,100002,dog bed large,EXACT,dog bed for small dogs,150,5,9.21,0,0.0,SP | DB-L | Exact,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100002,dog bed large,EXACT,dog bed large,122307,644,1385.28,95,6839.05,SP | DB-L | Exact,0.2026,0.1475,0.2723,0,Monitor
+client_b,LM-DB-L,100002,dog bed large,EXACT,dog leash,150,5,10.82,0,0.0,SP | DB-L | Exact,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100002,orthopedic dog bed,EXACT,cat toys,270,9,17.87,0,0.0,SP | DB-L | Exact,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100002,orthopedic dog bed,EXACT,dog bed for small dogs,90,3,5.59,0,0.0,SP | DB-L | Exact,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100002,orthopedic dog bed,EXACT,dog leash,120,4,9.3,0,0.0,SP | DB-L | Exact,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100002,orthopedic dog bed,EXACT,orthopedic dog bed,123788,645,1384.33,82,5903.18,SP | DB-L | Exact,0.2345,0.1271,0.2723,0,Monitor
+client_b,LM-DB-L,100002,memory foam dog bed,EXACT,cat toys,420,14,30.23,0,0.0,SP | DB-L | Exact,,0.0,0.2723,1,Add as negative exact
+client_b,LM-DB-L,100002,memory foam dog bed,EXACT,dog bed for small dogs,90,3,6.22,0,0.0,SP | DB-L | Exact,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100002,memory foam dog bed,EXACT,dog leash,270,9,18.4,0,0.0,SP | DB-L | Exact,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100002,memory foam dog bed,EXACT,memory foam dog bed,115264,636,1376.47,73,5255.27,SP | DB-L | Exact,0.2619,0.1148,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,cat toys,300,10,16.45,0,0.0,SP | DB-L | Broad,,0.0,0.2723,1,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,dog bed for small dogs,180,6,9.86,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,dog bed large,28025,151,248.22,9,647.91,SP | DB-L | Broad,0.3831,0.0596,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,dog crate bed,5969,33,55.55,2,143.98,SP | DB-L | Broad,0.3858,0.0606,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,dog leash,270,9,14.41,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,memory foam dog bed,9137,48,79.25,3,215.97,SP | DB-L | Broad,0.3669,0.0625,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,orthopedic dog bed,14353,76,127.78,5,359.95,SP | DB-L | Broad,0.355,0.0658,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog bed large,BROAD,washable dog bed,4643,24,40.46,3,215.97,SP | DB-L | Broad,0.1873,0.125,0.2723,0,Harvest to exact campaign
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,cat toys,270,9,15.44,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,dog bed for small dogs,120,4,5.92,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,dog bed large,27696,146,227.44,7,503.93,SP | DB-L | Broad,0.4513,0.0479,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,dog crate bed,3673,21,33.17,1,71.99,SP | DB-L | Broad,0.4608,0.0476,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,dog leash,300,10,16.32,0,0.0,SP | DB-L | Broad,,0.0,0.2723,1,Monitor
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,memory foam dog bed,8884,46,74.09,3,215.97,SP | DB-L | Broad,0.3431,0.0652,0.2723,0,Monitor
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,orthopedic dog bed,13672,72,113.22,5,359.95,SP | DB-L | Broad,0.3145,0.0694,0.2723,0,Monitor
+client_b,LM-DB-L,100003,orthopedic dog bed,BROAD,washable dog bed,2876,15,25.62,1,71.99,SP | DB-L | Broad,0.3559,0.0667,0.2723,0,Monitor
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,cat toys,450,15,24.47,0,0.0,SP | DB-L | Broad,,0.0,0.2723,1,Add as negative exact
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,dog bed for small dogs,180,6,9.9,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,dog bed large,29870,156,256.8,12,863.88,SP | DB-L | Broad,0.2973,0.0769,0.2723,0,Monitor
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,dog crate bed,3650,18,30.34,2,143.98,SP | DB-L | Broad,0.2107,0.1111,0.2723,0,Monitor
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,dog leash,210,7,11.37,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,memory foam dog bed,11149,59,94.06,3,215.97,SP | DB-L | Broad,0.4355,0.0508,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,orthopedic dog bed,15620,84,137.44,9,647.91,SP | DB-L | Broad,0.2121,0.1071,0.2723,0,Harvest to exact campaign
+client_b,LM-DB-L,100003,memory foam dog bed,BROAD,washable dog bed,3022,15,25.04,1,71.99,SP | DB-L | Broad,0.3478,0.0667,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog crate bed,BROAD,cat toys,210,7,10.64,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog crate bed,BROAD,dog bed for small dogs,180,6,9.76,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog crate bed,BROAD,dog bed large,27824,150,245.21,4,287.96,SP | DB-L | Broad,0.8515,0.0267,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100003,dog crate bed,BROAD,dog crate bed,4717,25,40.88,0,0.0,SP | DB-L | Broad,,0.0,0.2723,1,Add as negative exact
+client_b,LM-DB-L,100003,dog crate bed,BROAD,dog leash,270,9,15.51,0,0.0,SP | DB-L | Broad,,0.0,0.2723,0,Monitor
+client_b,LM-DB-L,100003,dog crate bed,BROAD,memory foam dog bed,8600,46,75.1,0,0.0,SP | DB-L | Broad,,0.0,0.2723,1,Add as negative exact
+client_b,LM-DB-L,100003,dog crate bed,BROAD,orthopedic dog bed,13181,70,112.65,2,143.98,SP | DB-L | Broad,0.7824,0.0286,0.2723,0,Lower bid / negative phrase
+client_b,LM-DB-L,100003,dog crate bed,BROAD,washable dog bed,2180,11,17.51,0,0.0,SP | DB-L | Broad,,0.0,0.2723,1,Monitor
+client_b,LM-GB-01,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,30,1,0.6,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,cat brush,751,4,2.18,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,deshedding brush,440,2,1.43,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,dog brush,1655,10,5.2,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,1,Monitor
+client_b,LM-GB-01,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,90,3,1.59,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,self cleaning slicker brush,589,3,1.69,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,slicker brush,422,2,1.09,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat brush,1616,9,4.72,1,16.99,SP | GB-01 | Auto,0.2778,0.1111,0.2912,0,Monitor
+client_b,LM-GB-01,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat litter,90,3,1.52,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,deshedding brush,198,1,0.41,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog brush,2555,12,6.84,1,16.99,SP | GB-01 | Auto,0.4026,0.0833,0.2912,0,Monitor
+client_b,LM-GB-01,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,210,7,4.09,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,slicker brush,784,4,2.16,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,30,1,0.54,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat brush,1079,7,3.45,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat litter,30,1,0.49,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,deshedding brush,747,4,2.22,1,16.99,SP | GB-01 | Auto,0.1307,0.25,0.2912,0,Monitor
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog brush,3522,18,9.49,1,16.99,SP | GB-01 | Auto,0.5586,0.0556,0.2912,0,Lower bid / negative phrase
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,90,3,1.38,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,self cleaning slicker brush,377,2,0.91,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,slicker brush,600,3,1.46,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,complements,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,30,1,0.58,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,complements,TARGETING_EXPRESSION_PREDEFINED,cat brush,759,4,1.99,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,complements,TARGETING_EXPRESSION_PREDEFINED,cat litter,60,2,1.22,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,complements,TARGETING_EXPRESSION_PREDEFINED,deshedding brush,660,4,1.67,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100025,complements,TARGETING_EXPRESSION_PREDEFINED,dog brush,2843,15,8.09,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,1,Add as negative exact
+client_b,LM-GB-01,100025,complements,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,300,10,5.14,0,0.0,SP | GB-01 | Auto,,0.0,0.2912,1,Monitor
+client_b,LM-GB-01,100025,complements,TARGETING_EXPRESSION_PREDEFINED,slicker brush,1031,5,2.65,1,16.99,SP | GB-01 | Auto,0.156,0.2,0.2912,0,Monitor
+client_b,LM-GB-01,100026,dog brush,EXACT,cat litter,30,1,0.78,0,0.0,SP | GB-01 | Exact,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100026,dog brush,EXACT,dog brush,33088,175,155.33,27,458.73,SP | GB-01 | Exact,0.3386,0.1543,0.2912,0,Monitor
+client_b,LM-GB-01,100026,dog brush,EXACT,fountain pump replacement,30,1,0.93,0,0.0,SP | GB-01 | Exact,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100026,cat brush,EXACT,cat brush,32267,169,150.72,16,271.84,SP | GB-01 | Exact,0.5544,0.0947,0.2912,0,Lower bid / negative phrase
+client_b,LM-GB-01,100026,cat brush,EXACT,cat litter,30,1,0.7,0,0.0,SP | GB-01 | Exact,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100026,cat brush,EXACT,fountain pump replacement,120,4,3.81,0,0.0,SP | GB-01 | Exact,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100026,deshedding brush,EXACT,automatic cat feeder,90,3,2.33,0,0.0,SP | GB-01 | Exact,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100026,deshedding brush,EXACT,cat litter,30,1,0.84,0,0.0,SP | GB-01 | Exact,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100026,deshedding brush,EXACT,deshedding brush,33285,174,151.84,22,373.78,SP | GB-01 | Exact,0.4062,0.1264,0.2912,0,Monitor
+client_b,LM-GB-01,100026,deshedding brush,EXACT,fountain pump replacement,90,3,2.56,0,0.0,SP | GB-01 | Exact,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,dog brush,BROAD,automatic cat feeder,30,1,0.58,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,dog brush,BROAD,cat brush,2925,15,10.38,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Add as negative exact
+client_b,LM-GB-01,100027,dog brush,BROAD,cat litter,60,2,1.28,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,dog brush,BROAD,deshedding brush,3055,16,10.61,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Add as negative exact
+client_b,LM-GB-01,100027,dog brush,BROAD,dog brush,6887,39,25.84,6,101.94,SP | GB-01 | Broad,0.2535,0.1538,0.2912,0,Monitor
+client_b,LM-GB-01,100027,dog brush,BROAD,fountain pump replacement,300,10,6.27,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Monitor
+client_b,LM-GB-01,100027,dog brush,BROAD,self cleaning slicker brush,1268,6,4.06,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,dog brush,BROAD,slicker brush,2160,13,8.29,1,16.99,SP | GB-01 | Broad,0.4879,0.0769,0.2912,0,Monitor
+client_b,LM-GB-01,100027,cat brush,BROAD,automatic cat feeder,60,2,1.22,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,cat brush,BROAD,cat brush,2987,15,9.88,4,67.96,SP | GB-01 | Broad,0.1454,0.2667,0.2912,0,Harvest to exact campaign
+client_b,LM-GB-01,100027,cat brush,BROAD,cat litter,60,2,1.45,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,cat brush,BROAD,deshedding brush,2632,14,9.43,2,33.98,SP | GB-01 | Broad,0.2775,0.1429,0.2912,0,Monitor
+client_b,LM-GB-01,100027,cat brush,BROAD,dog brush,8757,46,30.15,2,33.98,SP | GB-01 | Broad,0.8873,0.0435,0.2912,0,Lower bid / negative phrase
+client_b,LM-GB-01,100027,cat brush,BROAD,fountain pump replacement,180,6,4.22,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,cat brush,BROAD,self cleaning slicker brush,374,2,1.41,1,16.99,SP | GB-01 | Broad,0.083,0.5,0.2912,0,Monitor
+client_b,LM-GB-01,100027,cat brush,BROAD,slicker brush,2038,10,6.7,2,33.98,SP | GB-01 | Broad,0.1972,0.2,0.2912,0,Monitor
+client_b,LM-GB-01,100027,deshedding brush,BROAD,automatic cat feeder,30,1,0.62,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,deshedding brush,BROAD,cat brush,2846,16,10.69,2,33.98,SP | GB-01 | Broad,0.3146,0.125,0.2912,0,Monitor
+client_b,LM-GB-01,100027,deshedding brush,BROAD,cat litter,60,2,1.54,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,deshedding brush,BROAD,deshedding brush,2169,11,7.08,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Monitor
+client_b,LM-GB-01,100027,deshedding brush,BROAD,dog brush,5877,34,23.28,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Add as negative exact
+client_b,LM-GB-01,100027,deshedding brush,BROAD,fountain pump replacement,120,4,3.01,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,deshedding brush,BROAD,self cleaning slicker brush,1504,8,5.41,3,50.97,SP | GB-01 | Broad,0.1061,0.375,0.2912,0,Harvest to exact campaign
+client_b,LM-GB-01,100027,deshedding brush,BROAD,slicker brush,1966,10,7.02,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Monitor
+client_b,LM-GB-01,100027,slicker brush,BROAD,cat brush,2970,15,9.74,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Add as negative exact
+client_b,LM-GB-01,100027,slicker brush,BROAD,cat litter,240,8,5.28,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,slicker brush,BROAD,deshedding brush,1669,9,5.83,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,slicker brush,BROAD,dog brush,4185,23,15.03,3,50.97,SP | GB-01 | Broad,0.2949,0.1304,0.2912,0,Monitor
+client_b,LM-GB-01,100027,slicker brush,BROAD,fountain pump replacement,90,3,1.69,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,0,Monitor
+client_b,LM-GB-01,100027,slicker brush,BROAD,self cleaning slicker brush,909,6,4.82,2,33.98,SP | GB-01 | Broad,0.1418,0.3333,0.2912,0,Monitor
+client_b,LM-GB-01,100027,slicker brush,BROAD,slicker brush,2097,10,6.79,0,0.0,SP | GB-01 | Broad,,0.0,0.2912,1,Monitor
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,cat hair remover,2698,16,10.08,2,49.98,SP | HR-01 | Auto,0.2017,0.125,0.4025,0,Monitor
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,240,8,5.21,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,dog hair remover,5254,27,17.56,2,49.98,SP | HR-01 | Auto,0.3513,0.0741,0.4025,0,Monitor
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,330,11,6.89,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Monitor
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,90,3,2.16,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,lint roller for pet hair,7762,39,27.48,2,49.98,SP | HR-01 | Auto,0.5498,0.0513,0.4025,0,Monitor
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,pet hair remover,13307,69,47.33,7,174.93,SP | HR-01 | Auto,0.2706,0.1014,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,pet hair remover for couch,4158,20,13.29,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat hair remover,3114,16,10.53,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,330,11,7.2,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Monitor
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog hair remover,3805,20,12.37,4,99.96,SP | HR-01 | Auto,0.1237,0.2,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,630,21,13.31,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,240,8,4.73,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,lint roller for pet hair,6222,33,21.61,3,74.97,SP | HR-01 | Auto,0.2882,0.0909,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,pet hair remover,12843,64,41.59,5,124.95,SP | HR-01 | Auto,0.3329,0.0781,0.4025,0,Monitor
+client_b,LM-HR-01,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,pet hair remover for couch,2963,16,9.93,2,49.98,SP | HR-01 | Auto,0.1987,0.125,0.4025,0,Monitor
+client_b,LM-HR-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat hair remover,3861,20,13.15,3,74.97,SP | HR-01 | Auto,0.1754,0.15,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,60,2,1.24,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog hair remover,4977,26,17.22,4,99.96,SP | HR-01 | Auto,0.1723,0.1538,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,240,8,5.28,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,lint roller for pet hair,9589,48,31.87,4,99.96,SP | HR-01 | Auto,0.3188,0.0833,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,pet hair remover,15513,81,53.35,4,99.96,SP | HR-01 | Auto,0.5337,0.0494,0.4025,0,Monitor
+client_b,LM-HR-01,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,pet hair remover for couch,2277,11,7.06,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Monitor
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,cat hair remover,3644,17,11.0,1,24.99,SP | HR-01 | Auto,0.4402,0.0588,0.4025,0,Monitor
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,300,10,6.16,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Monitor
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,dog hair remover,4022,22,14.61,3,74.97,SP | HR-01 | Auto,0.1949,0.1364,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,570,19,12.55,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,240,8,5.55,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,lint roller for pet hair,5234,28,18.29,3,74.97,SP | HR-01 | Auto,0.244,0.1071,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,pet hair remover,10930,60,39.69,1,24.99,SP | HR-01 | Auto,1.5882,0.0167,0.4025,0,Lower bid / negative phrase
+client_b,LM-HR-01,100019,complements,TARGETING_EXPRESSION_PREDEFINED,pet hair remover for couch,1827,10,6.52,0,0.0,SP | HR-01 | Auto,,0.0,0.4025,1,Monitor
+client_b,LM-HR-01,100020,pet hair remover,EXACT,dog bed for small dogs,480,16,17.93,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100020,pet hair remover,EXACT,dog nail clippers for large dogs,420,14,14.76,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100020,pet hair remover,EXACT,dog water bowl,210,7,6.42,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100020,pet hair remover,EXACT,pet hair remover,178410,925,944.74,163,4073.37,SP | HR-01 | Exact,0.2319,0.1762,0.4025,0,Monitor
+client_b,LM-HR-01,100020,lint roller for pet hair,EXACT,dog bed for small dogs,180,6,6.29,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100020,lint roller for pet hair,EXACT,dog nail clippers for large dogs,360,12,13.18,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100020,lint roller for pet hair,EXACT,dog water bowl,60,2,1.81,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100020,lint roller for pet hair,EXACT,lint roller for pet hair,180493,929,936.08,138,3448.62,SP | HR-01 | Exact,0.2714,0.1485,0.4025,0,Monitor
+client_b,LM-HR-01,100020,dog hair remover,EXACT,dog bed for small dogs,120,4,3.44,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100020,dog hair remover,EXACT,dog hair remover,190677,992,1022.19,198,4948.02,SP | HR-01 | Exact,0.2066,0.1996,0.4025,0,Monitor
+client_b,LM-HR-01,100020,dog hair remover,EXACT,dog nail clippers for large dogs,420,14,14.36,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100020,dog hair remover,EXACT,dog water bowl,90,3,3.33,0,0.0,SP | HR-01 | Exact,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100021,pet hair remover,BROAD,cat hair remover,7135,38,30.18,5,124.95,SP | HR-01 | Broad,0.2415,0.1316,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,pet hair remover,BROAD,dog bed for small dogs,450,15,11.6,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100021,pet hair remover,BROAD,dog hair remover,19560,99,76.48,15,374.85,SP | HR-01 | Broad,0.204,0.1515,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,pet hair remover,BROAD,dog nail clippers for large dogs,630,21,16.5,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100021,pet hair remover,BROAD,dog water bowl,90,3,2.11,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100021,pet hair remover,BROAD,lint roller for pet hair,15251,86,69.54,11,274.89,SP | HR-01 | Broad,0.253,0.1279,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,pet hair remover,BROAD,pet hair remover,35496,186,141.91,31,774.69,SP | HR-01 | Broad,0.1832,0.1667,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,pet hair remover,BROAD,pet hair remover for couch,6329,31,25.28,1,24.99,SP | HR-01 | Broad,1.0116,0.0323,0.4025,0,Lower bid / negative phrase
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,cat hair remover,7416,38,27.88,7,174.93,SP | HR-01 | Broad,0.1594,0.1842,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,dog bed for small dogs,480,16,13.07,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,dog hair remover,17372,86,66.36,7,174.93,SP | HR-01 | Broad,0.3794,0.0814,0.4025,0,Monitor
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,dog nail clippers for large dogs,510,17,12.39,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,dog water bowl,240,8,6.29,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,lint roller for pet hair,16556,86,67.02,10,249.9,SP | HR-01 | Broad,0.2682,0.1163,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,pet hair remover,33264,184,140.26,8,199.92,SP | HR-01 | Broad,0.7016,0.0435,0.4025,0,Lower bid / negative phrase
+client_b,LM-HR-01,100021,lint roller for pet hair,BROAD,pet hair remover for couch,6867,37,29.65,1,24.99,SP | HR-01 | Broad,1.1865,0.027,0.4025,0,Lower bid / negative phrase
+client_b,LM-HR-01,100021,dog hair remover,BROAD,cat hair remover,10307,54,41.78,7,174.93,SP | HR-01 | Broad,0.2388,0.1296,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,dog hair remover,BROAD,dog bed for small dogs,420,14,11.55,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100021,dog hair remover,BROAD,dog hair remover,17105,89,66.85,9,224.91,SP | HR-01 | Broad,0.2972,0.1011,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,dog hair remover,BROAD,dog nail clippers for large dogs,780,26,19.62,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100021,dog hair remover,BROAD,dog water bowl,180,6,4.25,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100021,dog hair remover,BROAD,lint roller for pet hair,18256,100,76.47,9,224.91,SP | HR-01 | Broad,0.34,0.09,0.4025,0,Monitor
+client_b,LM-HR-01,100021,dog hair remover,BROAD,pet hair remover,37722,201,158.59,24,599.76,SP | HR-01 | Broad,0.2644,0.1194,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,dog hair remover,BROAD,pet hair remover for couch,7823,40,31.84,6,149.94,SP | HR-01 | Broad,0.2124,0.15,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,cat hair remover,BROAD,cat hair remover,9002,48,38.64,3,74.97,SP | HR-01 | Broad,0.5154,0.0625,0.4025,0,Monitor
+client_b,LM-HR-01,100021,cat hair remover,BROAD,dog bed for small dogs,180,6,5.19,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100021,cat hair remover,BROAD,dog hair remover,18602,99,75.39,8,199.92,SP | HR-01 | Broad,0.3771,0.0808,0.4025,0,Monitor
+client_b,LM-HR-01,100021,cat hair remover,BROAD,dog nail clippers for large dogs,570,19,14.33,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,1,Add as negative exact
+client_b,LM-HR-01,100021,cat hair remover,BROAD,dog water bowl,30,1,1.06,0,0.0,SP | HR-01 | Broad,,0.0,0.4025,0,Monitor
+client_b,LM-HR-01,100021,cat hair remover,BROAD,lint roller for pet hair,17857,92,72.32,14,349.86,SP | HR-01 | Broad,0.2067,0.1522,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,cat hair remover,BROAD,pet hair remover,34432,188,148.66,20,499.8,SP | HR-01 | Broad,0.2974,0.1064,0.4025,0,Harvest to exact campaign
+client_b,LM-HR-01,100021,cat hair remover,BROAD,pet hair remover for couch,7343,40,31.49,7,174.93,SP | HR-01 | Broad,0.18,0.175,0.4025,0,Harvest to exact campaign
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,120,4,2.97,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,cat nail clipper,808,4,3.46,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,dog food,30,1,0.61,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,dog nail grinder,4591,24,19.72,1,34.99,SP | NG-01 | Auto,0.5636,0.0417,0.3921,0,Monitor
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,dog nail trimmer,6463,35,28.04,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,120,4,3.59,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,pet nail grinder,2003,11,9.57,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,1,Monitor
+client_b,LM-NG-01,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,quiet dog nail grinder,633,3,1.99,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,240,8,6.67,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat nail clipper,552,3,2.97,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog food,60,2,1.96,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog nail grinder,2226,13,9.92,1,34.99,SP | NG-01 | Auto,0.2835,0.0769,0.3921,0,Monitor
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog nail trimmer,5412,30,23.42,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,240,8,6.8,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,pet nail grinder,882,4,3.85,1,34.99,SP | NG-01 | Auto,0.11,0.25,0.3921,0,Monitor
+client_b,LM-NG-01,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,quiet dog nail grinder,462,2,1.57,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat nail clipper,529,3,2.52,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog food,30,1,0.92,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog nail grinder,4278,23,19.22,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog nail trimmer,8350,45,34.43,1,34.99,SP | NG-01 | Auto,0.984,0.0222,0.3921,0,Lower bid / negative phrase
+client_b,LM-NG-01,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,90,3,2.33,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,pet nail grinder,1717,9,7.65,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,90,3,2.65,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,cat nail clipper,614,3,2.44,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,dog food,120,4,3.37,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,dog nail grinder,4570,25,18.94,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,dog nail trimmer,10552,54,44.35,3,104.97,SP | NG-01 | Auto,0.4225,0.0556,0.3921,0,Monitor
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,300,10,8.27,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,1,Monitor
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,pet nail grinder,765,5,4.35,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100028,complements,TARGETING_EXPRESSION_PREDEFINED,quiet dog nail grinder,1183,6,5.34,0,0.0,SP | NG-01 | Auto,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail trimmer,EXACT,automatic cat feeder,90,3,3.62,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail trimmer,EXACT,dog food,30,1,1.1,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail trimmer,EXACT,dog nail trimmer,81972,430,572.19,39,1364.61,SP | NG-01 | Exact,0.4193,0.0907,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail trimmer,EXACT,dog water bowl,180,6,7.51,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail grinder,EXACT,automatic cat feeder,120,4,5.64,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail grinder,EXACT,dog food,60,2,2.72,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail grinder,EXACT,dog nail grinder,82476,422,554.32,47,1644.53,SP | NG-01 | Exact,0.3371,0.1114,0.3921,0,Monitor
+client_b,LM-NG-01,100029,dog nail grinder,EXACT,dog water bowl,240,8,9.98,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,pet nail grinder,EXACT,automatic cat feeder,60,2,2.7,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,pet nail grinder,EXACT,dog food,30,1,1.17,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,pet nail grinder,EXACT,dog water bowl,210,7,9.95,0,0.0,SP | NG-01 | Exact,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100029,pet nail grinder,EXACT,pet nail grinder,83197,436,563.03,46,1609.54,SP | NG-01 | Exact,0.3498,0.1055,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,automatic cat feeder,120,4,4.13,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,cat nail clipper,1854,10,9.1,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,1,Monitor
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,dog food,30,1,1.02,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,dog nail grinder,8537,44,41.65,3,104.97,SP | NG-01 | Broad,0.3968,0.0682,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,dog nail trimmer,20082,113,110.8,4,139.96,SP | NG-01 | Broad,0.7917,0.0354,0.3921,0,Lower bid / negative phrase
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,dog water bowl,390,13,13.3,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,pet nail grinder,2361,12,12.05,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100030,dog nail trimmer,BROAD,quiet dog nail grinder,1478,8,7.83,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,automatic cat feeder,150,5,5.34,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,cat nail clipper,2762,15,14.68,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,dog food,30,1,1.01,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,dog nail grinder,10398,56,56.33,5,174.95,SP | NG-01 | Broad,0.322,0.0893,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,dog nail trimmer,16274,86,84.39,5,174.95,SP | NG-01 | Broad,0.4824,0.0581,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,dog water bowl,480,16,16.37,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,pet nail grinder,4029,20,19.93,2,69.98,SP | NG-01 | Broad,0.2848,0.1,0.3921,0,Monitor
+client_b,LM-NG-01,100030,dog nail grinder,BROAD,quiet dog nail grinder,1429,7,6.93,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,automatic cat feeder,120,4,4.38,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,cat nail clipper,2293,12,12.45,1,34.99,SP | NG-01 | Broad,0.3558,0.0833,0.3921,0,Monitor
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,dog food,60,2,1.64,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,dog nail grinder,12536,68,64.31,2,69.98,SP | NG-01 | Broad,0.919,0.0294,0.3921,0,Lower bid / negative phrase
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,dog nail trimmer,15363,81,76.29,8,279.92,SP | NG-01 | Broad,0.2725,0.0988,0.3921,0,Harvest to exact campaign
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,dog water bowl,600,20,19.94,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,pet nail grinder,2751,17,16.85,2,69.98,SP | NG-01 | Broad,0.2408,0.1176,0.3921,0,Monitor
+client_b,LM-NG-01,100030,pet nail grinder,BROAD,quiet dog nail grinder,1663,8,7.37,2,69.98,SP | NG-01 | Broad,0.1053,0.25,0.3921,0,Monitor
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,automatic cat feeder,180,6,7.07,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,cat nail clipper,3654,21,21.67,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,1,Add as negative exact
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,dog food,60,2,1.65,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,dog nail grinder,13092,68,67.34,1,34.99,SP | NG-01 | Broad,1.9245,0.0147,0.3921,0,Lower bid / negative phrase
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,dog nail trimmer,20666,105,104.03,1,34.99,SP | NG-01 | Broad,2.9731,0.0095,0.3921,0,Lower bid / negative phrase
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,dog water bowl,240,8,7.41,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,pet nail grinder,2782,15,14.88,2,69.98,SP | NG-01 | Broad,0.2126,0.1333,0.3921,0,Monitor
+client_b,LM-NG-01,100030,cat nail clipper,BROAD,quiet dog nail grinder,1256,7,5.98,0,0.0,SP | NG-01 | Broad,,0.0,0.3921,0,Monitor
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,cat tree for large cats,60,2,1.38,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,dog food,270,9,6.11,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,dog harness,16657,90,61.68,4,107.96,SP | NH-M | Auto,0.5713,0.0444,0.3266,0,Lower bid / negative phrase
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,dog harness medium,1708,10,7.14,0,0.0,SP | NH-M | Auto,,0.0,0.3266,1,Monitor
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,dog vest harness,2101,11,7.37,0,0.0,SP | NH-M | Auto,,0.0,0.3266,1,Monitor
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,30,1,0.54,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,no pull dog harness,8844,45,30.51,2,53.98,SP | NH-M | Auto,0.5652,0.0444,0.3266,0,Lower bid / negative phrase
+client_b,LM-NH-M,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,reflective dog harness,216,1,0.51,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat tree for large cats,330,11,7.84,0,0.0,SP | NH-M | Auto,,0.0,0.3266,1,Monitor
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog food,660,22,15.72,0,0.0,SP | NH-M | Auto,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog harness,15218,80,55.05,2,53.98,SP | NH-M | Auto,1.0198,0.025,0.3266,0,Lower bid / negative phrase
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog harness medium,1820,9,5.93,1,26.99,SP | NH-M | Auto,0.2197,0.1111,0.3266,0,Monitor
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog vest harness,959,5,3.45,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,90,3,1.96,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,no pull dog harness,5659,32,22.02,4,107.96,SP | NH-M | Auto,0.204,0.125,0.3266,0,Harvest to exact campaign
+client_b,LM-NH-M,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,reflective dog harness,828,4,2.83,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat tree for large cats,90,3,2.05,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog food,270,9,5.89,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog harness,18073,97,69.43,4,107.96,SP | NH-M | Auto,0.6431,0.0412,0.3266,0,Lower bid / negative phrase
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog harness medium,2730,14,10.02,0,0.0,SP | NH-M | Auto,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog vest harness,1056,5,3.74,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,30,1,0.89,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,no pull dog harness,9090,48,32.46,2,53.98,SP | NH-M | Auto,0.6013,0.0417,0.3266,0,Lower bid / negative phrase
+client_b,LM-NH-M,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,reflective dog harness,354,2,1.47,1,26.99,SP | NH-M | Auto,0.0545,0.5,0.3266,0,Monitor
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,cat tree for large cats,270,9,6.07,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,dog food,660,22,14.66,0,0.0,SP | NH-M | Auto,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,dog harness,12720,69,47.33,4,107.96,SP | NH-M | Auto,0.4384,0.058,0.3266,0,Monitor
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,dog harness medium,629,4,2.66,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,dog vest harness,740,4,2.76,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,fountain pump replacement,180,6,4.54,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,no pull dog harness,7764,41,27.79,4,107.96,SP | NH-M | Auto,0.2574,0.0976,0.3266,0,Harvest to exact campaign
+client_b,LM-NH-M,100010,complements,TARGETING_EXPRESSION_PREDEFINED,reflective dog harness,782,4,2.75,0,0.0,SP | NH-M | Auto,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100011,dog harness,EXACT,cat tree for large cats,420,14,14.26,0,0.0,SP | NH-M | Exact,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100011,dog harness,EXACT,dog food,240,8,10.39,0,0.0,SP | NH-M | Exact,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100011,dog harness,EXACT,dog harness,172920,908,1016.87,123,3319.77,SP | NH-M | Exact,0.3063,0.1355,0.3266,0,Monitor
+client_b,LM-NH-M,100011,dog harness,EXACT,fountain pump replacement,270,9,9.27,0,0.0,SP | NH-M | Exact,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100011,no pull dog harness,EXACT,cat tree for large cats,270,9,9.88,0,0.0,SP | NH-M | Exact,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100011,no pull dog harness,EXACT,dog food,510,17,19.05,0,0.0,SP | NH-M | Exact,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100011,no pull dog harness,EXACT,fountain pump replacement,210,7,7.9,0,0.0,SP | NH-M | Exact,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100011,no pull dog harness,EXACT,no pull dog harness,165783,867,950.69,125,3373.75,SP | NH-M | Exact,0.2818,0.1442,0.3266,0,Monitor
+client_b,LM-NH-M,100011,dog harness medium,EXACT,cat tree for large cats,210,7,8.33,0,0.0,SP | NH-M | Exact,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100011,dog harness medium,EXACT,dog food,510,17,20.59,0,0.0,SP | NH-M | Exact,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100011,dog harness medium,EXACT,dog harness medium,173817,941,1056.62,135,3643.65,SP | NH-M | Exact,0.29,0.1435,0.3266,0,Monitor
+client_b,LM-NH-M,100011,dog harness medium,EXACT,fountain pump replacement,150,5,5.18,0,0.0,SP | NH-M | Exact,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness,BROAD,cat tree for large cats,210,7,5.95,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness,BROAD,dog food,720,24,19.3,0,0.0,SP | NH-M | Broad,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100012,dog harness,BROAD,dog harness,49227,250,202.92,20,539.8,SP | NH-M | Broad,0.3759,0.08,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness,BROAD,dog harness medium,3651,20,16.75,3,80.97,SP | NH-M | Broad,0.2069,0.15,0.3266,0,Harvest to exact campaign
+client_b,LM-NH-M,100012,dog harness,BROAD,dog vest harness,650,3,2.38,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness,BROAD,fountain pump replacement,120,4,3.33,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness,BROAD,no pull dog harness,22370,113,93.58,7,188.93,SP | NH-M | Broad,0.4953,0.0619,0.3266,0,Lower bid / negative phrase
+client_b,LM-NH-M,100012,dog harness,BROAD,reflective dog harness,1426,7,6.34,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,cat tree for large cats,180,6,5.68,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,dog food,510,17,13.82,0,0.0,SP | NH-M | Broad,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,dog harness,45579,239,200.47,26,701.74,SP | NH-M | Broad,0.2857,0.1088,0.3266,0,Monitor
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,dog harness medium,3796,21,16.94,5,134.95,SP | NH-M | Broad,0.1255,0.2381,0.3266,0,Harvest to exact campaign
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,dog vest harness,1698,9,7.64,2,53.98,SP | NH-M | Broad,0.1415,0.2222,0.3266,0,Monitor
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,fountain pump replacement,60,2,1.59,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,no pull dog harness,17441,94,79.22,6,161.94,SP | NH-M | Broad,0.4892,0.0638,0.3266,0,Monitor
+client_b,LM-NH-M,100012,no pull dog harness,BROAD,reflective dog harness,2796,15,12.04,2,53.98,SP | NH-M | Broad,0.223,0.1333,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness medium,BROAD,cat tree for large cats,300,10,8.72,0,0.0,SP | NH-M | Broad,,0.0,0.3266,1,Monitor
+client_b,LM-NH-M,100012,dog harness medium,BROAD,dog food,690,23,18.49,0,0.0,SP | NH-M | Broad,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100012,dog harness medium,BROAD,dog harness,47090,257,216.37,20,539.8,SP | NH-M | Broad,0.4008,0.0778,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness medium,BROAD,dog harness medium,6131,31,26.64,2,53.98,SP | NH-M | Broad,0.4935,0.0645,0.3266,0,Lower bid / negative phrase
+client_b,LM-NH-M,100012,dog harness medium,BROAD,dog vest harness,2377,12,10.51,1,26.99,SP | NH-M | Broad,0.3894,0.0833,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness medium,BROAD,fountain pump replacement,210,7,5.72,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness medium,BROAD,no pull dog harness,20681,110,94.29,13,350.87,SP | NH-M | Broad,0.2687,0.1182,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog harness medium,BROAD,reflective dog harness,2929,15,13.22,1,26.99,SP | NH-M | Broad,0.4898,0.0667,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog vest harness,BROAD,cat tree for large cats,480,16,13.56,0,0.0,SP | NH-M | Broad,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100012,dog vest harness,BROAD,dog food,510,17,14.57,0,0.0,SP | NH-M | Broad,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100012,dog vest harness,BROAD,dog harness,51652,262,224.52,24,647.76,SP | NH-M | Broad,0.3466,0.0916,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog vest harness,BROAD,dog harness medium,5275,28,23.13,3,80.97,SP | NH-M | Broad,0.2857,0.1071,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog vest harness,BROAD,dog vest harness,2461,14,11.75,0,0.0,SP | NH-M | Broad,,0.0,0.3266,1,Add as negative exact
+client_b,LM-NH-M,100012,dog vest harness,BROAD,fountain pump replacement,240,8,7.16,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog vest harness,BROAD,no pull dog harness,23164,120,101.68,8,215.92,SP | NH-M | Broad,0.4709,0.0667,0.3266,0,Monitor
+client_b,LM-NH-M,100012,dog vest harness,BROAD,reflective dog harness,968,5,4.62,0,0.0,SP | NH-M | Broad,,0.0,0.3266,0,Monitor
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,240,8,4.05,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,biodegradable poop bags,2367,12,7.02,1,13.99,SP | PB-360 | Auto,0.5018,0.0833,0.0967,0,Monitor
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,dog leash,810,27,15.12,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,dog poop bags,22818,128,74.49,13,181.87,SP | PB-360 | Auto,0.4096,0.1016,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,dog waste bags,4445,23,12.91,2,27.98,SP | PB-360 | Auto,0.4614,0.087,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,600,20,11.74,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,poop bag dispenser,1601,8,4.27,1,13.99,SP | PB-360 | Auto,0.3052,0.125,0.0967,0,Monitor
+client_b,LM-PB-360,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,poop bags,10462,57,32.36,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,330,11,6.38,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Monitor
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,biodegradable poop bags,2149,10,5.39,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Monitor
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog leash,1470,49,27.39,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog poop bags,18599,100,54.92,4,55.96,SP | PB-360 | Auto,0.9814,0.04,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog waste bags,3173,16,8.58,2,27.98,SP | PB-360 | Auto,0.3066,0.125,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,1110,37,21.65,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,poop bag dispenser,1786,10,5.77,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Monitor
+client_b,LM-PB-360,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,poop bags,6860,37,21.85,4,55.96,SP | PB-360 | Auto,0.3905,0.1081,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,210,7,4.04,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,biodegradable poop bags,2651,15,8.4,1,13.99,SP | PB-360 | Auto,0.6004,0.0667,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog leash,810,27,14.98,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog poop bags,20112,113,65.12,9,125.91,SP | PB-360 | Auto,0.5172,0.0796,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog waste bags,4922,27,15.4,2,27.98,SP | PB-360 | Auto,0.5504,0.0741,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,540,18,10.7,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,poop bag dispenser,1323,8,4.69,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,poop bags,9393,53,30.52,2,27.98,SP | PB-360 | Auto,1.0908,0.0377,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,240,8,4.8,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,biodegradable poop bags,1844,9,5.87,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,dog leash,1170,39,22.91,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,dog poop bags,17633,94,54.98,9,125.91,SP | PB-360 | Auto,0.4367,0.0957,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,dog waste bags,3781,20,12.33,4,55.96,SP | PB-360 | Auto,0.2203,0.2,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,780,26,16.11,0,0.0,SP | PB-360 | Auto,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,poop bag dispenser,1668,9,5.17,1,13.99,SP | PB-360 | Auto,0.3695,0.1111,0.0967,0,Monitor
+client_b,LM-PB-360,100007,complements,TARGETING_EXPRESSION_PREDEFINED,poop bags,11240,56,32.09,2,27.98,SP | PB-360 | Auto,1.1469,0.0357,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100008,dog poop bags,EXACT,automatic cat feeder,270,9,8.01,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100008,dog poop bags,EXACT,dog leash,690,23,20.87,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100008,dog poop bags,EXACT,dog poop bags,276949,1433,1309.99,328,4588.72,SP | PB-360 | Exact,0.2855,0.2289,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100008,dog poop bags,EXACT,dog water bowl,480,16,13.61,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100008,poop bags,EXACT,automatic cat feeder,90,3,2.58,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100008,poop bags,EXACT,dog leash,660,22,20.31,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100008,poop bags,EXACT,dog water bowl,330,11,9.88,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,1,Monitor
+client_b,LM-PB-360,100008,poop bags,EXACT,poop bags,257919,1345,1246.78,308,4308.92,SP | PB-360 | Exact,0.2893,0.229,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100008,dog waste bags,EXACT,automatic cat feeder,240,8,8.38,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,0,Monitor
+client_b,LM-PB-360,100008,dog waste bags,EXACT,dog leash,630,21,20.11,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100008,dog waste bags,EXACT,dog waste bags,275833,1420,1329.74,291,4071.09,SP | PB-360 | Exact,0.3266,0.2049,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100008,dog waste bags,EXACT,dog water bowl,330,11,10.96,0,0.0,SP | PB-360 | Exact,,0.0,0.0967,1,Monitor
+client_b,LM-PB-360,100009,dog poop bags,BROAD,automatic cat feeder,570,19,13.25,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,dog poop bags,BROAD,biodegradable poop bags,8521,45,31.54,2,27.98,SP | PB-360 | Broad,1.1272,0.0444,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog poop bags,BROAD,dog leash,2250,75,51.61,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,dog poop bags,BROAD,dog poop bags,53501,284,196.58,49,685.51,SP | PB-360 | Broad,0.2868,0.1725,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog poop bags,BROAD,dog waste bags,12548,66,48.62,7,97.93,SP | PB-360 | Broad,0.4965,0.1061,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog poop bags,BROAD,dog water bowl,1110,37,25.58,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,dog poop bags,BROAD,poop bag dispenser,5028,26,18.92,5,69.95,SP | PB-360 | Broad,0.2705,0.1923,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog poop bags,BROAD,poop bags,29784,154,108.9,17,237.83,SP | PB-360 | Broad,0.4579,0.1104,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,poop bags,BROAD,automatic cat feeder,600,20,13.76,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,poop bags,BROAD,biodegradable poop bags,8680,44,30.39,1,13.99,SP | PB-360 | Broad,2.1723,0.0227,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,poop bags,BROAD,dog leash,2250,75,51.95,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,poop bags,BROAD,dog poop bags,60101,310,217.79,40,559.6,SP | PB-360 | Broad,0.3892,0.129,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,poop bags,BROAD,dog waste bags,13767,70,47.71,6,83.94,SP | PB-360 | Broad,0.5684,0.0857,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,poop bags,BROAD,dog water bowl,1380,46,31.92,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,poop bags,BROAD,poop bag dispenser,4643,25,17.62,6,83.94,SP | PB-360 | Broad,0.2099,0.24,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,poop bags,BROAD,poop bags,28874,147,101.53,16,223.84,SP | PB-360 | Broad,0.4536,0.1088,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog waste bags,BROAD,automatic cat feeder,450,15,10.66,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,dog waste bags,BROAD,biodegradable poop bags,3881,21,15.18,1,13.99,SP | PB-360 | Broad,1.0851,0.0476,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog waste bags,BROAD,dog leash,2070,69,49.95,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,dog waste bags,BROAD,dog poop bags,56822,298,207.76,36,503.64,SP | PB-360 | Broad,0.4125,0.1208,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog waste bags,BROAD,dog waste bags,8839,49,35.69,11,153.89,SP | PB-360 | Broad,0.2319,0.2245,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog waste bags,BROAD,dog water bowl,1170,39,27.54,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,dog waste bags,BROAD,poop bag dispenser,5056,26,18.1,2,27.98,SP | PB-360 | Broad,0.6469,0.0769,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,dog waste bags,BROAD,poop bags,27444,147,104.62,12,167.88,SP | PB-360 | Broad,0.6232,0.0816,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,automatic cat feeder,600,20,13.7,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,biodegradable poop bags,5493,28,18.94,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,dog leash,2220,74,51.23,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,dog poop bags,54399,299,204.58,13,181.87,SP | PB-360 | Broad,1.1249,0.0435,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,dog waste bags,10460,54,36.1,4,55.96,SP | PB-360 | Broad,0.6451,0.0741,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,dog water bowl,1290,43,28.93,0,0.0,SP | PB-360 | Broad,,0.0,0.0967,1,Add as negative exact
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,poop bag dispenser,5352,30,21.25,2,27.98,SP | PB-360 | Broad,0.7595,0.0667,0.0967,0,Lower bid / negative phrase
+client_b,LM-PB-360,100009,biodegradable poop bags,BROAD,poop bags,27503,148,100.74,7,97.93,SP | PB-360 | Broad,1.0287,0.0473,0.0967,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,cat litter,150,5,2.91,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,dog enrichment toys,3157,16,10.34,1,22.99,SP | PZ-L2 | Auto,0.4498,0.0625,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,dog leash,30,1,0.76,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,90,3,2.16,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,dog puzzle toy,4385,24,16.0,1,22.99,SP | PZ-L2 | Auto,0.696,0.0417,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,dog toys for boredom,3949,20,12.86,2,45.98,SP | PZ-L2 | Auto,0.2797,0.1,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,interactive dog toys,9922,53,34.13,2,45.98,SP | PZ-L2 | Auto,0.7423,0.0377,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,treat dispensing dog toy,493,3,1.99,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat litter,90,3,2.07,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog enrichment toys,1902,11,6.97,1,22.99,SP | PZ-L2 | Auto,0.3032,0.0909,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog leash,30,1,0.76,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,240,8,4.94,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog puzzle toy,3894,22,14.05,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog toys for boredom,2497,13,7.54,3,68.97,SP | PZ-L2 | Auto,0.1093,0.2308,0.3087,0,Harvest to exact campaign
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,interactive dog toys,8202,45,28.65,6,137.94,SP | PZ-L2 | Auto,0.2077,0.1333,0.3087,0,Harvest to exact campaign
+client_b,LM-PZ-L2,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,treat dispensing dog toy,2957,15,8.89,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat litter,90,3,1.8,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog enrichment toys,4188,21,13.52,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog leash,60,2,1.3,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,210,7,4.33,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog puzzle toy,6887,36,22.57,1,22.99,SP | PZ-L2 | Auto,0.9817,0.0278,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog toys for boredom,1710,10,6.6,1,22.99,SP | PZ-L2 | Auto,0.2871,0.1,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,interactive dog toys,8502,43,26.55,1,22.99,SP | PZ-L2 | Auto,1.1548,0.0233,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,treat dispensing dog toy,1063,6,3.86,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,cat litter,300,10,6.03,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,1,Monitor
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,dog enrichment toys,3242,17,11.43,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,dog leash,120,4,2.03,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,510,17,11.47,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,dog puzzle toy,4454,23,14.58,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,dog toys for boredom,2234,12,7.35,1,22.99,SP | PZ-L2 | Auto,0.3197,0.0833,0.3087,0,Monitor
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,interactive dog toys,7423,37,24.59,1,22.99,SP | PZ-L2 | Auto,1.0696,0.027,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100016,complements,TARGETING_EXPRESSION_PREDEFINED,treat dispensing dog toy,1509,8,4.92,0,0.0,SP | PZ-L2 | Auto,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,interactive dog toys,EXACT,cat litter,180,6,6.8,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,interactive dog toys,EXACT,dog leash,150,5,5.43,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,interactive dog toys,EXACT,dog nail clippers for large dogs,330,11,12.0,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,1,Monitor
+client_b,LM-PZ-L2,100017,interactive dog toys,EXACT,interactive dog toys,113019,583,614.17,95,2184.05,SP | PZ-L2 | Exact,0.2812,0.163,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,dog puzzle toy,EXACT,cat litter,300,10,10.79,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,1,Monitor
+client_b,LM-PZ-L2,100017,dog puzzle toy,EXACT,dog leash,30,1,0.82,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,dog puzzle toy,EXACT,dog nail clippers for large dogs,210,7,7.51,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,dog puzzle toy,EXACT,dog puzzle toy,118302,639,655.05,105,2413.95,SP | PZ-L2 | Exact,0.2714,0.1643,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,dog enrichment toys,EXACT,cat litter,150,5,5.04,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,dog enrichment toys,EXACT,dog enrichment toys,119795,636,651.19,114,2620.86,SP | PZ-L2 | Exact,0.2485,0.1792,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,dog enrichment toys,EXACT,dog leash,120,4,4.21,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100017,dog enrichment toys,EXACT,dog nail clippers for large dogs,300,10,10.48,0,0.0,SP | PZ-L2 | Exact,,0.0,0.3087,1,Monitor
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,cat litter,180,6,4.76,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,dog enrichment toys,8318,45,34.53,3,68.97,SP | PZ-L2 | Broad,0.5007,0.0667,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,dog leash,180,6,4.6,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,dog nail clippers for large dogs,450,15,11.64,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,dog puzzle toy,12250,63,47.5,10,229.9,SP | PZ-L2 | Broad,0.2066,0.1587,0.3087,0,Harvest to exact campaign
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,dog toys for boredom,8346,43,31.72,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,interactive dog toys,21213,111,80.55,11,252.89,SP | PZ-L2 | Broad,0.3185,0.0991,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,interactive dog toys,BROAD,treat dispensing dog toy,4115,20,14.2,5,114.95,SP | PZ-L2 | Broad,0.1235,0.25,0.3087,0,Harvest to exact campaign
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,cat litter,180,6,3.89,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,dog enrichment toys,9934,51,38.53,8,183.92,SP | PZ-L2 | Broad,0.2095,0.1569,0.3087,0,Harvest to exact campaign
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,dog leash,120,4,2.99,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,dog nail clippers for large dogs,450,15,12.06,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,dog puzzle toy,12633,63,47.41,4,91.96,SP | PZ-L2 | Broad,0.5156,0.0635,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,dog toys for boredom,5615,31,24.42,2,45.98,SP | PZ-L2 | Broad,0.5311,0.0645,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,interactive dog toys,24228,124,95.84,10,229.9,SP | PZ-L2 | Broad,0.4169,0.0806,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog puzzle toy,BROAD,treat dispensing dog toy,5269,26,20.85,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,cat litter,150,5,3.66,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,dog enrichment toys,7958,41,31.24,5,114.95,SP | PZ-L2 | Broad,0.2718,0.122,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,dog leash,210,7,4.77,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,dog nail clippers for large dogs,450,15,11.22,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,dog puzzle toy,12492,65,50.67,6,137.94,SP | PZ-L2 | Broad,0.3673,0.0923,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,dog toys for boredom,7621,37,28.22,6,137.94,SP | PZ-L2 | Broad,0.2046,0.1622,0.3087,0,Harvest to exact campaign
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,interactive dog toys,22430,115,89.13,10,229.9,SP | PZ-L2 | Broad,0.3877,0.087,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog enrichment toys,BROAD,treat dispensing dog toy,6804,35,26.91,4,91.96,SP | PZ-L2 | Broad,0.2926,0.1143,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,cat litter,300,10,7.4,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,1,Monitor
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,dog enrichment toys,10179,53,40.2,1,22.99,SP | PZ-L2 | Broad,1.7486,0.0189,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,dog leash,120,4,2.46,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,dog nail clippers for large dogs,570,19,14.79,0,0.0,SP | PZ-L2 | Broad,,0.0,0.3087,1,Add as negative exact
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,dog puzzle toy,12575,63,48.91,3,68.97,SP | PZ-L2 | Broad,0.7091,0.0476,0.3087,0,Lower bid / negative phrase
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,dog toys for boredom,7396,40,31.05,3,68.97,SP | PZ-L2 | Broad,0.4502,0.075,0.3087,0,Monitor
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,interactive dog toys,22387,119,89.94,16,367.84,SP | PZ-L2 | Broad,0.2445,0.1345,0.3087,0,Harvest to exact campaign
+client_b,LM-PZ-L2,100018,dog toys for boredom,BROAD,treat dispensing dog toy,5772,30,23.04,1,22.99,SP | PZ-L2 | Broad,1.0022,0.0333,0.3087,0,Lower bid / negative phrase
+client_b,LM-SF-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,150,5,2.64,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,90,3,1.8,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,dog bowl,8021,45,23.22,2,31.98,SP | SF-01 | Auto,0.7261,0.0444,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,puzzle feeder for dogs,1357,7,3.61,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,slow feeder,1884,9,4.84,1,15.99,SP | SF-01 | Auto,0.3027,0.1111,0.2979,0,Monitor
+client_b,LM-SF-01,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,slow feeder dog bowl,7155,37,19.49,3,47.97,SP | SF-01 | Auto,0.4063,0.0811,0.2979,0,Monitor
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,anti gulp dog bowl,357,2,0.86,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,270,9,4.94,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,210,7,3.58,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog bowl,6971,40,21.64,1,15.99,SP | SF-01 | Auto,1.3533,0.025,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,60,2,0.95,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,puzzle feeder for dogs,608,3,1.61,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,slow feeder,1793,10,4.96,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,1,Monitor
+client_b,LM-SF-01,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,slow feeder dog bowl,4042,22,12.06,1,15.99,SP | SF-01 | Auto,0.7542,0.0455,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,anti gulp dog bowl,509,3,1.61,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,180,6,3.22,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,30,1,0.51,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog bowl,8965,47,24.6,2,31.98,SP | SF-01 | Auto,0.7692,0.0426,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,60,2,1.09,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,puzzle feeder for dogs,926,4,1.79,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,slow feeder,2288,12,6.51,1,15.99,SP | SF-01 | Auto,0.4071,0.0833,0.2979,0,Monitor
+client_b,LM-SF-01,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,slow feeder dog bowl,6369,34,18.28,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,1,Add as negative exact
+client_b,LM-SF-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,automatic cat feeder,270,9,4.9,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,dog bed for small dogs,180,6,3.15,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,dog bowl,6184,31,16.96,2,31.98,SP | SF-01 | Auto,0.5303,0.0645,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,120,4,2.03,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,puzzle feeder for dogs,387,3,1.58,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,slow feeder,2229,13,7.1,0,0.0,SP | SF-01 | Auto,,0.0,0.2979,1,Add as negative exact
+client_b,LM-SF-01,100022,complements,TARGETING_EXPRESSION_PREDEFINED,slow feeder dog bowl,4357,26,14.81,1,15.99,SP | SF-01 | Auto,0.9262,0.0385,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100023,dog bowl,EXACT,automatic cat feeder,210,7,5.94,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,dog bowl,EXACT,dog bed for small dogs,180,6,4.78,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,dog bowl,EXACT,dog bowl,95146,514,432.99,27,431.73,SP | SF-01 | Exact,1.0029,0.0525,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100023,dog bowl,EXACT,dog nail clippers for large dogs,30,1,1.07,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,slow feeder dog bowl,EXACT,automatic cat feeder,210,7,6.24,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,slow feeder dog bowl,EXACT,dog bed for small dogs,120,4,3.21,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,slow feeder dog bowl,EXACT,dog nail clippers for large dogs,210,7,6.28,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,slow feeder dog bowl,EXACT,slow feeder dog bowl,97696,505,433.69,33,527.67,SP | SF-01 | Exact,0.8219,0.0653,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100023,slow feeder,EXACT,automatic cat feeder,270,9,8.38,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,slow feeder,EXACT,dog bed for small dogs,240,8,6.05,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,slow feeder,EXACT,dog nail clippers for large dogs,30,1,0.71,0,0.0,SP | SF-01 | Exact,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100023,slow feeder,EXACT,slow feeder,103222,547,470.9,38,607.62,SP | SF-01 | Exact,0.775,0.0695,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,dog bowl,BROAD,anti gulp dog bowl,923,5,3.34,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,dog bowl,BROAD,automatic cat feeder,360,12,8.09,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,1,Add as negative exact
+client_b,LM-SF-01,100024,dog bowl,BROAD,dog bed for small dogs,120,4,2.65,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,dog bowl,BROAD,dog bowl,22703,123,79.49,2,31.98,SP | SF-01 | Broad,2.4856,0.0163,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,dog bowl,BROAD,dog nail clippers for large dogs,270,9,5.92,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,dog bowl,BROAD,puzzle feeder for dogs,1843,10,6.11,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,1,Monitor
+client_b,LM-SF-01,100024,dog bowl,BROAD,slow feeder,5549,30,19.98,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,1,Add as negative exact
+client_b,LM-SF-01,100024,dog bowl,BROAD,slow feeder dog bowl,12552,70,44.59,2,31.98,SP | SF-01 | Broad,1.3943,0.0286,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,anti gulp dog bowl,1018,5,3.83,1,15.99,SP | SF-01 | Broad,0.2395,0.2,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,automatic cat feeder,450,15,10.14,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,1,Add as negative exact
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,dog bed for small dogs,60,2,1.37,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,dog bowl,19521,103,68.29,6,95.94,SP | SF-01 | Broad,0.7118,0.0583,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,dog nail clippers for large dogs,60,2,1.19,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,puzzle feeder for dogs,1658,10,6.34,1,15.99,SP | SF-01 | Broad,0.3965,0.1,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,slow feeder,7817,40,24.98,3,47.97,SP | SF-01 | Broad,0.5207,0.075,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,slow feeder dog bowl,BROAD,slow feeder dog bowl,12907,66,43.56,4,63.96,SP | SF-01 | Broad,0.6811,0.0606,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,slow feeder,BROAD,anti gulp dog bowl,1106,6,4.29,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder,BROAD,automatic cat feeder,210,7,4.27,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder,BROAD,dog bed for small dogs,180,6,3.87,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder,BROAD,dog bowl,19225,103,67.44,10,159.9,SP | SF-01 | Broad,0.4218,0.0971,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder,BROAD,dog nail clippers for large dogs,90,3,2.26,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder,BROAD,puzzle feeder for dogs,1912,10,6.33,1,15.99,SP | SF-01 | Broad,0.3959,0.1,0.2979,0,Monitor
+client_b,LM-SF-01,100024,slow feeder,BROAD,slow feeder,6001,31,19.8,2,31.98,SP | SF-01 | Broad,0.6191,0.0645,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,slow feeder,BROAD,slow feeder dog bowl,13710,76,49.67,1,15.99,SP | SF-01 | Broad,3.1063,0.0132,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,anti gulp dog bowl,812,5,3.28,1,15.99,SP | SF-01 | Broad,0.2051,0.2,0.2979,0,Monitor
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,automatic cat feeder,450,15,9.86,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,1,Add as negative exact
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,dog bed for small dogs,270,9,5.79,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,dog bowl,21790,113,69.96,4,63.96,SP | SF-01 | Broad,1.0938,0.0354,0.2979,0,Lower bid / negative phrase
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,dog nail clippers for large dogs,90,3,1.8,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,puzzle feeder for dogs,1788,9,6.07,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,0,Monitor
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,slow feeder,6548,35,21.63,0,0.0,SP | SF-01 | Broad,,0.0,0.2979,1,Add as negative exact
+client_b,LM-SF-01,100024,puzzle feeder for dogs,BROAD,slow feeder dog bowl,12635,68,44.24,3,47.97,SP | SF-01 | Broad,0.9222,0.0441,0.2979,0,Lower bid / negative phrase
+client_b,LM-SP-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,cat scratcher,1835,10,8.16,1,32.99,SP | SP-32 | Auto,0.2473,0.1,0.193,0,Monitor
+client_b,LM-SP-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,cat scratching post,1374,8,6.02,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,cat tree,2522,14,10.88,0,0.0,SP | SP-32 | Auto,,0.0,0.193,1,Add as negative exact
+client_b,LM-SP-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,dog food,150,5,3.68,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,120,4,3.15,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,sisal scratching post,221,1,0.84,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,tall cat scratching post,375,2,1.32,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat scratcher,2824,15,11.65,0,0.0,SP | SP-32 | Auto,,0.0,0.193,1,Add as negative exact
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat scratching post,2326,12,10.01,4,131.96,SP | SP-32 | Auto,0.0759,0.3333,0.193,0,Harvest to exact campaign
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,cat tree,3786,21,16.92,1,32.99,SP | SP-32 | Auto,0.5129,0.0476,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog food,180,6,4.65,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,30,1,0.82,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,60,2,1.67,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,sisal scratching post,247,1,0.71,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,tall cat scratching post,874,4,3.47,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat scratcher,3540,18,13.78,1,32.99,SP | SP-32 | Auto,0.4177,0.0556,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat scratching post,3657,18,14.46,1,32.99,SP | SP-32 | Auto,0.4383,0.0556,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,cat tree,2924,16,12.06,0,0.0,SP | SP-32 | Auto,,0.0,0.193,1,Add as negative exact
+client_b,LM-SP-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog food,60,2,1.43,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,30,1,0.97,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,60,2,1.39,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,tall cat scratching post,1142,5,3.86,1,32.99,SP | SP-32 | Auto,0.117,0.2,0.193,0,Monitor
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,cat scratcher,2533,14,10.48,2,65.98,SP | SP-32 | Auto,0.1588,0.1429,0.193,0,Monitor
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,cat scratching post,2821,15,11.07,2,65.98,SP | SP-32 | Auto,0.1678,0.1333,0.193,0,Monitor
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,cat tree,3478,18,12.86,0,0.0,SP | SP-32 | Auto,,0.0,0.193,1,Add as negative exact
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,dog food,270,9,6.89,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,dog nail clippers for large dogs,30,1,0.82,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,dog water bowl,60,2,1.56,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,sisal scratching post,190,1,0.56,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100013,complements,TARGETING_EXPRESSION_PREDEFINED,tall cat scratching post,1155,7,4.85,0,0.0,SP | SP-32 | Auto,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat scratching post,EXACT,cat scratching post,56910,286,349.18,43,1418.57,SP | SP-32 | Exact,0.2461,0.1503,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat scratching post,EXACT,dog food,240,8,9.73,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat scratching post,EXACT,dog nail clippers for large dogs,30,1,1.03,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat scratching post,EXACT,dog water bowl,90,3,4.7,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat tree,EXACT,cat tree,57921,305,375.19,3,98.97,SP | SP-32 | Exact,3.7909,0.0098,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100014,cat tree,EXACT,dog food,180,6,7.58,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat tree,EXACT,dog nail clippers for large dogs,30,1,0.89,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat tree,EXACT,dog water bowl,150,5,5.64,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat scratcher,EXACT,cat scratcher,64289,326,384.43,30,989.7,SP | SP-32 | Exact,0.3884,0.092,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100014,cat scratcher,EXACT,dog food,150,5,6.19,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat scratcher,EXACT,dog nail clippers for large dogs,90,3,3.71,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100014,cat scratcher,EXACT,dog water bowl,30,1,1.17,0,0.0,SP | SP-32 | Exact,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratching post,BROAD,cat scratcher,6755,36,32.39,2,65.98,SP | SP-32 | Broad,0.4909,0.0556,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,cat scratching post,BROAD,cat scratching post,7954,41,35.58,6,197.94,SP | SP-32 | Broad,0.1798,0.1463,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratching post,BROAD,cat tree,8631,46,41.75,1,32.99,SP | SP-32 | Broad,1.2655,0.0217,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,cat scratching post,BROAD,dog food,270,9,7.82,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratching post,BROAD,dog nail clippers for large dogs,30,1,1.12,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratching post,BROAD,dog water bowl,150,5,4.84,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratching post,BROAD,sisal scratching post,630,3,2.6,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratching post,BROAD,tall cat scratching post,1467,8,7.3,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat tree,BROAD,cat scratcher,7564,42,41.4,1,32.99,SP | SP-32 | Broad,1.2549,0.0238,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,cat tree,BROAD,cat scratching post,9366,51,47.54,3,98.97,SP | SP-32 | Broad,0.4803,0.0588,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,cat tree,BROAD,cat tree,10128,55,48.7,1,32.99,SP | SP-32 | Broad,1.4762,0.0182,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,cat tree,BROAD,dog food,210,7,6.55,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat tree,BROAD,dog nail clippers for large dogs,90,3,2.71,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat tree,BROAD,dog water bowl,90,3,2.94,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat tree,BROAD,sisal scratching post,245,1,0.82,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat tree,BROAD,tall cat scratching post,1461,8,7.9,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratcher,BROAD,cat scratcher,5920,32,30.46,3,98.97,SP | SP-32 | Broad,0.3078,0.0938,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,cat scratcher,BROAD,cat scratching post,8862,48,43.71,2,65.98,SP | SP-32 | Broad,0.6625,0.0417,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,cat scratcher,BROAD,cat tree,6983,37,36.21,0,0.0,SP | SP-32 | Broad,,0.0,0.193,1,Add as negative exact
+client_b,LM-SP-32,100015,cat scratcher,BROAD,dog food,90,3,3.11,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratcher,BROAD,dog nail clippers for large dogs,90,3,2.73,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratcher,BROAD,dog water bowl,300,10,9.08,0,0.0,SP | SP-32 | Broad,,0.0,0.193,1,Monitor
+client_b,LM-SP-32,100015,cat scratcher,BROAD,sisal scratching post,553,3,3.13,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,cat scratcher,BROAD,tall cat scratching post,1185,6,5.77,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,tall cat scratching post,BROAD,cat scratcher,6885,38,35.7,3,98.97,SP | SP-32 | Broad,0.3607,0.0789,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,tall cat scratching post,BROAD,cat scratching post,9952,54,51.47,2,65.98,SP | SP-32 | Broad,0.7801,0.037,0.193,0,Lower bid / negative phrase
+client_b,LM-SP-32,100015,tall cat scratching post,BROAD,cat tree,7176,38,33.96,4,131.96,SP | SP-32 | Broad,0.2574,0.1053,0.193,0,Monitor
+client_b,LM-SP-32,100015,tall cat scratching post,BROAD,dog food,210,7,6.92,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,tall cat scratching post,BROAD,dog water bowl,120,4,3.2,0,0.0,SP | SP-32 | Broad,,0.0,0.193,0,Monitor
+client_b,LM-SP-32,100015,tall cat scratching post,BROAD,sisal scratching post,1024,5,4.73,1,32.99,SP | SP-32 | Broad,0.1434,0.2,0.193,0,Monitor
+client_b,LM-SP-32,100015,tall cat scratching post,BROAD,tall cat scratching post,1490,8,6.86,1,32.99,SP | SP-32 | Broad,0.2079,0.125,0.193,0,Monitor

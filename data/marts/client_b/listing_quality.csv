@@ -1,0 +1,11 @@
+client_id,sku,title_length,bullet_count,description_length,image_count,has_video,has_aplus,star_rating,review_count,keyword_coverage,listing_score
+client_b,LM-DB-L,107,5,1600,9,1,1,4.7,5210,1.0,100.0
+client_b,LM-CF-2L,82,5,1600,8,0,1,4.4,2380,1.0,91.3
+client_b,LM-PB-360,80,5,1600,7,0,1,4.8,9120,1.0,95.0
+client_b,LM-NH-M,85,5,1600,8,0,1,4.2,3305,1.0,88.8
+client_b,LM-SP-32,60,5,650,6,0,0,4.4,1190,0.6279594137542277,66.2
+client_b,LM-PZ-L2,90,5,1600,8,1,1,4.6,740,0.8562475868009148,94.6
+client_b,LM-HR-01,86,5,1600,8,1,1,4.5,6800,0.7933003425961173,93.4
+client_b,LM-SF-01,23,3,180,3,0,0,4.3,380,0.14286126583739792,32.4
+client_b,LM-GB-01,78,4,650,6,0,0,4.4,520,0.15456674473067916,55.7
+client_b,LM-NG-01,87,5,1600,8,0,1,4.4,2140,1.0,91.3

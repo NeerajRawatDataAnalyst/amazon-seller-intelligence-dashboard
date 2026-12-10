@@ -1,0 +1,51 @@
+client_id,sku,keyword,search_volume_monthly,relevance_score
+client_b,LM-DB-L,orthopedic dog bed,90500,1.0
+client_b,LM-DB-L,dog bed large,165000,1.0
+client_b,LM-DB-L,memory foam dog bed,49500,1.0
+client_b,LM-DB-L,washable dog bed,22200,0.9
+client_b,LM-DB-L,dog crate bed,60500,0.5
+client_b,LM-CF-2L,cat water fountain,201000,1.0
+client_b,LM-CF-2L,pet water fountain,74000,1.0
+client_b,LM-CF-2L,cat fountain,60500,1.0
+client_b,LM-CF-2L,water fountain for cats,27100,1.0
+client_b,LM-CF-2L,cat water bowl,49500,0.6
+client_b,LM-PB-360,dog poop bags,246000,1.0
+client_b,LM-PB-360,poop bags,110000,1.0
+client_b,LM-PB-360,dog waste bags,49500,1.0
+client_b,LM-PB-360,biodegradable poop bags,40500,0.6
+client_b,LM-PB-360,poop bag dispenser,27100,0.8
+client_b,LM-NH-M,no pull dog harness,165000,1.0
+client_b,LM-NH-M,dog harness,368000,1.0
+client_b,LM-NH-M,dog harness medium,40500,1.0
+client_b,LM-NH-M,reflective dog harness,14800,0.9
+client_b,LM-NH-M,dog vest harness,18100,0.9
+client_b,LM-SP-32,cat scratching post,135000,1.0
+client_b,LM-SP-32,tall cat scratching post,22200,1.0
+client_b,LM-SP-32,sisal scratching post,9900,1.0
+client_b,LM-SP-32,cat scratcher,110000,0.9
+client_b,LM-SP-32,cat tree,301000,0.4
+client_b,LM-PZ-L2,dog puzzle toy,74000,1.0
+client_b,LM-PZ-L2,interactive dog toys,135000,1.0
+client_b,LM-PZ-L2,dog enrichment toys,49500,1.0
+client_b,LM-PZ-L2,treat dispensing dog toy,33100,0.9
+client_b,LM-PZ-L2,dog toys for boredom,60500,0.8
+client_b,LM-HR-01,pet hair remover,165000,1.0
+client_b,LM-HR-01,dog hair remover,74000,1.0
+client_b,LM-HR-01,lint roller for pet hair,90500,0.9
+client_b,LM-HR-01,cat hair remover,40500,1.0
+client_b,LM-HR-01,pet hair remover for couch,33100,1.0
+client_b,LM-SF-01,slow feeder dog bowl,110000,1.0
+client_b,LM-SF-01,slow feeder,49500,1.0
+client_b,LM-SF-01,dog bowl,201000,0.8
+client_b,LM-SF-01,puzzle feeder for dogs,18100,0.9
+client_b,LM-SF-01,anti gulp dog bowl,9900,1.0
+client_b,LM-GB-01,dog brush,201000,1.0
+client_b,LM-GB-01,slicker brush,40500,1.0
+client_b,LM-GB-01,deshedding brush,60500,1.0
+client_b,LM-GB-01,cat brush,90500,0.9
+client_b,LM-GB-01,self cleaning slicker brush,22200,1.0
+client_b,LM-NG-01,dog nail grinder,110000,1.0
+client_b,LM-NG-01,dog nail trimmer,201000,0.9
+client_b,LM-NG-01,pet nail grinder,33100,1.0
+client_b,LM-NG-01,quiet dog nail grinder,14800,1.0
+client_b,LM-NG-01,cat nail clipper,60500,0.4

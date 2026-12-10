@@ -1,0 +1,8 @@
+client_id,sku,keyword,search_volume_monthly,relevance_score,in_title,in_bullets,in_backend,latest_rank,is_indexed
+client_a,NP-GP-SS,garlic crusher,18100,0.9,0,0,0,103.0,1
+client_a,NP-HK-01,cilantro keeper,4400,0.9,0,0,0,24.0,1
+client_a,NP-HK-01,asparagus keeper,2900,0.8,0,0,0,,0
+client_a,NP-KS-01,kitchen knife sharpener,40500,1.0,0,0,0,,0
+client_a,NP-KS-01,3 stage knife sharpener,14800,1.0,0,0,0,,0
+client_a,NP-KS-01,knife sharpening tool,18100,0.9,0,0,0,,0
+client_a,NP-SR-24,spice drawer organizer,22200,0.9,0,0,0,26.0,1

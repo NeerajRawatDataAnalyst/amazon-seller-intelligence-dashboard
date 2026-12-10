@@ -1,0 +1,11 @@
+client_id,sku,our_price,min_competitor_price,avg_competitor_price,premium_vs_cheapest,cheapest_competitor
+client_a,NP-BM-2PK,12.99,11.94,12.94,0.0879,Cookwell
+client_a,NP-CB-3PC,36.99,32.66,35.56,0.1326,Kitchora
+client_a,NP-FS-10,39.99,41.31,41.8,-0.032,Cookwell
+client_a,NP-GP-SS,19.99,14.84,17.8,0.347,Zestique
+client_a,NP-HK-01,21.99,22.55,23.1,-0.0248,Zestique
+client_a,NP-KS-01,17.99,16.83,17.53,0.0689,Urban Hearth
+client_a,NP-PK-1L,44.99,43.6,48.8,0.0319,Bellmont Home
+client_a,NP-SR-24,29.99,26.94,31.61,0.1132,Zestique
+client_a,NP-US-12,27.99,29.97,30.16,-0.0661,Bellmont Home
+client_a,NP-WB-32,24.99,23.63,26.34,0.0576,Urban Hearth

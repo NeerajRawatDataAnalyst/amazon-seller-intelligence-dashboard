@@ -1,0 +1,111 @@
+client_id,target_id,ad_group_id,campaign_id,keyword_text,match_type,bid,state
+client_b,300001,200001,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,1.88,enabled
+client_b,300002,200001,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.88,enabled
+client_b,300003,200001,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.88,enabled
+client_b,300004,200001,100001,complements,TARGETING_EXPRESSION_PREDEFINED,1.88,enabled
+client_b,300005,200002,100002,dog bed large,EXACT,3.01,enabled
+client_b,300006,200002,100002,orthopedic dog bed,EXACT,3.01,enabled
+client_b,300007,200002,100002,memory foam dog bed,EXACT,3.01,enabled
+client_b,300008,200003,100003,dog bed large,BROAD,2.26,enabled
+client_b,300009,200003,100003,orthopedic dog bed,BROAD,2.26,enabled
+client_b,300010,200003,100003,memory foam dog bed,BROAD,2.26,enabled
+client_b,300011,200003,100003,dog crate bed,BROAD,2.26,enabled
+client_b,300012,200004,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_b,300013,200004,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_b,300014,200004,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_b,300015,200004,100004,complements,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_b,300016,200005,100005,cat water fountain,EXACT,1.67,enabled
+client_b,300017,200005,100005,pet water fountain,EXACT,1.67,enabled
+client_b,300018,200005,100005,cat fountain,EXACT,1.67,enabled
+client_b,300019,200006,100006,cat water fountain,BROAD,1.25,enabled
+client_b,300020,200006,100006,pet water fountain,BROAD,1.25,enabled
+client_b,300021,200006,100006,cat fountain,BROAD,1.25,enabled
+client_b,300022,200006,100006,cat water bowl,BROAD,1.25,enabled
+client_b,300023,200007,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,0.81,enabled
+client_b,300024,200007,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.81,enabled
+client_b,300025,200007,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.81,enabled
+client_b,300026,200007,100007,complements,TARGETING_EXPRESSION_PREDEFINED,0.81,enabled
+client_b,300027,200008,100008,dog poop bags,EXACT,1.3,enabled
+client_b,300028,200008,100008,poop bags,EXACT,1.3,enabled
+client_b,300029,200008,100008,dog waste bags,EXACT,1.3,enabled
+client_b,300030,200009,100009,dog poop bags,BROAD,0.97,enabled
+client_b,300031,200009,100009,poop bags,BROAD,0.97,enabled
+client_b,300032,200009,100009,dog waste bags,BROAD,0.97,enabled
+client_b,300033,200009,100009,biodegradable poop bags,BROAD,0.97,enabled
+client_b,300034,200010,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,0.98,enabled
+client_b,300035,200010,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.98,enabled
+client_b,300036,200010,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.98,enabled
+client_b,300037,200010,100010,complements,TARGETING_EXPRESSION_PREDEFINED,0.98,enabled
+client_b,300038,200011,100011,dog harness,EXACT,1.57,enabled
+client_b,300039,200011,100011,no pull dog harness,EXACT,1.57,enabled
+client_b,300040,200011,100011,dog harness medium,EXACT,1.57,enabled
+client_b,300041,200012,100012,dog harness,BROAD,1.18,enabled
+client_b,300042,200012,100012,no pull dog harness,BROAD,1.18,enabled
+client_b,300043,200012,100012,dog harness medium,BROAD,1.18,enabled
+client_b,300044,200012,100012,dog vest harness,BROAD,1.18,enabled
+client_b,300045,200013,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,1.1,enabled
+client_b,300046,200013,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.1,enabled
+client_b,300047,200013,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.1,enabled
+client_b,300048,200013,100013,complements,TARGETING_EXPRESSION_PREDEFINED,1.1,enabled
+client_b,300049,200014,100014,cat scratching post,EXACT,1.76,enabled
+client_b,300050,200014,100014,cat tree,EXACT,1.76,enabled
+client_b,300051,200014,100014,cat scratcher,EXACT,1.76,enabled
+client_b,300052,200015,100015,cat scratching post,BROAD,1.32,enabled
+client_b,300053,200015,100015,cat tree,BROAD,1.32,enabled
+client_b,300054,200015,100015,cat scratcher,BROAD,1.32,enabled
+client_b,300055,200015,100015,tall cat scratching post,BROAD,1.32,enabled
+client_b,300056,200016,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,0.89,enabled
+client_b,300057,200016,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.89,enabled
+client_b,300058,200016,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.89,enabled
+client_b,300059,200016,100016,complements,TARGETING_EXPRESSION_PREDEFINED,0.89,enabled
+client_b,300060,200017,100017,interactive dog toys,EXACT,1.43,enabled
+client_b,300061,200017,100017,dog puzzle toy,EXACT,1.43,enabled
+client_b,300062,200017,100017,dog enrichment toys,EXACT,1.43,enabled
+client_b,300063,200018,100018,interactive dog toys,BROAD,1.07,enabled
+client_b,300064,200018,100018,dog puzzle toy,BROAD,1.07,enabled
+client_b,300065,200018,100018,dog enrichment toys,BROAD,1.07,enabled
+client_b,300066,200018,100018,dog toys for boredom,BROAD,1.07,enabled
+client_b,300067,200019,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_b,300068,200019,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_b,300069,200019,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_b,300070,200019,100019,complements,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_b,300071,200020,100020,pet hair remover,EXACT,1.5,enabled
+client_b,300072,200020,100020,lint roller for pet hair,EXACT,1.5,enabled
+client_b,300073,200020,100020,dog hair remover,EXACT,1.5,enabled
+client_b,300074,200021,100021,pet hair remover,BROAD,1.12,enabled
+client_b,300075,200021,100021,lint roller for pet hair,BROAD,1.12,enabled
+client_b,300076,200021,100021,dog hair remover,BROAD,1.12,enabled
+client_b,300077,200021,100021,cat hair remover,BROAD,1.12,enabled
+client_b,300078,200022,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,0.75,enabled
+client_b,300079,200022,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.75,enabled
+client_b,300080,200022,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.75,enabled
+client_b,300081,200022,100022,complements,TARGETING_EXPRESSION_PREDEFINED,0.75,enabled
+client_b,300082,200023,100023,dog bowl,EXACT,1.2,enabled
+client_b,300083,200023,100023,slow feeder dog bowl,EXACT,1.2,enabled
+client_b,300084,200023,100023,slow feeder,EXACT,1.2,enabled
+client_b,300085,200024,100024,dog bowl,BROAD,0.9,enabled
+client_b,300086,200024,100024,slow feeder dog bowl,BROAD,0.9,enabled
+client_b,300087,200024,100024,slow feeder,BROAD,0.9,enabled
+client_b,300088,200024,100024,puzzle feeder for dogs,BROAD,0.9,enabled
+client_b,300089,200025,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,0.77,enabled
+client_b,300090,200025,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.77,enabled
+client_b,300091,200025,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.77,enabled
+client_b,300092,200025,100025,complements,TARGETING_EXPRESSION_PREDEFINED,0.77,enabled
+client_b,300093,200026,100026,dog brush,EXACT,1.24,enabled
+client_b,300094,200026,100026,cat brush,EXACT,1.24,enabled
+client_b,300095,200026,100026,deshedding brush,EXACT,1.24,enabled
+client_b,300096,200027,100027,dog brush,BROAD,0.93,enabled
+client_b,300097,200027,100027,cat brush,BROAD,0.93,enabled
+client_b,300098,200027,100027,deshedding brush,BROAD,0.93,enabled
+client_b,300099,200027,100027,slicker brush,BROAD,0.93,enabled
+client_b,300100,200028,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_b,300101,200028,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_b,300102,200028,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_b,300103,200028,100028,complements,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_b,300104,200029,100029,dog nail trimmer,EXACT,1.84,enabled
+client_b,300105,200029,100029,dog nail grinder,EXACT,1.84,enabled
+client_b,300106,200029,100029,pet nail grinder,EXACT,1.84,enabled
+client_b,300107,200030,100030,dog nail trimmer,BROAD,1.38,enabled
+client_b,300108,200030,100030,dog nail grinder,BROAD,1.38,enabled
+client_b,300109,200030,100030,pet nail grinder,BROAD,1.38,enabled
+client_b,300110,200030,100030,cat nail clipper,BROAD,1.38,enabled

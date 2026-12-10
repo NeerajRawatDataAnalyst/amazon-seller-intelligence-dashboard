@@ -1,0 +1,51 @@
+client_id,sku,keyword,search_volume_monthly,rank_now,rank_12w_ago,rank_change
+client_b,LM-CF-2L,cat fountain,68225,6.0,7.0,-1.0
+client_b,LM-CF-2L,cat water bowl,60549,,41.0,
+client_b,LM-CF-2L,cat water fountain,233679,5.0,5.0,0.0
+client_b,LM-CF-2L,pet water fountain,88334,4.0,4.0,0.0
+client_b,LM-CF-2L,water fountain for cats,30493,1.0,1.0,0.0
+client_b,LM-DB-L,dog bed large,188134,6.0,7.0,-1.0
+client_b,LM-DB-L,dog crate bed,67903,52.0,,
+client_b,LM-DB-L,memory foam dog bed,59754,7.0,6.0,1.0
+client_b,LM-DB-L,orthopedic dog bed,103146,2.0,1.0,1.0
+client_b,LM-DB-L,washable dog bed,26491,8.0,9.0,-1.0
+client_b,LM-GB-01,cat brush,102390,,,
+client_b,LM-GB-01,deshedding brush,69710,33.0,,
+client_b,LM-GB-01,dog brush,234560,,,
+client_b,LM-GB-01,self cleaning slicker brush,26301,6.0,5.0,1.0
+client_b,LM-GB-01,slicker brush,47569,6.0,5.0,1.0
+client_b,LM-HR-01,cat hair remover,50128,6.0,7.0,-1.0
+client_b,LM-HR-01,dog hair remover,85656,2.0,2.0,0.0
+client_b,LM-HR-01,lint roller for pet hair,104521,,,
+client_b,LM-HR-01,pet hair remover,200787,6.0,7.0,-1.0
+client_b,LM-HR-01,pet hair remover for couch,38575,5.0,5.0,0.0
+client_b,LM-NG-01,cat nail clipper,71730,,,
+client_b,LM-NG-01,dog nail grinder,132158,8.0,3.0,5.0
+client_b,LM-NG-01,dog nail trimmer,236215,11.0,3.0,8.0
+client_b,LM-NG-01,pet nail grinder,37257,5.0,2.0,3.0
+client_b,LM-NG-01,quiet dog nail grinder,16903,14.0,5.0,9.0
+client_b,LM-NH-M,dog harness,435401,5.0,6.0,-1.0
+client_b,LM-NH-M,dog harness medium,46488,5.0,4.0,1.0
+client_b,LM-NH-M,dog vest harness,20806,7.0,6.0,1.0
+client_b,LM-NH-M,no pull dog harness,203319,5.0,4.0,1.0
+client_b,LM-NH-M,reflective dog harness,16682,7.0,7.0,0.0
+client_b,LM-PB-360,biodegradable poop bags,47657,58.0,53.0,5.0
+client_b,LM-PB-360,dog poop bags,289228,4.0,3.0,1.0
+client_b,LM-PB-360,dog waste bags,56069,3.0,4.0,-1.0
+client_b,LM-PB-360,poop bag dispenser,30542,6.0,5.0,1.0
+client_b,LM-PB-360,poop bags,124340,2.0,3.0,-1.0
+client_b,LM-PZ-L2,dog enrichment toys,56182,1.0,2.0,-1.0
+client_b,LM-PZ-L2,dog puzzle toy,87401,3.0,4.0,-1.0
+client_b,LM-PZ-L2,dog toys for boredom,71494,12.0,16.0,-4.0
+client_b,LM-PZ-L2,interactive dog toys,151454,1.0,1.0,0.0
+client_b,LM-PZ-L2,treat dispensing dog toy,40697,2.0,2.0,0.0
+client_b,LM-SF-01,anti gulp dog bowl,11418,32.0,30.0,2.0
+client_b,LM-SF-01,dog bowl,234464,,32.0,
+client_b,LM-SF-01,puzzle feeder for dogs,21903,,,
+client_b,LM-SF-01,slow feeder,59544,6.0,5.0,1.0
+client_b,LM-SF-01,slow feeder dog bowl,134742,61.0,51.0,10.0
+client_b,LM-SP-32,cat scratcher,135832,,,
+client_b,LM-SP-32,cat scratching post,165892,10.0,6.0,4.0
+client_b,LM-SP-32,cat tree,344630,,52.0,
+client_b,LM-SP-32,sisal scratching post,11370,17.0,10.0,7.0
+client_b,LM-SP-32,tall cat scratching post,27280,15.0,8.0,7.0

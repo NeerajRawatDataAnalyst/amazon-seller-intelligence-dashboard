@@ -1,0 +1,31 @@
+client_id,period,sku,product_name,category,units,gross_sales,net_sales,amazon_fees,cogs,ad_spend,contribution,net_profit,net_margin,profit_per_unit,tacos,return_rate,fee_pct_of_sales
+client_b,L30,LM-CF-2L,Lumora Cat Water Fountain 2L Ultra Quiet Pet Fountain with LED Light a,Cat Supplies,558,16734.42,15210.64,6867.89,4487.4,3480.77,3855.35,374.58,0.0246,0.67,0.208,0.0358,0.4104
+client_b,L30,LM-DB-L,Lumora Orthopedic Dog Bed Large,Dog Beds,541,38946.59,35821.96,17299.23,11459.5,3511.61,7063.23,3551.62,0.0991,6.56,0.0902,0.0277,0.4442
+client_b,L30,LM-GB-01,Lumora Self Cleaning Slicker Brush for Dogs and Cats,Grooming,106,1800.94,1664.98,1011.32,384.8,364.25,268.86,-95.39,-0.0573,-0.9,0.2023,0.0283,0.5616
+client_b,L30,LM-HR-01,Lumora Pet Hair Remover Roller,Grooming,689,17218.11,16298.48,6263.19,3609.3,1620.16,6425.99,4805.83,0.2949,6.98,0.0941,0.0537,0.3638
+client_b,L30,LM-NG-01,Lumora Pet Nail Grinder,Grooming,223,7802.77,7186.86,2860.79,2024.0,1236.96,2302.07,1065.11,0.1482,4.78,0.1585,0.0269,0.3666
+client_b,L30,LM-NH-M,Lumora No Pull Dog Harness Medium,Dog Supplies,769,20755.31,15464.94,6883.97,4217.6,2382.87,4363.37,1980.5,0.1281,2.58,0.1148,0.2042,0.3317
+client_b,L30,LM-PB-360,Lumora Dog Poop Bags 360 Count,Dog Supplies,1466,20509.34,18731.56,11157.08,7022.4,3071.78,552.08,-2519.7,-0.1345,-1.72,0.1498,0.0082,0.544
+client_b,L30,LM-PZ-L2,Lumora Interactive Dog Puzzle Toy Level 2,Dog Toys,574,13196.26,12285.61,5850.77,3357.1,1589.08,3077.74,1488.66,0.1212,2.59,0.1204,0.0192,0.4434
+client_b,L30,LM-SF-01,Lumora Slow Feeder Bowl,Dog Supplies,242,3869.58,3485.72,1790.96,805.8,1074.49,888.96,-185.53,-0.0532,-0.77,0.2777,0.0579,0.4628
+client_b,L30,LM-SP-32,Lumora Cat Scratching Post 32 Inch Tall Sisal Rope Scratcher,Cat Supplies,214,7059.86,6525.3,4943.42,2044.8,722.77,-462.92,-1185.69,-0.1817,-5.54,0.1024,0.0187,0.7002
+client_b,L365,LM-CF-2L,Lumora Cat Water Fountain 2L Ultra Quiet Pet Fountain with LED Light a,Cat Supplies,4787,143562.13,135974.14,55912.64,38207.7,27163.43,41853.8,14690.37,0.108,3.07,0.1892,0.0414,0.3895
+client_b,L365,LM-DB-L,Lumora Orthopedic Dog Bed Large,Dog Beds,4456,316827.44,299918.08,123954.93,94299.0,23861.58,81664.15,57802.57,0.1927,12.97,0.0753,0.0406,0.3912
+client_b,L365,LM-GB-01,Lumora Self Cleaning Slicker Brush for Dogs and Cats,Grooming,1101,18705.99,18029.69,8749.55,4029.3,3012.18,5250.84,2238.66,0.1242,2.03,0.161,0.0263,0.4677
+client_b,L365,LM-HR-01,Lumora Pet Hair Remover Roller,Grooming,10057,251324.43,242322.4,91998.96,52777.4,19806.75,97546.04,77739.29,0.3208,7.73,0.0788,0.0286,0.3661
+client_b,L365,LM-NG-01,Lumora Pet Nail Grinder,Grooming,3509,122779.91,116292.51,38966.87,31730.8,11494.18,45594.84,34100.66,0.2932,9.72,0.0936,0.0436,0.3174
+client_b,L365,LM-NH-M,Lumora No Pull Dog Harness Medium,Dog Supplies,6464,174463.36,141383.77,58840.82,36371.2,17921.42,46171.75,28250.33,0.1998,4.37,0.1027,0.1785,0.3373
+client_b,L365,LM-PB-360,Lumora Dog Poop Bags 360 Count,Dog Supplies,13364,186962.36,176834.81,95767.1,63960.0,24494.8,17107.71,-7387.09,-0.0418,-0.55,0.131,0.0096,0.5122
+client_b,L365,LM-PZ-L2,Lumora Interactive Dog Puzzle Toy Level 2,Dog Toys,4218,96971.82,93499.89,39945.77,24691.5,9516.88,28862.62,19345.74,0.2069,4.59,0.0981,0.0235,0.4119
+client_b,L365,LM-SF-01,Lumora Slow Feeder Bowl,Dog Supplies,2288,36585.12,34762.04,16734.45,7670.4,8395.27,10357.19,1961.92,0.0564,0.86,0.2295,0.0393,0.4574
+client_b,L365,LM-SP-32,Lumora Cat Scratching Post 32 Inch Tall Sisal Rope Scratcher,Cat Supplies,3047,100520.53,96356.91,48851.22,28905.6,9665.23,18600.09,8934.86,0.0927,2.93,0.0962,0.0305,0.486
+client_b,L90,LM-CF-2L,Lumora Cat Water Fountain 2L Ultra Quiet Pet Fountain with LED Light a,Cat Supplies,1349,40456.51,37661.07,15792.22,10797.3,7820.42,11071.55,3251.13,0.0863,2.41,0.1933,0.04,0.3904
+client_b,L90,LM-DB-L,Lumora Orthopedic Dog Bed Large,Dog Beds,1312,94450.88,88403.36,38453.41,27821.0,7491.52,22128.95,14637.43,0.1656,11.16,0.0793,0.0343,0.4071
+client_b,L90,LM-GB-01,Lumora Self Cleaning Slicker Brush for Dogs and Cats,Grooming,288,4893.12,4665.4,2647.08,1054.5,829.0,963.82,134.82,0.0289,0.47,0.1694,0.0243,0.541
+client_b,L90,LM-HR-01,Lumora Pet Hair Remover Roller,Grooming,2623,65548.77,62559.73,23387.36,13748.2,5279.19,25424.17,20144.98,0.322,7.68,0.0805,0.0355,0.3568
+client_b,L90,LM-NG-01,Lumora Pet Nail Grinder,Grooming,706,24702.94,22799.36,8249.51,6366.4,3001.67,8183.45,5181.78,0.2273,7.34,0.1215,0.0524,0.3339
+client_b,L90,LM-NH-M,Lumora No Pull Dog Harness Medium,Dog Supplies,1865,50336.35,38357.75,16816.42,10176.0,5301.57,11365.33,6063.76,0.1581,3.25,0.1053,0.2113,0.3341
+client_b,L90,LM-PB-360,Lumora Dog Poop Bags 360 Count,Dog Supplies,3617,50601.83,47254.84,25793.51,17308.8,6885.92,4152.53,-2733.39,-0.0578,-0.76,0.1361,0.0083,0.5097
+client_b,L90,LM-PZ-L2,Lumora Interactive Dog Puzzle Toy Level 2,Dog Toys,1369,31473.31,29969.45,13312.37,8024.0,3424.93,8633.08,5208.15,0.1738,3.8,0.1088,0.0212,0.423
+client_b,L90,LM-SF-01,Lumora Slow Feeder Bowl,Dog Supplies,617,9865.83,9181.31,4560.21,2060.4,2355.9,2560.7,204.8,0.0223,0.33,0.2388,0.0438,0.4622
+client_b,L90,LM-SP-32,Lumora Cat Scratching Post 32 Inch Tall Sisal Rope Scratcher,Cat Supplies,629,20750.71,19569.49,11665.59,5980.8,2007.7,1923.1,-84.6,-0.0043,-0.13,0.0968,0.0254,0.5622

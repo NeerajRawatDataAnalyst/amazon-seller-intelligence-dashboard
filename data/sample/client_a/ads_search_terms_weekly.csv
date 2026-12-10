@@ -1,0 +1,201 @@
+client_id,week_start,campaign_id,ad_group_id,target_id,keyword_text,match_type,customer_search_term,impressions,clicks,cost,attributed_units_7d,attributed_orders_7d,attributed_sales_7d
+client_a,2025-12-01,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,774,4,3.34,0,0,0.0
+client_a,2025-12-01,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,689,3,2.96,0,0,0.0
+client_a,2025-12-01,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting board set,829,4,3.6,0,0,0.0
+client_a,2025-12-01,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,1.12,0,0,0.0
+client_a,2025-12-01,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,774,4,3.74,0,0,0.0
+client_a,2025-12-01,100002,200002,300005,cutting boards for kitchen,EXACT,plastic cutting board,120,4,6.12,0,0,0.0
+client_a,2025-12-01,100002,200002,300005,cutting boards for kitchen,EXACT,cutting boards for kitchen,12061,66,105.53,10,10,349.9
+client_a,2025-12-01,100002,200002,300006,bamboo cutting board,EXACT,plastic cutting board,30,1,1.66,0,0,0.0
+client_a,2025-12-01,100002,200002,300006,bamboo cutting board,EXACT,bamboo cutting board,12644,72,111.51,18,18,629.82
+client_a,2025-12-01,100002,200002,300007,charcuterie board,EXACT,charcuterie board,9196,48,69.28,0,0,0.0
+client_a,2025-12-01,100003,200003,300008,cutting boards for kitchen,BROAD,bamboo cutting board,950,6,6.67,0,0,0.0
+client_a,2025-12-01,100003,200003,300008,cutting boards for kitchen,BROAD,cutting board set,924,6,6.7,0,0,0.0
+client_a,2025-12-01,100003,200003,300008,cutting boards for kitchen,BROAD,wood cutting board,282,2,2.26,1,1,34.99
+client_a,2025-12-01,100003,200003,300008,cutting boards for kitchen,BROAD,cutting boards for kitchen,1628,9,10.37,0,0,0.0
+client_a,2025-12-01,100003,200003,300008,cutting boards for kitchen,BROAD,charcuterie board,1522,8,9.42,0,0,0.0
+client_a,2025-12-01,100003,200003,300009,bamboo cutting board,BROAD,plastic cutting board,210,7,8.24,0,0,0.0
+client_a,2025-12-01,100003,200003,300009,bamboo cutting board,BROAD,bamboo cutting board,994,5,5.12,2,2,69.98
+client_a,2025-12-01,100003,200003,300009,bamboo cutting board,BROAD,cutting board set,1487,8,8.87,2,2,69.98
+client_a,2025-12-01,100003,200003,300009,bamboo cutting board,BROAD,charcuterie board,808,4,4.47,1,1,34.99
+client_a,2025-12-01,100003,200003,300010,charcuterie board,BROAD,bamboo cutting board,977,5,6.14,0,0,0.0
+client_a,2025-12-01,100003,200003,300010,charcuterie board,BROAD,cutting board set,982,6,6.9,1,1,34.99
+client_a,2025-12-01,100003,200003,300010,charcuterie board,BROAD,cutting boards for kitchen,1626,8,9.7,0,0,0.0
+client_a,2025-12-01,100003,200003,300010,charcuterie board,BROAD,charcuterie board,977,6,7.04,0,0,0.0
+client_a,2025-12-01,100003,200003,300010,charcuterie board,BROAD,chopping board,363,2,2.17,0,0,0.0
+client_a,2025-12-01,100003,200003,300011,cutting board set,BROAD,plastic cutting board,60,2,2.21,0,0,0.0
+client_a,2025-12-01,100003,200003,300011,cutting board set,BROAD,bamboo cutting board,2010,11,12.34,0,0,0.0
+client_a,2025-12-01,100003,200003,300011,cutting board set,BROAD,cutting board set,732,4,4.76,1,1,34.99
+client_a,2025-12-01,100003,200003,300011,cutting board set,BROAD,wood cutting board,1132,6,6.61,0,0,0.0
+client_a,2025-12-01,100003,200003,300011,cutting board set,BROAD,cutting boards for kitchen,1561,8,9.14,0,0,0.0
+client_a,2025-12-01,100003,200003,300011,cutting board set,BROAD,charcuterie board,722,4,4.25,0,0,0.0
+client_a,2025-12-01,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,252,2,2.12,0,0,0.0
+client_a,2025-12-01,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,730,4,4.16,0,0,0.0
+client_a,2025-12-01,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,134,1,0.98,0,0,0.0
+client_a,2025-12-01,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,cutting board set,600,3,2.6,0,0,0.0
+client_a,2025-12-01,100002,200002,300006,bamboo cutting board,EXACT,electric knife sharpener,30,1,1.32,0,0,0.0
+client_a,2025-12-01,100003,200003,300008,cutting boards for kitchen,BROAD,plastic cutting board,30,1,1.22,0,0,0.0
+client_a,2025-12-01,100003,200003,300009,bamboo cutting board,BROAD,wood cutting board,889,6,6.93,0,0,0.0
+client_a,2025-12-01,100003,200003,300009,bamboo cutting board,BROAD,cutting boards for kitchen,1828,8,8.97,1,1,34.99
+client_a,2025-12-01,100003,200003,300010,charcuterie board,BROAD,wood cutting board,1592,7,7.93,0,0,0.0
+client_a,2025-12-01,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,946,4,3.18,0,0,0.0
+client_a,2025-12-01,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,828,4,3.25,0,0,0.0
+client_a,2025-12-01,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,624,3,2.4,0,0,0.0
+client_a,2025-12-01,100002,200002,300005,cutting boards for kitchen,EXACT,electric knife sharpener,30,1,1.7,0,0,0.0
+client_a,2025-12-01,100003,200003,300008,cutting boards for kitchen,BROAD,chopping board,160,1,1.27,0,0,0.0
+client_a,2025-12-01,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,251,1,0.97,0,0,0.0
+client_a,2025-12-01,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,0.93,0,0,0.0
+client_a,2025-12-01,100002,200002,300005,cutting boards for kitchen,EXACT,plastic food containers,30,1,1.49,0,0,0.0
+client_a,2025-12-01,100003,200003,300011,cutting board set,BROAD,chopping board,178,1,0.88,0,0,0.0
+client_a,2025-12-01,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,218,1,0.79,0,0,0.0
+client_a,2025-12-01,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,433,2,1.51,1,1,34.99
+client_a,2025-12-01,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,chopping board,170,1,0.79,0,0,0.0
+client_a,2025-12-01,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,359,2,1.81,0,0,0.0
+client_a,2025-12-01,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,310,2,1.72,0,0,0.0
+client_a,2025-12-01,100002,200002,300007,charcuterie board,EXACT,plastic cutting board,30,1,1.3,0,0,0.0
+client_a,2025-12-01,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,195,1,0.82,0,0,0.0
+client_a,2025-12-01,100003,200003,300009,bamboo cutting board,BROAD,chopping board,179,1,1.08,0,0,0.0
+client_a,2025-12-01,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,224,1,0.78,0,0,0.0
+client_a,2025-12-01,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,chopping board,234,1,0.75,0,0,0.0
+client_a,2025-12-08,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,671,3,2.96,0,0,0.0
+client_a,2025-12-08,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,713,3,2.97,0,0,0.0
+client_a,2025-12-08,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,243,1,0.89,0,0,0.0
+client_a,2025-12-08,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,404,2,1.78,0,0,0.0
+client_a,2025-12-08,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,0.79,0,0,0.0
+client_a,2025-12-08,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,chopping board,575,3,2.78,0,0,0.0
+client_a,2025-12-08,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,60,2,1.97,0,0,0.0
+client_a,2025-12-08,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,498,3,3.22,0,0,0.0
+client_a,2025-12-08,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,chopping board,129,1,1.08,0,0,0.0
+client_a,2025-12-08,100002,200002,300005,cutting boards for kitchen,EXACT,cutting boards for kitchen,11082,59,86.78,7,7,244.93
+client_a,2025-12-08,100002,200002,300006,bamboo cutting board,EXACT,bamboo cutting board,14437,67,99.05,15,15,524.85
+client_a,2025-12-08,100002,200002,300007,charcuterie board,EXACT,plastic cutting board,60,2,3.16,0,0,0.0
+client_a,2025-12-08,100002,200002,300007,charcuterie board,EXACT,charcuterie board,11903,60,91.54,2,2,69.98
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,wood cutting board,830,5,5.46,0,0,0.0
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,cutting boards for kitchen,798,4,4.3,0,0,0.0
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,chopping board,370,2,2.49,0,0,0.0
+client_a,2025-12-08,100003,200003,300009,bamboo cutting board,BROAD,bamboo cutting board,625,4,3.55,0,0,0.0
+client_a,2025-12-08,100003,200003,300009,bamboo cutting board,BROAD,cutting boards for kitchen,1775,10,9.47,1,1,34.99
+client_a,2025-12-08,100003,200003,300009,bamboo cutting board,BROAD,charcuterie board,732,4,3.59,0,0,0.0
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,bamboo cutting board,882,4,3.89,1,1,34.99
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,wood cutting board,397,2,1.99,0,0,0.0
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,cutting boards for kitchen,1097,6,5.9,1,1,34.99
+client_a,2025-12-08,100003,200003,300011,cutting board set,BROAD,plastic cutting board,30,1,1.23,0,0,0.0
+client_a,2025-12-08,100003,200003,300011,cutting board set,BROAD,cutting board set,499,2,2.26,1,1,34.99
+client_a,2025-12-08,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,754,4,3.56,0,0,0.0
+client_a,2025-12-08,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,838,4,3.52,0,0,0.0
+client_a,2025-12-08,100002,200002,300006,bamboo cutting board,EXACT,plastic cutting board,60,2,2.95,0,0,0.0
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,bamboo cutting board,807,4,4.44,0,0,0.0
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,charcuterie board,607,3,3.22,0,0,0.0
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,cutting board set,918,4,4.14,0,0,0.0
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,charcuterie board,789,5,5.2,0,0,0.0
+client_a,2025-12-08,100003,200003,300011,cutting board set,BROAD,wood cutting board,319,2,1.93,0,0,0.0
+client_a,2025-12-08,100003,200003,300011,cutting board set,BROAD,cutting boards for kitchen,1905,9,10.53,0,0,0.0
+client_a,2025-12-08,100003,200003,300011,cutting board set,BROAD,charcuterie board,1000,5,5.4,0,0,0.0
+client_a,2025-12-08,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,414,2,2.1,0,0,0.0
+client_a,2025-12-08,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,60,2,1.86,0,0,0.0
+client_a,2025-12-08,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting board set,541,3,2.6,0,0,0.0
+client_a,2025-12-08,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,621,3,3.01,0,0,0.0
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,plastic food containers,30,1,1.04,0,0,0.0
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,cutting board set,1099,5,5.09,0,0,0.0
+client_a,2025-12-08,100003,200003,300009,bamboo cutting board,BROAD,plastic cutting board,60,2,1.97,0,0,0.0
+client_a,2025-12-08,100003,200003,300009,bamboo cutting board,BROAD,wood cutting board,381,2,2.16,1,1,34.99
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,plastic cutting board,90,3,3.12,0,0,0.0
+client_a,2025-12-08,100003,200003,300011,cutting board set,BROAD,bamboo cutting board,780,5,5.22,2,2,69.98
+client_a,2025-12-08,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,60,2,1.66,0,0,0.0
+client_a,2025-12-08,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,414,2,1.66,0,0,0.0
+client_a,2025-12-08,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,236,1,0.93,0,0,0.0
+client_a,2025-12-08,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,431,2,1.81,0,0,0.0
+client_a,2025-12-08,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,0.94,0,0,0.0
+client_a,2025-12-08,100003,200003,300008,cutting boards for kitchen,BROAD,plastic cutting board,60,2,1.78,0,0,0.0
+client_a,2025-12-08,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,166,1,0.98,0,0,0.0
+client_a,2025-12-08,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,494,2,2.13,1,1,34.99
+client_a,2025-12-08,100003,200003,300009,bamboo cutting board,BROAD,cutting board set,575,3,3.48,0,0,0.0
+client_a,2025-12-08,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,371,2,1.84,0,0,0.0
+client_a,2025-12-08,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,231,1,0.97,0,0,0.0
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,electric knife sharpener,30,1,0.93,0,0,0.0
+client_a,2025-12-08,100003,200003,300010,charcuterie board,BROAD,chopping board,236,1,0.93,0,0,0.0
+client_a,2025-12-08,100003,200003,300011,cutting board set,BROAD,chopping board,235,1,0.95,1,1,34.99
+client_a,2025-12-15,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,184,1,0.88,0,0,0.0
+client_a,2025-12-15,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,247,1,0.88,0,0,0.0
+client_a,2025-12-15,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,30,1,0.76,0,0,0.0
+client_a,2025-12-15,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,321,2,1.86,0,0,0.0
+client_a,2025-12-15,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting board set,395,2,1.62,0,0,0.0
+client_a,2025-12-15,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,258,1,0.76,0,0,0.0
+client_a,2025-12-15,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,0.73,0,0,0.0
+client_a,2025-12-15,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,885,4,3.46,1,1,34.99
+client_a,2025-12-15,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,552,3,2.27,0,0,0.0
+client_a,2025-12-15,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,plastic cutting board,30,1,1.02,0,0,0.0
+client_a,2025-12-15,100002,200002,300005,cutting boards for kitchen,EXACT,cutting boards for kitchen,11754,74,109.69,16,16,559.84
+client_a,2025-12-15,100002,200002,300006,bamboo cutting board,EXACT,bamboo cutting board,13302,65,94.22,16,16,559.84
+client_a,2025-12-15,100002,200002,300007,charcuterie board,EXACT,charcuterie board,9103,49,71.3,2,2,69.98
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,cutting board set,1593,7,6.94,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,wood cutting board,600,3,3.06,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,cutting boards for kitchen,1151,7,7.55,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,charcuterie board,1245,7,7.35,1,1,34.99
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,cutting board set,1351,6,6.38,1,1,34.99
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,wood cutting board,890,4,4.81,0,0,0.0
+client_a,2025-12-15,100003,200003,300010,charcuterie board,BROAD,cutting boards for kitchen,1448,9,9.6,0,0,0.0
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,cutting board set,1276,7,7.78,1,1,34.99
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,wood cutting board,1044,6,6.05,0,0,0.0
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,cutting boards for kitchen,2280,10,11.58,1,1,34.99
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,chopping board,162,1,1.07,1,1,34.99
+client_a,2025-12-15,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,283,2,1.89,0,0,0.0
+client_a,2025-12-15,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,60,2,2.16,0,0,0.0
+client_a,2025-12-15,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,plastic food containers,90,3,2.75,0,0,0.0
+client_a,2025-12-15,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,1033,5,4.91,0,0,0.0
+client_a,2025-12-15,100002,200002,300006,bamboo cutting board,EXACT,plastic cutting board,30,1,1.66,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,electric knife sharpener,30,1,0.91,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,bamboo cutting board,1492,9,10.55,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,chopping board,396,2,2.07,1,1,34.99
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,plastic cutting board,90,3,3.68,0,0,0.0
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,electric knife sharpener,90,3,3.68,0,0,0.0
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,cutting boards for kitchen,1999,10,11.86,0,0,0.0
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,charcuterie board,1126,5,6.0,0,0,0.0
+client_a,2025-12-15,100003,200003,300010,charcuterie board,BROAD,bamboo cutting board,533,3,3.29,0,0,0.0
+client_a,2025-12-15,100003,200003,300010,charcuterie board,BROAD,cutting board set,706,4,4.39,0,0,0.0
+client_a,2025-12-15,100003,200003,300010,charcuterie board,BROAD,charcuterie board,1197,6,6.84,0,0,0.0
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,bamboo cutting board,1223,6,6.76,0,0,0.0
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,charcuterie board,558,3,3.35,0,0,0.0
+client_a,2025-12-15,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,180,1,0.72,0,0,0.0
+client_a,2025-12-15,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,electric knife sharpener,30,1,0.89,0,0,0.0
+client_a,2025-12-15,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,486,2,2.06,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,plastic cutting board,60,2,2.18,0,0,0.0
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,bamboo cutting board,636,3,3.49,0,0,0.0
+client_a,2025-12-15,100003,200003,300009,bamboo cutting board,BROAD,chopping board,164,1,1.34,0,0,0.0
+client_a,2025-12-15,100003,200003,300010,charcuterie board,BROAD,plastic cutting board,120,4,4.34,0,0,0.0
+client_a,2025-12-15,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,209,1,0.93,0,0,0.0
+client_a,2025-12-15,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting board set,360,2,1.69,0,0,0.0
+client_a,2025-12-15,100003,200003,300010,charcuterie board,BROAD,wood cutting board,835,4,4.48,0,0,0.0
+client_a,2025-12-15,100003,200003,300010,charcuterie board,BROAD,chopping board,162,1,1.28,0,0,0.0
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,plastic food containers,30,1,0.94,0,0,0.0
+client_a,2025-12-15,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,chopping board,185,1,0.84,0,0,0.0
+client_a,2025-12-15,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,215,1,1.09,1,1,34.99
+client_a,2025-12-15,100002,200002,300006,bamboo cutting board,EXACT,electric knife sharpener,30,1,1.57,0,0,0.0
+client_a,2025-12-15,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,187,1,0.98,0,0,0.0
+client_a,2025-12-15,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,0,0,0.0,1,1,34.99
+client_a,2025-12-15,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,251,1,0.86,0,0,0.0
+client_a,2025-12-15,100003,200003,300008,cutting boards for kitchen,BROAD,plastic food containers,30,1,1.27,0,0,0.0
+client_a,2025-12-15,100003,200003,300011,cutting board set,BROAD,electric knife sharpener,30,1,1.21,0,0,0.0
+client_a,2025-12-22,100001,200001,300001,close-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,1159,6,6.27,0,0,0.0
+client_a,2025-12-22,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,575,3,2.81,1,1,34.99
+client_a,2025-12-22,100001,200001,300002,loose-match,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,423,2,2.22,0,0,0.0
+client_a,2025-12-22,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,bamboo cutting board,1123,5,4.54,0,0,0.0
+client_a,2025-12-22,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting board set,379,3,2.8,0,0,0.0
+client_a,2025-12-22,100001,200001,300003,substitutes,TARGETING_EXPRESSION_PREDEFINED,cutting boards for kitchen,430,2,1.96,0,0,0.0
+client_a,2025-12-22,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,wood cutting board,434,2,2.24,0,0,0.0
+client_a,2025-12-22,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,charcuterie board,384,2,2.12,0,0,0.0
+client_a,2025-12-22,100001,200001,300004,complements,TARGETING_EXPRESSION_PREDEFINED,chopping board,434,2,2.13,0,0,0.0
+client_a,2025-12-22,100002,200002,300005,cutting boards for kitchen,EXACT,plastic food containers,30,1,1.32,0,0,0.0
+client_a,2025-12-22,100002,200002,300005,cutting boards for kitchen,EXACT,cutting boards for kitchen,12926,71,106.94,11,11,384.89
+client_a,2025-12-22,100002,200002,300006,bamboo cutting board,EXACT,bamboo cutting board,11437,65,95.99,14,14,489.86
+client_a,2025-12-22,100002,200002,300007,charcuterie board,EXACT,plastic cutting board,30,1,1.62,0,0,0.0
+client_a,2025-12-22,100002,200002,300007,charcuterie board,EXACT,charcuterie board,12993,72,111.72,0,0,0.0
+client_a,2025-12-22,100003,200003,300008,cutting boards for kitchen,BROAD,electric knife sharpener,30,1,1.32,0,0,0.0
+client_a,2025-12-22,100003,200003,300008,cutting boards for kitchen,BROAD,cutting board set,865,5,6.22,2,2,69.98
+client_a,2025-12-22,100003,200003,300008,cutting boards for kitchen,BROAD,wood cutting board,499,3,3.86,0,0,0.0
+client_a,2025-12-22,100003,200003,300008,cutting boards for kitchen,BROAD,cutting boards for kitchen,1430,7,7.84,0,0,0.0
+client_a,2025-12-22,100003,200003,300008,cutting boards for kitchen,BROAD,charcuterie board,1419,9,10.29,0,0,0.0
+client_a,2025-12-22,100003,200003,300009,bamboo cutting board,BROAD,electric knife sharpener,60,2,2.43,0,0,0.0
+client_a,2025-12-22,100003,200003,300009,bamboo cutting board,BROAD,cutting board set,963,6,7.12,1,1,34.99
+client_a,2025-12-22,100003,200003,300009,bamboo cutting board,BROAD,wood cutting board,1372,6,6.69,0,0,0.0
+client_a,2025-12-22,100003,200003,300009,bamboo cutting board,BROAD,charcuterie board,1948,10,11.89,0,0,0.0

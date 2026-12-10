@@ -1,0 +1,52 @@
+client_id,sku,keyword,search_volume_monthly,relevance_score
+client_a,NP-CB-3PC,bamboo cutting board,74000,1.0
+client_a,NP-CB-3PC,cutting board set,61000,1.0
+client_a,NP-CB-3PC,wood cutting board,52000,0.9
+client_a,NP-CB-3PC,cutting boards for kitchen,88000,0.95
+client_a,NP-CB-3PC,charcuterie board,135000,0.5
+client_a,NP-CB-3PC,chopping board,23000,0.9
+client_a,NP-BM-2PK,silicone baking mat,90500,1.0
+client_a,NP-BM-2PK,baking mat,40500,1.0
+client_a,NP-BM-2PK,macaron mat,12100,0.6
+client_a,NP-BM-2PK,non stick baking sheet liner,9900,0.9
+client_a,NP-BM-2PK,cookie sheet,110000,0.3
+client_a,NP-GP-SS,garlic press,135000,1.0
+client_a,NP-GP-SS,garlic mincer,33100,1.0
+client_a,NP-GP-SS,garlic crusher,18100,0.9
+client_a,NP-GP-SS,garlic rocker,6600,0.9
+client_a,NP-GP-SS,garlic peeler,14800,0.7
+client_a,NP-FS-10,glass food storage containers,110000,1.0
+client_a,NP-FS-10,meal prep containers,165000,0.85
+client_a,NP-FS-10,glass containers with lids,60500,1.0
+client_a,NP-FS-10,food storage containers,201000,0.9
+client_a,NP-FS-10,pyrex containers,74000,0.4
+client_a,NP-WB-32,insulated water bottle,165000,1.0
+client_a,NP-WB-32,water bottle with straw,110000,0.9
+client_a,NP-WB-32,32 oz water bottle,90500,1.0
+client_a,NP-WB-32,stainless steel water bottle,74000,1.0
+client_a,NP-WB-32,hydro flask,450000,0.3
+client_a,NP-PK-1L,gooseneck kettle,40500,1.0
+client_a,NP-PK-1L,pour over kettle,22200,1.0
+client_a,NP-PK-1L,coffee kettle,27100,0.9
+client_a,NP-PK-1L,tea kettle stovetop,49500,0.6
+client_a,NP-PK-1L,pour over coffee maker,33100,0.5
+client_a,NP-HK-01,herb keeper,12100,1.0
+client_a,NP-HK-01,herb saver,9900,1.0
+client_a,NP-HK-01,produce saver,18100,0.7
+client_a,NP-HK-01,cilantro keeper,4400,0.9
+client_a,NP-HK-01,asparagus keeper,2900,0.8
+client_a,NP-KS-01,knife sharpener,165000,1.0
+client_a,NP-KS-01,kitchen knife sharpener,40500,1.0
+client_a,NP-KS-01,3 stage knife sharpener,14800,1.0
+client_a,NP-KS-01,knife sharpening tool,18100,0.9
+client_a,NP-KS-01,whetstone,90500,0.4
+client_a,NP-SR-24,spice rack,135000,1.0
+client_a,NP-SR-24,spice rack organizer for cabinet,33100,1.0
+client_a,NP-SR-24,spice organizer,49500,1.0
+client_a,NP-SR-24,spice drawer organizer,22200,0.9
+client_a,NP-SR-24,spice jars,60500,0.5
+client_a,NP-US-12,silicone cooking utensils set,60500,1.0
+client_a,NP-US-12,kitchen utensil set,110000,1.0
+client_a,NP-US-12,cooking utensils,90500,0.95
+client_a,NP-US-12,spatula set,27100,0.8
+client_a,NP-US-12,kitchen gadgets,74000,0.4

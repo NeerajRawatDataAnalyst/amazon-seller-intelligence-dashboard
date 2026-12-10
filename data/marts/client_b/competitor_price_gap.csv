@@ -1,0 +1,11 @@
+client_id,sku,our_price,min_competitor_price,avg_competitor_price,premium_vs_cheapest,cheapest_competitor
+client_b,LM-CF-2L,29.99,26.89,29.8,0.1153,Pawsome Co
+client_b,LM-DB-L,71.99,65.9,70.41,0.0924,Barkhaven
+client_b,LM-GB-01,16.99,15.84,17.52,0.0726,Whiskerly
+client_b,LM-HR-01,24.99,22.91,25.84,0.0908,Barkhaven
+client_b,LM-NG-01,34.99,26.31,31.94,0.3299,Whiskerly
+client_b,LM-NH-M,26.99,25.79,26.74,0.0465,FurNest
+client_b,LM-PB-360,13.99,13.9,14.53,0.0065,Barkhaven
+client_b,LM-PZ-L2,22.99,21.58,23.35,0.0653,Pawsome Co
+client_b,LM-SF-01,15.99,15.13,16.55,0.0568,Whiskerly
+client_b,LM-SP-32,32.99,29.84,32.69,0.1056,Pawsome Co

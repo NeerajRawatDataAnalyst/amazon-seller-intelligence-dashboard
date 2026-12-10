@@ -1,0 +1,11 @@
+client_id,sku,product_name,fulfillable_units,inbound_units,reserved_units,age_181_plus,avg_daily_units_l30,days_of_cover,days_of_cover_incl_inbound,lead_time_days,reorder_point_units,inventory_value_at_cost,stock_status
+client_a,NP-BM-2PK,Northpeak Silicone Baking Mat 2 Pack Non-Stick Reusable Half Sheet Lin,1773,0,53,0,22.53,78.7,78.7,50,1442,7712.55,HEALTHY
+client_a,NP-CB-3PC,Northpeak Bamboo Cutting Board Set of 3 with Juice Groove,1611,1650,48,0,28.37,56.8,115.0,50,1815,15787.8,HEALTHY
+client_a,NP-FS-10,Northpeak Glass Food Storage Containers with Lids 10 Pack,503,0,15,0,26.27,19.1,19.1,50,1681,6237.2,REORDER NOW
+client_a,NP-GP-SS,Northpeak Stainless Steel Garlic Press Rocker and Peeler Set,991,1150,29,0,10.73,92.3,199.5,50,687,4063.1,HEALTHY
+client_a,NP-HK-01,Northpeak Herb Keeper Fresh Herb Saver Container for Refrigerator,531,0,15,525,2.83,187.4,187.4,50,181,2973.6,OVERSTOCK
+client_a,NP-KS-01,Northpeak Knife Sharpener,485,400,14,0,6.67,72.8,132.8,50,427,1891.5,HEALTHY
+client_a,NP-PK-1L,Northpeak Gooseneck Pour Over Kettle 1L with Thermometer,308,800,9,0,14.53,21.2,76.2,50,930,4065.6,HEALTHY
+client_a,NP-SR-24,Northpeak 24 Jar Spice Rack Organizer for Cabinet,767,650,23,0,11.9,64.5,119.1,50,762,6711.25,HEALTHY
+client_a,NP-US-12,Northpeak Silicone Cooking Utensils Set 12 Piece with Holder,447,650,13,0,18.53,24.1,59.2,50,1186,3218.4,HEALTHY
+client_a,NP-WB-32,Northpeak Insulated Water Bottle 32 oz with Straw Lid,1563,0,46,0,20.0,78.2,78.2,50,1280,10784.7,HEALTHY

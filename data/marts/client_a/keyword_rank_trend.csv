@@ -1,0 +1,52 @@
+client_id,sku,keyword,search_volume_monthly,rank_now,rank_12w_ago,rank_change
+client_a,NP-BM-2PK,baking mat,47803,6.0,5.0,1.0
+client_a,NP-BM-2PK,cookie sheet,127466,,,
+client_a,NP-BM-2PK,macaron mat,14054,,,
+client_a,NP-BM-2PK,non stick baking sheet liner,11111,5.0,6.0,-1.0
+client_a,NP-BM-2PK,silicone baking mat,110735,8.0,7.0,1.0
+client_a,NP-CB-3PC,bamboo cutting board,86971,4.0,5.0,-1.0
+client_a,NP-CB-3PC,charcuterie board,160633,,,
+client_a,NP-CB-3PC,chopping board,26706,2.0,1.0,1.0
+client_a,NP-CB-3PC,cutting board set,68875,5.0,5.0,0.0
+client_a,NP-CB-3PC,cutting boards for kitchen,103601,8.0,8.0,0.0
+client_a,NP-CB-3PC,wood cutting board,62500,4.0,4.0,0.0
+client_a,NP-FS-10,food storage containers,234847,6.0,7.0,-1.0
+client_a,NP-FS-10,glass containers with lids,70170,5.0,5.0,0.0
+client_a,NP-FS-10,glass food storage containers,134400,4.0,3.0,1.0
+client_a,NP-FS-10,meal prep containers,194954,5.0,5.0,0.0
+client_a,NP-FS-10,pyrex containers,86185,31.0,30.0,1.0
+client_a,NP-GP-SS,garlic crusher,21845,103.0,49.0,54.0
+client_a,NP-GP-SS,garlic mincer,40108,11.0,5.0,6.0
+client_a,NP-GP-SS,garlic peeler,18129,11.0,5.0,6.0
+client_a,NP-GP-SS,garlic press,159766,13.0,6.0,7.0
+client_a,NP-GP-SS,garlic rocker,7654,5.0,2.0,3.0
+client_a,NP-HK-01,asparagus keeper,3325,,32.0,
+client_a,NP-HK-01,cilantro keeper,5061,24.0,22.0,2.0
+client_a,NP-HK-01,herb keeper,14594,6.0,6.0,0.0
+client_a,NP-HK-01,herb saver,12138,3.0,2.0,1.0
+client_a,NP-HK-01,produce saver,20674,,,
+client_a,NP-KS-01,3 stage knife sharpener,17763,,28.0,
+client_a,NP-KS-01,kitchen knife sharpener,48032,,,
+client_a,NP-KS-01,knife sharpener,198579,5.0,6.0,-1.0
+client_a,NP-KS-01,knife sharpening tool,22134,,53.0,
+client_a,NP-KS-01,whetstone,103504,,,
+client_a,NP-PK-1L,coffee kettle,32391,2.0,3.0,-1.0
+client_a,NP-PK-1L,gooseneck kettle,46811,3.0,3.0,0.0
+client_a,NP-PK-1L,pour over coffee maker,40995,,,
+client_a,NP-PK-1L,pour over kettle,25603,4.0,4.0,0.0
+client_a,NP-PK-1L,tea kettle stovetop,59771,30.0,,
+client_a,NP-SR-24,spice drawer organizer,26122,26.0,,
+client_a,NP-SR-24,spice jars,68703,,,
+client_a,NP-SR-24,spice organizer,61234,7.0,6.0,1.0
+client_a,NP-SR-24,spice rack,151796,3.0,3.0,0.0
+client_a,NP-SR-24,spice rack organizer for cabinet,39684,6.0,5.0,1.0
+client_a,NP-US-12,cooking utensils,103393,4.0,4.0,0.0
+client_a,NP-US-12,kitchen gadgets,83183,,,
+client_a,NP-US-12,kitchen utensil set,125912,7.0,8.0,-1.0
+client_a,NP-US-12,silicone cooking utensils set,67911,6.0,5.0,1.0
+client_a,NP-US-12,spatula set,31945,5.0,5.0,0.0
+client_a,NP-WB-32,32 oz water bottle,111488,2.0,2.0,0.0
+client_a,NP-WB-32,hydro flask,528718,42.0,42.0,0.0
+client_a,NP-WB-32,insulated water bottle,186016,4.0,5.0,-1.0
+client_a,NP-WB-32,stainless steel water bottle,86847,1.0,2.0,-1.0
+client_a,NP-WB-32,water bottle with straw,129380,1.0,1.0,0.0

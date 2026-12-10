@@ -1,0 +1,111 @@
+client_id,target_id,ad_group_id,campaign_id,keyword_text,match_type,bid,state
+client_a,300001,200001,100001,close-match,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_a,300002,200001,100001,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_a,300003,200001,100001,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_a,300004,200001,100001,complements,TARGETING_EXPRESSION_PREDEFINED,1.15,enabled
+client_a,300005,200002,100002,cutting boards for kitchen,EXACT,1.84,enabled
+client_a,300006,200002,100002,bamboo cutting board,EXACT,1.84,enabled
+client_a,300007,200002,100002,charcuterie board,EXACT,1.84,enabled
+client_a,300008,200003,100003,cutting boards for kitchen,BROAD,1.38,enabled
+client_a,300009,200003,100003,bamboo cutting board,BROAD,1.38,enabled
+client_a,300010,200003,100003,charcuterie board,BROAD,1.38,enabled
+client_a,300011,200003,100003,cutting board set,BROAD,1.38,enabled
+client_a,300012,200004,100004,close-match,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300013,200004,100004,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300014,200004,100004,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300015,200004,100004,complements,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300016,200005,100005,silicone baking mat,EXACT,1.26,enabled
+client_a,300017,200005,100005,baking mat,EXACT,1.26,enabled
+client_a,300018,200005,100005,cookie sheet,EXACT,1.26,enabled
+client_a,300019,200006,100006,silicone baking mat,BROAD,0.95,enabled
+client_a,300020,200006,100006,baking mat,BROAD,0.95,enabled
+client_a,300021,200006,100006,cookie sheet,BROAD,0.95,enabled
+client_a,300022,200006,100006,non stick baking sheet liner,BROAD,0.95,enabled
+client_a,300023,200007,100007,close-match,TARGETING_EXPRESSION_PREDEFINED,0.83,enabled
+client_a,300024,200007,100007,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.83,enabled
+client_a,300025,200007,100007,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.83,enabled
+client_a,300026,200007,100007,complements,TARGETING_EXPRESSION_PREDEFINED,0.83,enabled
+client_a,300027,200008,100008,garlic press,EXACT,1.33,enabled
+client_a,300028,200008,100008,garlic mincer,EXACT,1.33,enabled
+client_a,300029,200008,100008,garlic crusher,EXACT,1.33,enabled
+client_a,300030,200009,100009,garlic press,BROAD,1.0,enabled
+client_a,300031,200009,100009,garlic mincer,BROAD,1.0,enabled
+client_a,300032,200009,100009,garlic crusher,BROAD,1.0,enabled
+client_a,300033,200009,100009,garlic peeler,BROAD,1.0,enabled
+client_a,300034,200010,100010,close-match,TARGETING_EXPRESSION_PREDEFINED,1.25,enabled
+client_a,300035,200010,100010,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.25,enabled
+client_a,300036,200010,100010,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.25,enabled
+client_a,300037,200010,100010,complements,TARGETING_EXPRESSION_PREDEFINED,1.25,enabled
+client_a,300038,200011,100011,food storage containers,EXACT,2.0,enabled
+client_a,300039,200011,100011,meal prep containers,EXACT,2.0,enabled
+client_a,300040,200011,100011,glass food storage containers,EXACT,2.0,enabled
+client_a,300041,200012,100012,food storage containers,BROAD,1.5,enabled
+client_a,300042,200012,100012,meal prep containers,BROAD,1.5,enabled
+client_a,300043,200012,100012,glass food storage containers,BROAD,1.5,enabled
+client_a,300044,200012,100012,glass containers with lids,BROAD,1.5,enabled
+client_a,300045,200013,100013,close-match,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_a,300046,200013,100013,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_a,300047,200013,100013,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_a,300048,200013,100013,complements,TARGETING_EXPRESSION_PREDEFINED,0.94,enabled
+client_a,300049,200014,100014,insulated water bottle,EXACT,1.5,enabled
+client_a,300050,200014,100014,hydro flask,EXACT,1.5,enabled
+client_a,300051,200014,100014,water bottle with straw,EXACT,1.5,enabled
+client_a,300052,200015,100015,insulated water bottle,BROAD,1.12,enabled
+client_a,300053,200015,100015,hydro flask,BROAD,1.12,enabled
+client_a,300054,200015,100015,water bottle with straw,BROAD,1.12,enabled
+client_a,300055,200015,100015,32 oz water bottle,BROAD,1.12,enabled
+client_a,300056,200016,100016,close-match,TARGETING_EXPRESSION_PREDEFINED,1.36,enabled
+client_a,300057,200016,100016,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.36,enabled
+client_a,300058,200016,100016,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.36,enabled
+client_a,300059,200016,100016,complements,TARGETING_EXPRESSION_PREDEFINED,1.36,enabled
+client_a,300060,200017,100017,gooseneck kettle,EXACT,2.17,enabled
+client_a,300061,200017,100017,tea kettle stovetop,EXACT,2.17,enabled
+client_a,300062,200017,100017,coffee kettle,EXACT,2.17,enabled
+client_a,300063,200018,100018,gooseneck kettle,BROAD,1.63,enabled
+client_a,300064,200018,100018,tea kettle stovetop,BROAD,1.63,enabled
+client_a,300065,200018,100018,coffee kettle,BROAD,1.63,enabled
+client_a,300066,200018,100018,pour over kettle,BROAD,1.63,enabled
+client_a,300067,200019,100019,close-match,TARGETING_EXPRESSION_PREDEFINED,0.88,enabled
+client_a,300068,200019,100019,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.88,enabled
+client_a,300069,200019,100019,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.88,enabled
+client_a,300070,200019,100019,complements,TARGETING_EXPRESSION_PREDEFINED,0.88,enabled
+client_a,300071,200020,100020,produce saver,EXACT,1.4,enabled
+client_a,300072,200020,100020,herb keeper,EXACT,1.4,enabled
+client_a,300073,200020,100020,herb saver,EXACT,1.4,enabled
+client_a,300074,200021,100021,produce saver,BROAD,1.05,enabled
+client_a,300075,200021,100021,herb keeper,BROAD,1.05,enabled
+client_a,300076,200021,100021,herb saver,BROAD,1.05,enabled
+client_a,300077,200021,100021,cilantro keeper,BROAD,1.05,enabled
+client_a,300078,200022,100022,close-match,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300079,200022,100022,loose-match,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300080,200022,100022,substitutes,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300081,200022,100022,complements,TARGETING_EXPRESSION_PREDEFINED,0.79,enabled
+client_a,300082,200023,100023,knife sharpener,EXACT,1.26,enabled
+client_a,300083,200023,100023,kitchen knife sharpener,EXACT,1.26,enabled
+client_a,300084,200023,100023,whetstone,EXACT,1.26,enabled
+client_a,300085,200024,100024,knife sharpener,BROAD,0.95,enabled
+client_a,300086,200024,100024,kitchen knife sharpener,BROAD,0.95,enabled
+client_a,300087,200024,100024,whetstone,BROAD,0.95,enabled
+client_a,300088,200024,100024,knife sharpening tool,BROAD,0.95,enabled
+client_a,300089,200025,100025,close-match,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_a,300090,200025,100025,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_a,300091,200025,100025,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_a,300092,200025,100025,complements,TARGETING_EXPRESSION_PREDEFINED,1.04,enabled
+client_a,300093,200026,100026,spice rack,EXACT,1.67,enabled
+client_a,300094,200026,100026,spice organizer,EXACT,1.67,enabled
+client_a,300095,200026,100026,spice rack organizer for cabinet,EXACT,1.67,enabled
+client_a,300096,200027,100027,spice rack,BROAD,1.25,enabled
+client_a,300097,200027,100027,spice organizer,BROAD,1.25,enabled
+client_a,300098,200027,100027,spice rack organizer for cabinet,BROAD,1.25,enabled
+client_a,300099,200027,100027,spice jars,BROAD,1.25,enabled
+client_a,300100,200028,100028,close-match,TARGETING_EXPRESSION_PREDEFINED,1.0,enabled
+client_a,300101,200028,100028,loose-match,TARGETING_EXPRESSION_PREDEFINED,1.0,enabled
+client_a,300102,200028,100028,substitutes,TARGETING_EXPRESSION_PREDEFINED,1.0,enabled
+client_a,300103,200028,100028,complements,TARGETING_EXPRESSION_PREDEFINED,1.0,enabled
+client_a,300104,200029,100029,kitchen utensil set,EXACT,1.6,enabled
+client_a,300105,200029,100029,cooking utensils,EXACT,1.6,enabled
+client_a,300106,200029,100029,silicone cooking utensils set,EXACT,1.6,enabled
+client_a,300107,200030,100030,kitchen utensil set,BROAD,1.2,enabled
+client_a,300108,200030,100030,cooking utensils,BROAD,1.2,enabled
+client_a,300109,200030,100030,silicone cooking utensils set,BROAD,1.2,enabled
+client_a,300110,200030,100030,kitchen gadgets,BROAD,1.2,enabled

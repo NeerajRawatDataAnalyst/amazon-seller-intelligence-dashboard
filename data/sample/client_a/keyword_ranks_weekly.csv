@@ -1,0 +1,201 @@
+client_id,week_start,sku,asin,keyword,search_volume_monthly,organic_rank,sponsored_rank,is_indexed
+client_a,2025-12-01,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,98262,4.0,4.0,True
+client_a,2025-12-01,NP-CB-3PC,B0EE3SWW0A,cutting board set,77283,6.0,3.0,True
+client_a,2025-12-01,NP-CB-3PC,B0EE3SWW0A,wood cutting board,63618,5.0,8.0,True
+client_a,2025-12-01,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,114881,6.0,8.0,True
+client_a,2025-12-01,NP-CB-3PC,B0EE3SWW0A,charcuterie board,180982,,,False
+client_a,2025-12-01,NP-CB-3PC,B0EE3SWW0A,chopping board,29494,1.0,1.0,True
+client_a,2025-12-08,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,90249,5.0,3.0,True
+client_a,2025-12-08,NP-CB-3PC,B0EE3SWW0A,cutting board set,81864,5.0,6.0,True
+client_a,2025-12-08,NP-CB-3PC,B0EE3SWW0A,wood cutting board,67430,4.0,3.0,True
+client_a,2025-12-08,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,117341,8.0,4.0,True
+client_a,2025-12-08,NP-CB-3PC,B0EE3SWW0A,charcuterie board,167209,,,False
+client_a,2025-12-08,NP-CB-3PC,B0EE3SWW0A,chopping board,29458,1.0,3.0,True
+client_a,2025-12-15,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,91876,4.0,3.0,True
+client_a,2025-12-15,NP-CB-3PC,B0EE3SWW0A,cutting board set,75058,5.0,7.0,True
+client_a,2025-12-15,NP-CB-3PC,B0EE3SWW0A,wood cutting board,66156,5.0,8.0,True
+client_a,2025-12-15,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,110898,8.0,6.0,True
+client_a,2025-12-15,NP-CB-3PC,B0EE3SWW0A,charcuterie board,166879,,,False
+client_a,2025-12-15,NP-CB-3PC,B0EE3SWW0A,chopping board,30154,2.0,1.0,True
+client_a,2025-12-22,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,93567,5.0,5.0,True
+client_a,2025-12-22,NP-CB-3PC,B0EE3SWW0A,cutting board set,78497,6.0,11.0,True
+client_a,2025-12-22,NP-CB-3PC,B0EE3SWW0A,wood cutting board,66872,5.0,3.0,True
+client_a,2025-12-22,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,113617,8.0,2.0,True
+client_a,2025-12-22,NP-CB-3PC,B0EE3SWW0A,charcuterie board,176808,51.0,,True
+client_a,2025-12-22,NP-CB-3PC,B0EE3SWW0A,chopping board,30651,1.0,2.0,True
+client_a,2025-12-29,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,91843,4.0,4.0,True
+client_a,2025-12-29,NP-CB-3PC,B0EE3SWW0A,cutting board set,75970,5.0,7.0,True
+client_a,2025-12-29,NP-CB-3PC,B0EE3SWW0A,wood cutting board,66270,5.0,10.0,True
+client_a,2025-12-29,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,107412,9.0,6.0,True
+client_a,2025-12-29,NP-CB-3PC,B0EE3SWW0A,charcuterie board,181178,50.0,,True
+client_a,2025-12-29,NP-CB-3PC,B0EE3SWW0A,chopping board,30519,2.0,9.0,True
+client_a,2026-01-05,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,64435,5.0,7.0,True
+client_a,2026-01-05,NP-CB-3PC,B0EE3SWW0A,cutting board set,52448,5.0,5.0,True
+client_a,2026-01-05,NP-CB-3PC,B0EE3SWW0A,wood cutting board,42411,5.0,5.0,True
+client_a,2026-01-05,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,77072,7.0,9.0,True
+client_a,2026-01-05,NP-CB-3PC,B0EE3SWW0A,charcuterie board,110543,45.0,,True
+client_a,2026-01-05,NP-CB-3PC,B0EE3SWW0A,chopping board,18785,2.0,9.0,True
+client_a,2026-01-12,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,63248,4.0,11.0,True
+client_a,2026-01-12,NP-CB-3PC,B0EE3SWW0A,cutting board set,53659,6.0,5.0,True
+client_a,2026-01-12,NP-CB-3PC,B0EE3SWW0A,wood cutting board,46235,5.0,9.0,True
+client_a,2026-01-12,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,76229,7.0,6.0,True
+client_a,2026-01-12,NP-CB-3PC,B0EE3SWW0A,charcuterie board,116125,,,False
+client_a,2026-01-12,NP-CB-3PC,B0EE3SWW0A,chopping board,19127,2.0,9.0,True
+client_a,2026-01-19,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,62547,4.0,3.0,True
+client_a,2026-01-19,NP-CB-3PC,B0EE3SWW0A,cutting board set,50888,6.0,4.0,True
+client_a,2026-01-19,NP-CB-3PC,B0EE3SWW0A,wood cutting board,42787,5.0,4.0,True
+client_a,2026-01-19,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,74550,8.0,10.0,True
+client_a,2026-01-19,NP-CB-3PC,B0EE3SWW0A,charcuterie board,120242,,,False
+client_a,2026-01-19,NP-CB-3PC,B0EE3SWW0A,chopping board,18797,1.0,7.0,True
+client_a,2026-01-26,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,60880,5.0,6.0,True
+client_a,2026-01-26,NP-CB-3PC,B0EE3SWW0A,cutting board set,53234,6.0,9.0,True
+client_a,2026-01-26,NP-CB-3PC,B0EE3SWW0A,wood cutting board,44935,5.0,10.0,True
+client_a,2026-01-26,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,74279,8.0,9.0,True
+client_a,2026-01-26,NP-CB-3PC,B0EE3SWW0A,charcuterie board,111941,,,False
+client_a,2026-01-26,NP-CB-3PC,B0EE3SWW0A,chopping board,19821,1.0,10.0,True
+client_a,2026-02-02,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,64890,4.0,2.0,True
+client_a,2026-02-02,NP-CB-3PC,B0EE3SWW0A,cutting board set,52877,6.0,10.0,True
+client_a,2026-02-02,NP-CB-3PC,B0EE3SWW0A,wood cutting board,42866,5.0,2.0,True
+client_a,2026-02-02,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,78970,8.0,10.0,True
+client_a,2026-02-02,NP-CB-3PC,B0EE3SWW0A,charcuterie board,121786,,,False
+client_a,2026-02-02,NP-CB-3PC,B0EE3SWW0A,chopping board,18952,1.0,2.0,True
+client_a,2026-02-09,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,66704,5.0,7.0,True
+client_a,2026-02-09,NP-CB-3PC,B0EE3SWW0A,cutting board set,52032,6.0,10.0,True
+client_a,2026-02-09,NP-CB-3PC,B0EE3SWW0A,wood cutting board,43179,4.0,10.0,True
+client_a,2026-02-09,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,73304,7.0,3.0,True
+client_a,2026-02-09,NP-CB-3PC,B0EE3SWW0A,charcuterie board,120834,51.0,,True
+client_a,2026-02-09,NP-CB-3PC,B0EE3SWW0A,chopping board,19107,2.0,4.0,True
+client_a,2026-02-16,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,65388,5.0,1.0,True
+client_a,2026-02-16,NP-CB-3PC,B0EE3SWW0A,cutting board set,51439,6.0,4.0,True
+client_a,2026-02-16,NP-CB-3PC,B0EE3SWW0A,wood cutting board,45177,4.0,10.0,True
+client_a,2026-02-16,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,78676,7.0,3.0,True
+client_a,2026-02-16,NP-CB-3PC,B0EE3SWW0A,charcuterie board,112120,45.0,,True
+client_a,2026-02-16,NP-CB-3PC,B0EE3SWW0A,chopping board,18868,2.0,10.0,True
+client_a,2026-02-23,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,61299,5.0,1.0,True
+client_a,2026-02-23,NP-CB-3PC,B0EE3SWW0A,cutting board set,50723,5.0,2.0,True
+client_a,2026-02-23,NP-CB-3PC,B0EE3SWW0A,wood cutting board,44311,5.0,9.0,True
+client_a,2026-02-23,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,76744,7.0,4.0,True
+client_a,2026-02-23,NP-CB-3PC,B0EE3SWW0A,charcuterie board,114229,,,False
+client_a,2026-02-23,NP-CB-3PC,B0EE3SWW0A,chopping board,20641,1.0,10.0,True
+client_a,2026-03-02,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,69281,5.0,2.0,True
+client_a,2026-03-02,NP-CB-3PC,B0EE3SWW0A,cutting board set,54915,5.0,3.0,True
+client_a,2026-03-02,NP-CB-3PC,B0EE3SWW0A,wood cutting board,47915,4.0,6.0,True
+client_a,2026-03-02,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,82960,8.0,3.0,True
+client_a,2026-03-02,NP-CB-3PC,B0EE3SWW0A,charcuterie board,122213,,,False
+client_a,2026-03-02,NP-CB-3PC,B0EE3SWW0A,chopping board,21342,2.0,8.0,True
+client_a,2026-03-09,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,64821,5.0,9.0,True
+client_a,2026-03-09,NP-CB-3PC,B0EE3SWW0A,cutting board set,55455,6.0,1.0,True
+client_a,2026-03-09,NP-CB-3PC,B0EE3SWW0A,wood cutting board,48783,5.0,4.0,True
+client_a,2026-03-09,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,77020,6.0,11.0,True
+client_a,2026-03-09,NP-CB-3PC,B0EE3SWW0A,charcuterie board,119704,,,False
+client_a,2026-03-09,NP-CB-3PC,B0EE3SWW0A,chopping board,20696,2.0,1.0,True
+client_a,2026-03-16,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,67887,5.0,1.0,True
+client_a,2026-03-16,NP-CB-3PC,B0EE3SWW0A,cutting board set,53777,6.0,8.0,True
+client_a,2026-03-16,NP-CB-3PC,B0EE3SWW0A,wood cutting board,49921,4.0,2.0,True
+client_a,2026-03-16,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,84900,7.0,5.0,True
+client_a,2026-03-16,NP-CB-3PC,B0EE3SWW0A,charcuterie board,124757,,,False
+client_a,2026-03-16,NP-CB-3PC,B0EE3SWW0A,chopping board,20103,2.0,8.0,True
+client_a,2026-03-23,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,65502,5.0,4.0,True
+client_a,2026-03-23,NP-CB-3PC,B0EE3SWW0A,cutting board set,53665,5.0,7.0,True
+client_a,2026-03-23,NP-CB-3PC,B0EE3SWW0A,wood cutting board,45988,4.0,4.0,True
+client_a,2026-03-23,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,80045,8.0,6.0,True
+client_a,2026-03-23,NP-CB-3PC,B0EE3SWW0A,charcuterie board,127214,,,False
+client_a,2026-03-23,NP-CB-3PC,B0EE3SWW0A,chopping board,21609,2.0,8.0,True
+client_a,2026-03-30,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,69495,5.0,1.0,True
+client_a,2026-03-30,NP-CB-3PC,B0EE3SWW0A,cutting board set,58002,6.0,5.0,True
+client_a,2026-03-30,NP-CB-3PC,B0EE3SWW0A,wood cutting board,47117,5.0,3.0,True
+client_a,2026-03-30,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,80495,6.0,7.0,True
+client_a,2026-03-30,NP-CB-3PC,B0EE3SWW0A,charcuterie board,118146,,,False
+client_a,2026-03-30,NP-CB-3PC,B0EE3SWW0A,chopping board,20834,1.0,9.0,True
+client_a,2026-04-06,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,66286,5.0,9.0,True
+client_a,2026-04-06,NP-CB-3PC,B0EE3SWW0A,cutting board set,55440,5.0,8.0,True
+client_a,2026-04-06,NP-CB-3PC,B0EE3SWW0A,wood cutting board,49408,4.0,9.0,True
+client_a,2026-04-06,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,79355,8.0,2.0,True
+client_a,2026-04-06,NP-CB-3PC,B0EE3SWW0A,charcuterie board,120673,,,False
+client_a,2026-04-06,NP-CB-3PC,B0EE3SWW0A,chopping board,21031,1.0,6.0,True
+client_a,2026-04-13,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,69592,5.0,3.0,True
+client_a,2026-04-13,NP-CB-3PC,B0EE3SWW0A,cutting board set,54423,6.0,4.0,True
+client_a,2026-04-13,NP-CB-3PC,B0EE3SWW0A,wood cutting board,46281,5.0,10.0,True
+client_a,2026-04-13,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,80246,7.0,4.0,True
+client_a,2026-04-13,NP-CB-3PC,B0EE3SWW0A,charcuterie board,130866,43.0,,True
+client_a,2026-04-13,NP-CB-3PC,B0EE3SWW0A,chopping board,20321,1.0,8.0,True
+client_a,2026-04-20,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,67985,4.0,8.0,True
+client_a,2026-04-20,NP-CB-3PC,B0EE3SWW0A,cutting board set,54567,5.0,6.0,True
+client_a,2026-04-20,NP-CB-3PC,B0EE3SWW0A,wood cutting board,50542,4.0,8.0,True
+client_a,2026-04-20,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,84526,8.0,8.0,True
+client_a,2026-04-20,NP-CB-3PC,B0EE3SWW0A,charcuterie board,130864,42.0,,True
+client_a,2026-04-20,NP-CB-3PC,B0EE3SWW0A,chopping board,22034,2.0,8.0,True
+client_a,2026-04-27,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,69307,5.0,4.0,True
+client_a,2026-04-27,NP-CB-3PC,B0EE3SWW0A,cutting board set,57082,6.0,11.0,True
+client_a,2026-04-27,NP-CB-3PC,B0EE3SWW0A,wood cutting board,47564,4.0,7.0,True
+client_a,2026-04-27,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,78245,8.0,5.0,True
+client_a,2026-04-27,NP-CB-3PC,B0EE3SWW0A,charcuterie board,122765,,,False
+client_a,2026-04-27,NP-CB-3PC,B0EE3SWW0A,chopping board,22370,2.0,6.0,True
+client_a,2026-05-04,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,70564,5.0,10.0,True
+client_a,2026-05-04,NP-CB-3PC,B0EE3SWW0A,cutting board set,57821,5.0,7.0,True
+client_a,2026-05-04,NP-CB-3PC,B0EE3SWW0A,wood cutting board,51506,4.0,8.0,True
+client_a,2026-05-04,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,87328,8.0,4.0,True
+client_a,2026-05-04,NP-CB-3PC,B0EE3SWW0A,charcuterie board,134542,,,False
+client_a,2026-05-04,NP-CB-3PC,B0EE3SWW0A,chopping board,22069,2.0,3.0,True
+client_a,2026-05-11,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,71292,4.0,8.0,True
+client_a,2026-05-11,NP-CB-3PC,B0EE3SWW0A,cutting board set,60505,5.0,1.0,True
+client_a,2026-05-11,NP-CB-3PC,B0EE3SWW0A,wood cutting board,52035,5.0,7.0,True
+client_a,2026-05-11,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,85957,7.0,5.0,True
+client_a,2026-05-11,NP-CB-3PC,B0EE3SWW0A,charcuterie board,133586,,,False
+client_a,2026-05-11,NP-CB-3PC,B0EE3SWW0A,chopping board,22374,2.0,7.0,True
+client_a,2026-05-18,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,70683,5.0,5.0,True
+client_a,2026-05-18,NP-CB-3PC,B0EE3SWW0A,cutting board set,60977,6.0,9.0,True
+client_a,2026-05-18,NP-CB-3PC,B0EE3SWW0A,wood cutting board,49470,5.0,5.0,True
+client_a,2026-05-18,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,83506,7.0,7.0,True
+client_a,2026-05-18,NP-CB-3PC,B0EE3SWW0A,charcuterie board,134603,47.0,,True
+client_a,2026-05-18,NP-CB-3PC,B0EE3SWW0A,chopping board,21979,1.0,4.0,True
+client_a,2026-05-25,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,71087,4.0,3.0,True
+client_a,2026-05-25,NP-CB-3PC,B0EE3SWW0A,cutting board set,61079,5.0,5.0,True
+client_a,2026-05-25,NP-CB-3PC,B0EE3SWW0A,wood cutting board,51108,4.0,1.0,True
+client_a,2026-05-25,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,81966,8.0,7.0,True
+client_a,2026-05-25,NP-CB-3PC,B0EE3SWW0A,charcuterie board,124504,,,False
+client_a,2026-05-25,NP-CB-3PC,B0EE3SWW0A,chopping board,21599,1.0,7.0,True
+client_a,2026-06-01,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,70508,4.0,7.0,True
+client_a,2026-06-01,NP-CB-3PC,B0EE3SWW0A,cutting board set,59303,5.0,1.0,True
+client_a,2026-06-01,NP-CB-3PC,B0EE3SWW0A,wood cutting board,49315,4.0,10.0,True
+client_a,2026-06-01,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,81759,8.0,2.0,True
+client_a,2026-06-01,NP-CB-3PC,B0EE3SWW0A,charcuterie board,133842,,,False
+client_a,2026-06-01,NP-CB-3PC,B0EE3SWW0A,chopping board,22494,1.0,5.0,True
+client_a,2026-06-08,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,69100,5.0,4.0,True
+client_a,2026-06-08,NP-CB-3PC,B0EE3SWW0A,cutting board set,58814,6.0,10.0,True
+client_a,2026-06-08,NP-CB-3PC,B0EE3SWW0A,wood cutting board,50182,5.0,2.0,True
+client_a,2026-06-08,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,83840,7.0,5.0,True
+client_a,2026-06-08,NP-CB-3PC,B0EE3SWW0A,charcuterie board,124721,52.0,,True
+client_a,2026-06-08,NP-CB-3PC,B0EE3SWW0A,chopping board,22907,1.0,7.0,True
+client_a,2026-06-15,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,73630,5.0,2.0,True
+client_a,2026-06-15,NP-CB-3PC,B0EE3SWW0A,cutting board set,60237,6.0,8.0,True
+client_a,2026-06-15,NP-CB-3PC,B0EE3SWW0A,wood cutting board,49430,5.0,11.0,True
+client_a,2026-06-15,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,85831,8.0,6.0,True
+client_a,2026-06-15,NP-CB-3PC,B0EE3SWW0A,charcuterie board,130982,,,False
+client_a,2026-06-15,NP-CB-3PC,B0EE3SWW0A,chopping board,21611,1.0,8.0,True
+client_a,2026-06-22,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,71879,5.0,8.0,True
+client_a,2026-06-22,NP-CB-3PC,B0EE3SWW0A,cutting board set,58466,5.0,6.0,True
+client_a,2026-06-22,NP-CB-3PC,B0EE3SWW0A,wood cutting board,49031,5.0,5.0,True
+client_a,2026-06-22,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,88781,8.0,7.0,True
+client_a,2026-06-22,NP-CB-3PC,B0EE3SWW0A,charcuterie board,135742,42.0,,True
+client_a,2026-06-22,NP-CB-3PC,B0EE3SWW0A,chopping board,23319,2.0,4.0,True
+client_a,2026-06-29,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,71005,5.0,9.0,True
+client_a,2026-06-29,NP-CB-3PC,B0EE3SWW0A,cutting board set,61081,6.0,10.0,True
+client_a,2026-06-29,NP-CB-3PC,B0EE3SWW0A,wood cutting board,51801,5.0,5.0,True
+client_a,2026-06-29,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,83604,8.0,10.0,True
+client_a,2026-06-29,NP-CB-3PC,B0EE3SWW0A,charcuterie board,129433,53.0,,True
+client_a,2026-06-29,NP-CB-3PC,B0EE3SWW0A,chopping board,21676,1.0,1.0,True
+client_a,2026-07-06,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,74771,5.0,11.0,True
+client_a,2026-07-06,NP-CB-3PC,B0EE3SWW0A,cutting board set,64192,6.0,1.0,True
+client_a,2026-07-06,NP-CB-3PC,B0EE3SWW0A,wood cutting board,51808,4.0,10.0,True
+client_a,2026-07-06,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,86607,8.0,11.0,True
+client_a,2026-07-06,NP-CB-3PC,B0EE3SWW0A,charcuterie board,139677,42.0,,True
+client_a,2026-07-06,NP-CB-3PC,B0EE3SWW0A,chopping board,23791,2.0,5.0,True
+client_a,2026-07-13,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,77531,4.0,4.0,True
+client_a,2026-07-13,NP-CB-3PC,B0EE3SWW0A,cutting board set,64010,5.0,3.0,True
+client_a,2026-07-13,NP-CB-3PC,B0EE3SWW0A,wood cutting board,51711,5.0,11.0,True
+client_a,2026-07-13,NP-CB-3PC,B0EE3SWW0A,cutting boards for kitchen,86285,8.0,9.0,True
+client_a,2026-07-13,NP-CB-3PC,B0EE3SWW0A,charcuterie board,139262,,,False
+client_a,2026-07-13,NP-CB-3PC,B0EE3SWW0A,chopping board,23669,1.0,2.0,True
+client_a,2026-07-20,NP-CB-3PC,B0EE3SWW0A,bamboo cutting board,76096,4.0,11.0,True
+client_a,2026-07-20,NP-CB-3PC,B0EE3SWW0A,cutting board set,60900,5.0,11.0,True
