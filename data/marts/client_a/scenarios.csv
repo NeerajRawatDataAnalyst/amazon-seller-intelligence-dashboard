@@ -1,0 +1,8 @@
+client_id,scenario,revenue_30d,net_profit_30d,ad_spend_30d,revenue_change,profit_change,tacos
+client_a,Baseline (forecast),120966.15,19802.35,13916.03,0.0,0.0,0.115
+client_a,PPC budget +20%,126371.36,18450.15,16699.24,5405.21,-1352.2,0.1321
+client_a,PPC budget -20%,111356.89,20041.54,11132.82,-9609.26,239.19,0.1
+client_a,Price +5%,117249.6,20178.64,13916.03,-3716.55,376.29,0.1187
+client_a,Price -5%,125012.96,16044.25,13916.03,4046.81,-3758.1,0.1113
+client_a,Reduce ACOS to 25%,109833.28,25965.14,5050.42,-11132.87,6162.79,0.046
+client_a,Price +5% and ACOS to 25%,106116.73,26341.42,5050.42,-14849.42,6539.07,0.0476

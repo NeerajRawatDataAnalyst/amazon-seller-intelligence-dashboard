@@ -1,4 +1,4 @@
-"""Run the whole pipeline end to end (about 30 seconds).
+"""Run the whole pipeline end to end (about a minute).
 
     python run_pipeline.py            # generate -> warehouse -> forecast -> AI analyst -> dashboards -> checks
     python run_pipeline.py --llm      # same, with the weekly brief written by Claude (needs API credentials)
@@ -13,7 +13,9 @@ STEPS = [
     ("Build SQLite warehouse, star schema and KPI marts", ["src/build_warehouse.py"]),
     ("Forecast 7/30/90 days + inventory plan", ["src/forecasting.py"]),
     ("Run AI business analyst", ["src/ai_analyst.py"] + (["--llm"] if "--llm" in sys.argv else [])),
-    ("Render dashboard previews", ["src/render_dashboards.py"]),
+    ("AI layer: root causes, ranked actions, lifecycle, scenarios, executive summary",
+     ["src/intelligence.py"] + (["--llm"] if "--llm" in sys.argv else [])),
+    ("Render the 10 dashboard pages per seller", ["src/render_dashboards.py"]),
     ("Run data-quality and logic checks", ["tests/run_checks.py"]),
 ]
 

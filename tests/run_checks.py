@@ -32,10 +32,11 @@ def check(name):
 
 RAW_FILES = ["products", "listings", "keyword_universe", "orders", "settlement", "returns", "fba_inventory_daily",
              "fba_inbound_shipments", "sales_traffic_daily", "ads_campaigns", "ads_ad_groups", "ads_targets",
-             "ads_keyword_daily", "ads_search_terms_weekly", "keyword_ranks_weekly", "competitor_prices_weekly"]
+             "ads_keyword_daily", "ads_search_terms_weekly", "keyword_ranks_weekly", "competitor_prices_weekly",
+             "ads_placement_weekly", "reviews_weekly", "negative_reviews"]
 
 
-@check("Raw: all 16 report files exist for both sellers")
+@check("Raw: all 19 report files exist for both sellers")
 def _():
     missing = [f"{c}/{f}" for c in ("client_a", "client_b") for f in RAW_FILES if not (ROOT / "data/raw" / c / f"{f}.csv").exists()]
     return not missing, f"missing={missing}" if missing else "32 files"
@@ -177,11 +178,47 @@ def _():
     return d.n[0] == 0, f"{q('SELECT COUNT(*) n FROM ai_alerts').n[0]} alerts"
 
 
-@check("Outputs: 19 BI marts per seller and 4 dashboard previews per seller")
+@check("Reconcile: placement report sums to the targeting report (spend and sales)")
+def _():
+    d = q("""SELECT (SELECT ROUND(SUM(spend), 2) FROM fact_ads_placement_weekly) p_sp, (SELECT ROUND(SUM(spend), 2) FROM fact_ads_target_daily) t_sp,
+                    (SELECT ROUND(SUM(ad_sales), 2) FROM fact_ads_placement_weekly) p_s, (SELECT ROUND(SUM(ad_sales), 2) FROM fact_ads_target_daily) t_s""").iloc[0]
+    return abs(d.p_sp - d.t_sp) < 1 and abs(d.p_s - d.t_s) < 1, d.to_dict()
+
+
+@check("Action engine: every action has impact, difficulty, owner, confidence and due date; ranks follow impact x confidence")
+def _():
+    a = q("SELECT * FROM ai_action_plan ORDER BY client_id, priority")
+    complete = a[["expected_monthly_impact", "difficulty", "owner", "confidence", "due_date", "predictive"]].notna().all().all()
+    ordered = all((g.weighted_impact.diff().dropna() <= 1e-9).all() for _, g in a.groupby("client_id"))
+    bounds = a.confidence.between(0, 1).all()
+    return complete and ordered and bounds, f"{len(a)} actions"
+
+
+@check("Root cause: price-undercut SKUs blamed on competitor price, the out-of-stock SKU on inventory")
+def _():
+    r = q("SELECT sku, sales_root_causes FROM ai_root_cause").set_index("sku").sales_root_causes
+    hits = {"LM-NG-01": "Competitor price" in r["LM-NG-01"], "LM-HR-01": "Inventory shortage" in r["LM-HR-01"]}
+    return all(hits.values()), hits
+
+
+@check("Lifecycle: every SKU gets one stage; the undercut SKUs are Declining")
+def _():
+    l = q("SELECT sku, stage FROM ai_lifecycle").set_index("sku").stage
+    return len(l) == 20 and l["NP-GP-SS"] == "Declining" and l["LM-NG-01"] == "Declining", l.value_counts().to_dict()
+
+
+@check("Scenarios: baseline equals the forecast, grid centre is zero change")
+def _():
+    b = q("SELECT s.client_id, s.net_profit_30d a, (SELECT SUM(net_profit_30d) FROM forecast_summary f WHERE f.client_id=s.client_id) b FROM ai_scenarios s WHERE scenario LIKE 'Baseline%'")
+    g = q("SELECT MAX(ABS(profit_change)) m FROM ai_scenario_grid WHERE price_change=0 AND ppc_budget_change=0").m[0]
+    return (abs(b.a - b.b) < 1).all() and g < 0.01, {"baseline_ok": bool((abs(b.a - b.b) < 1).all()), "grid_centre": g}
+
+
+@check("Outputs: 41 BI marts per seller and 10 dashboard pages per seller")
 def _():
     m = {c: len(list((ROOT / "data/marts" / c).glob("*.csv"))) for c in ("client_a", "client_b")}
     s = len(list((ROOT / "dashboard-screenshots").glob("client_*.png")))
-    return all(v == 19 for v in m.values()) and s == 8, {**m, "screenshots": s}
+    return all(v == 41 for v in m.values()) and s == 20, {**m, "screenshots": s}
 
 
 if __name__ == "__main__":

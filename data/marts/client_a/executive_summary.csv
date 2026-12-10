@@ -1,0 +1,12 @@
+client_id,layer,line_no,text
+client_a,descriptive,1,"Sales increased 32.8% in the last 30 days to $144,554."
+client_a,descriptive,2,"Net profit declined 13.1% to $17,558 (13.3% margin)."
+client_a,diagnostic,1,"The largest cost driver was Amazon fees (+41.5%, +$16,781)."
+client_a,diagnostic,2,ACOS increased from 39.4% to 44.6%. Main driver: higher cost per click.
+client_a,predictive,1,"1 SKU is out of stock or will stock out within 30 days (NP-FS-10 runs out Dec 24); revenue at risk before new stock lands: $22,756."
+client_a,predictive,2,"Next 30 days forecast: $120,966 sales."
+client_a,prescriptive,1,"29 campaigns are spending $15,111/month with negative profitability."
+client_a,prescriptive,2,"Estimated recoverable profit: $10,851/month."
+client_a,priority,1,"Reorder 1,350 units (NP-FS-10)"
+client_a,priority,2,Cut bids above break-even ACOS (NP-BM-2PK)
+client_a,priority,3,Cut bids above break-even ACOS (NP-WB-32)

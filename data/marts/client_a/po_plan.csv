@@ -1,0 +1,11 @@
+client_id,sku,stock_status,on_hand,inbound,demand_30d,demand_90d,days_of_cover,po_units,po_cost,order_by,arrival_if_ordered_today,projected_stockout_date,stockout_days_before_arrival,stockout_revenue_risk,stockout_profit_risk,excess_units,overstock_cost_risk_12m
+client_a,NP-BM-2PK,HEALTHY,1773,0,538,1617,98.7,0,0.0,,2027-01-19,,0,0.0,-0.0,0,0.0
+client_a,NP-CB-3PC,HEALTHY,1611,1650,727,2201,133.3,0,0.0,,2027-01-19,,0,0.0,0.0,326,1645.86
+client_a,NP-FS-10,REORDER NOW,503,0,657,1977,22.9,1350,16740.0,2026-11-04,2027-01-19,2026-12-24,26,22756.19,3954.88,0,0.0
+client_a,NP-GP-SS,HEALTHY,991,1150,245,739,260.7,0,0.0,,2027-01-19,,0,0.0,0.0,1156,1144.69
+client_a,NP-HK-01,OVERSTOCK,531,0,67,200,238.9,0,0.0,,2027-01-19,,0,0.0,-0.0,264,2129.35
+client_a,NP-KS-01,HEALTHY,485,400,176,531,150.0,0,0.0,,2027-01-19,,0,0.0,0.0,177,192.33
+client_a,NP-PK-1L,HEALTHY,308,800,375,1131,88.2,0,0.0,2027-01-08,2027-01-19,2027-02-27,0,0.0,0.0,0,0.0
+client_a,NP-SR-24,HEALTHY,767,650,293,882,144.6,0,0.0,,2027-01-19,,0,0.0,0.0,241,1469.98
+client_a,NP-US-12,HEALTHY,447,650,478,1441,68.5,250,1800.0,2026-12-19,2027-01-19,2027-02-07,0,0.0,0.0,0,0.0
+client_a,NP-WB-32,HEALTHY,1563,0,491,1477,95.2,0,0.0,,2027-01-19,,0,0.0,0.0,0,0.0

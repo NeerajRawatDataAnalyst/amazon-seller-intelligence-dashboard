@@ -1,0 +1,82 @@
+client_id,review_date,sku,stars,theme
+client_a,2025-12-28,NP-CB-3PC,2,Stopped working
+client_a,2026-02-11,NP-CB-3PC,1,Smaller than expected
+client_a,2026-02-21,NP-CB-3PC,2,Smaller than expected
+client_a,2026-03-23,NP-CB-3PC,1,Stopped working
+client_a,2026-07-12,NP-CB-3PC,1,Arrived damaged
+client_a,2026-08-15,NP-CB-3PC,1,Arrived damaged
+client_a,2026-08-29,NP-CB-3PC,2,Smaller than expected
+client_a,2026-10-08,NP-CB-3PC,2,Poor value for money
+client_a,2026-10-08,NP-CB-3PC,2,Poor value for money
+client_a,2026-10-25,NP-CB-3PC,2,Arrived damaged
+client_a,2026-11-18,NP-CB-3PC,1,Stopped working
+client_a,2025-12-21,NP-BM-2PK,2,Smaller than expected
+client_a,2025-12-22,NP-BM-2PK,2,Smaller than expected
+client_a,2026-01-23,NP-BM-2PK,1,Smaller than expected
+client_a,2026-04-23,NP-BM-2PK,1,Poor value for money
+client_a,2026-09-14,NP-BM-2PK,2,Arrived damaged
+client_a,2026-01-13,NP-GP-SS,2,Smaller than expected
+client_a,2026-03-06,NP-GP-SS,2,Smaller than expected
+client_a,2026-04-23,NP-GP-SS,1,Arrived damaged
+client_a,2026-06-10,NP-GP-SS,1,Poor value for money
+client_a,2026-11-12,NP-GP-SS,1,Poor value for money
+client_a,2025-12-03,NP-FS-10,1,Smaller than expected
+client_a,2026-04-30,NP-FS-10,1,Poor value for money
+client_a,2026-07-17,NP-FS-10,2,Stopped working
+client_a,2026-07-17,NP-FS-10,1,Stopped working
+client_a,2026-09-09,NP-FS-10,1,Stopped working
+client_a,2026-09-28,NP-FS-10,1,Arrived damaged
+client_a,2026-10-15,NP-FS-10,2,Poor value for money
+client_a,2026-11-15,NP-FS-10,1,Poor value for money
+client_a,2026-11-27,NP-FS-10,1,Arrived damaged
+client_a,2026-01-26,NP-WB-32,2,Straw broke
+client_a,2026-02-15,NP-WB-32,1,Not insulated enough
+client_a,2026-04-24,NP-WB-32,1,Lid leaks
+client_a,2026-06-03,NP-WB-32,1,Not insulated enough
+client_a,2026-06-23,NP-WB-32,2,Lid leaks
+client_a,2026-07-21,NP-WB-32,1,Lid leaks
+client_a,2026-07-27,NP-WB-32,2,Arrived dented
+client_a,2026-08-04,NP-WB-32,2,Not insulated enough
+client_a,2026-08-26,NP-WB-32,2,Not insulated enough
+client_a,2026-08-27,NP-WB-32,2,Not insulated enough
+client_a,2026-09-02,NP-WB-32,2,Lid leaks
+client_a,2026-09-12,NP-WB-32,1,Lid leaks
+client_a,2026-09-18,NP-WB-32,2,Straw broke
+client_a,2026-10-01,NP-WB-32,2,Lid leaks
+client_a,2026-10-03,NP-WB-32,1,Not insulated enough
+client_a,2026-10-10,NP-WB-32,1,Lid leaks
+client_a,2026-10-18,NP-WB-32,2,Straw broke
+client_a,2026-10-24,NP-WB-32,1,Not insulated enough
+client_a,2026-10-28,NP-WB-32,2,Lid leaks
+client_a,2026-11-04,NP-WB-32,1,Lid leaks
+client_a,2026-11-08,NP-WB-32,2,Not insulated enough
+client_a,2026-11-04,NP-WB-32,1,Not insulated enough
+client_a,2026-11-27,NP-WB-32,2,Not insulated enough
+client_a,2025-12-02,NP-PK-1L,2,Poor value for money
+client_a,2026-01-07,NP-PK-1L,1,Poor value for money
+client_a,2026-03-03,NP-PK-1L,1,Stopped working
+client_a,2026-06-04,NP-PK-1L,1,Poor value for money
+client_a,2026-09-17,NP-PK-1L,1,Poor value for money
+client_a,2026-10-11,NP-PK-1L,1,Stopped working
+client_a,2026-10-08,NP-PK-1L,1,Arrived damaged
+client_a,2026-11-23,NP-PK-1L,1,Smaller than expected
+client_a,2026-02-11,NP-HK-01,1,Smaller than expected
+client_a,2026-05-12,NP-HK-01,2,Stopped working
+client_a,2025-12-07,NP-KS-01,2,Hard to use
+client_a,2025-12-08,NP-KS-01,2,Dulls blades
+client_a,2026-01-15,NP-KS-01,2,Dulls blades
+client_a,2026-07-15,NP-KS-01,2,Smaller than expected
+client_a,2026-10-10,NP-KS-01,1,Hard to use
+client_a,2026-10-24,NP-KS-01,2,Dulls blades
+client_a,2026-10-29,NP-KS-01,2,Smaller than expected
+client_a,2026-11-03,NP-KS-01,2,Hard to use
+client_a,2026-11-13,NP-KS-01,1,Smaller than expected
+client_a,2026-11-25,NP-KS-01,2,Dulls blades
+client_a,2025-12-02,NP-SR-24,2,Poor value for money
+client_a,2026-05-29,NP-SR-24,2,Poor value for money
+client_a,2026-07-19,NP-SR-24,2,Stopped working
+client_a,2026-07-30,NP-SR-24,1,Arrived damaged
+client_a,2025-12-10,NP-US-12,2,Poor value for money
+client_a,2025-12-20,NP-US-12,2,Stopped working
+client_a,2026-01-29,NP-US-12,1,Arrived damaged
+client_a,2026-07-17,NP-US-12,1,Smaller than expected

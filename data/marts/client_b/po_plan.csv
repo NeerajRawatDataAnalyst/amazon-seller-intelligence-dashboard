@@ -1,0 +1,11 @@
+client_id,sku,stock_status,on_hand,inbound,demand_30d,demand_90d,days_of_cover,po_units,po_cost,order_by,arrival_if_ordered_today,projected_stockout_date,stockout_days_before_arrival,stockout_revenue_risk,stockout_profit_risk,excess_units,overstock_cost_risk_12m
+client_b,LM-CF-2L,HEALTHY,1182,1000,447,1349,145.6,0,0.0,,2027-01-19,,0,0.0,0.0,383,1868.17
+client_b,LM-DB-L,HEALTHY,785,1000,485,1466,109.6,0,0.0,,2027-01-19,,0,0.0,0.0,0,0.0
+client_b,LM-GB-01,OVERSTOCK,847,0,90,269,283.4,0,0.0,,2027-01-19,,0,0.0,0.0,488,1062.53
+client_b,LM-HR-01,OUT OF STOCK,0,0,1092,3290,0.0,3050,16165.0,2026-10-11,2027-01-19,2026-11-30,50,45474.22,13975.27,0,0.0
+client_b,LM-NG-01,OVERSTOCK,1439,0,206,623,207.9,0,0.0,,2027-01-19,,0,0.0,0.0,608,1619.08
+client_b,LM-NH-M,HEALTHY,1413,1500,679,2055,127.6,0,0.0,,2027-01-19,,0,0.0,0.0,173,311.57
+client_b,LM-PB-360,HEALTHY,3485,0,1247,3757,83.5,0,0.0,2027-01-03,2027-01-19,2027-02-22,0,0.0,-0.0,0,0.0
+client_b,LM-PZ-L2,HEALTHY,1399,1200,507,1539,152.0,0,0.0,,2027-01-19,,0,0.0,0.0,547,1910.4
+client_b,LM-SF-01,HEALTHY,279,500,215,643,109.0,0,0.0,,2027-01-19,,0,0.0,0.0,0,0.0
+client_b,LM-SP-32,HEALTHY,554,700,187,562,200.8,0,0.0,,2027-01-19,,0,0.0,-0.0,505,6929.58

@@ -7,9 +7,9 @@
     "category":"Inventory",
     "entity":"Lumora Pet Hair Remover Roller",
     "sku":"LM-HR-01",
-    "problem":"Out of stock now. Forecast demand is 1092 units \/ $27,285 over the next 30 days.",
+    "problem":"Out of stock now. Forecast demand is 1,092 units \/ $27,285 over the next 30 days.",
     "cause":"Replenishment was not placed in time (no inbound shipment); ads have stopped serving and organic rank will slip.",
-    "action":"Place a PO for 3050 units and air-freight the first ~30% to get back in stock; restart ads at lower bids once live.",
+    "action":"Place a PO for 3,050 units and air-freight the first ~30% to get back in stock; restart ads at lower bids once live.",
     "est_monthly_impact_usd":8385.16,
     "metric":null,
     "priority_score":38385.16

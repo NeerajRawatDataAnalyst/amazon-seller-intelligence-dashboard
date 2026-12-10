@@ -136,3 +136,26 @@ CREATE TABLE fact_competitor_price_weekly AS
 SELECT client_id, week_start, sku, our_price, competitor_brand, competitor_asin, competitor_price,
        competitor_rating, competitor_reviews, competitor_bsr
 FROM stg_competitor_prices_weekly;
+
+-- ---------------------------------------------------------------------
+-- v2 facts: placements, reviews, negative review themes
+-- ---------------------------------------------------------------------
+-- Grain: campaign x placement x week (Sponsored Products placement report)
+DROP TABLE IF EXISTS fact_ads_placement_weekly;
+CREATE TABLE fact_ads_placement_weekly AS
+SELECT p.client_id, p.week_start, p.campaign_id, c.campaign_name, g.sku, p.placement,
+       p.impressions, p.clicks, p.cost AS spend, p.attributed_orders_7d AS ad_orders, p.attributed_sales_7d AS ad_sales
+FROM stg_ads_placement_weekly p
+JOIN stg_ads_campaigns c ON c.client_id = p.client_id AND c.campaign_id = p.campaign_id
+JOIN stg_ads_ad_groups g ON g.client_id = p.client_id AND g.campaign_id = p.campaign_id;
+
+-- Grain: sku x week
+DROP TABLE IF EXISTS fact_review_weekly;
+CREATE TABLE fact_review_weekly AS
+SELECT client_id, week_start, sku, new_reviews, new_negative_reviews, avg_new_rating, cumulative_reviews, star_rating
+FROM stg_reviews_weekly;
+
+-- Grain: one 1-2 star review, tagged with a theme (text classification output)
+DROP TABLE IF EXISTS fact_negative_review;
+CREATE TABLE fact_negative_review AS
+SELECT client_id, review_date, sku, stars, theme FROM stg_negative_reviews;

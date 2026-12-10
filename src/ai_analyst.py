@@ -175,15 +175,15 @@ def inventory_rules(con, cid, ab: AlertBook):
     for _, r in inv.iterrows():
         if r.stock_status == "OUT OF STOCK":
             ab.add("RED", "Inventory", r.product_name, r.sku,
-                   f"Out of stock now. Forecast demand is {int(r.units_30d)} units / {money(r.revenue_30d)} over the next 30 days.",
+                   f"Out of stock now. Forecast demand is {int(r.units_30d):,} units / {money(r.revenue_30d)} over the next 30 days.",
                    "Replenishment was not placed in time (no inbound shipment); ads have stopped serving and organic rank will slip.",
-                   f"Place a PO for {int(r.recommended_reorder_units)} units and air-freight the first ~30% to get back in stock; restart ads at lower bids once live.",
+                   f"Place a PO for {int(r.recommended_reorder_units):,} units and air-freight the first ~30% to get back in stock; restart ads at lower bids once live.",
                    r.net_profit_30d)
         elif r.stock_status == "REORDER NOW":
             ab.add("RED" if r.days_of_cover < r.lead_time_days / 2 else "YELLOW", "Inventory", r.product_name, r.sku,
                    f"Stock-out risk: {r.days_of_cover:.0f} days of cover, but replenishment takes {r.lead_time_days} days. Projected stock-out {r.projected_stockout_date}.",
                    f"Selling {r.avg_daily_units_l30:.1f} units/day and nothing is inbound.",
-                   f"Place a PO for {int(r.recommended_reorder_units)} units now; consider air freight for the first 30%; lower ad bids to stretch stock.",
+                   f"Place a PO for {int(r.recommended_reorder_units):,} units now; consider air freight for the first 30%; lower ad bids to stretch stock.",
                    r.net_profit_30d)
         elif r.stock_status == "OVERSTOCK":
             ab.add("YELLOW", "Inventory", r.product_name, r.sku,

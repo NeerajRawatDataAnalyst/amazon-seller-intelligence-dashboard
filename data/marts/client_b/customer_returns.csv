@@ -1,0 +1,11 @@
+client_id,sku,units_l90,returned_units_l90,return_rate,refunds_l90,return_cost_l90,return_cost_pct_of_profit,top_return_reason,top_negative_themes
+client_b,LM-NH-M,1865,394,0.2113,10563.86,10057.35,0.6239,APPAREL_TOO_SMALL,"Dog slips out (10), Sizing runs small (9)"
+client_b,LM-DB-L,1312,45,0.0343,3225.15,3418.58,0.1893,UNWANTED_ITEM,"Poor value for money (3), Arrived damaged (1)"
+client_b,LM-HR-01,2623,93,0.0355,2289.07,2353.47,0.1046,UNWANTED_ITEM,"Poor value for money (3), Arrived damaged (2)"
+client_b,LM-CF-2L,1349,54,0.04,1619.46,1732.86,0.3477,DEFECTIVE,"Arrived damaged (1), Poor value for money (1)"
+client_b,LM-NG-01,706,37,0.0524,1280.63,1338.51,0.2053,UNWANTED_ITEM,"Smaller than expected (2), Arrived damaged (1)"
+client_b,LM-PZ-L2,1369,29,0.0212,666.71,704.67,0.1192,UNWANTED_ITEM,"Arrived damaged (3), Stopped working (3)"
+client_b,LM-SP-32,629,16,0.0254,514.64,548.86,1.1822,DEFECTIVE,"Arrived damaged (2), Poor value for money (1)"
+client_b,LM-PB-360,3617,30,0.0083,398.7,442.05,,UNWANTED_ITEM,"Arrived damaged (4), Poor value for money (3)"
+client_b,LM-SF-01,617,27,0.0438,428.53,431.47,0.6781,UNWANTED_ITEM,"Smaller than expected (3), Too shallow (3)"
+client_b,LM-GB-01,288,7,0.0243,118.93,119.45,0.4698,NOT_AS_DESCRIBED,Poor value for money (1)

@@ -1,0 +1,91 @@
+client_id,campaign_id,campaign_name,sku,placement,impressions,clicks,spend,ad_orders,ad_sales,acos,cvr,cpc
+client_b,100001,SP | DB-L | Auto,LM-DB-L,Product Pages,23350,80,104.91,5,180.86,0.5801,0.0625,1.31
+client_b,100001,SP | DB-L | Auto,LM-DB-L,Rest of Search,17957,58,87.93,1,181.13,0.4855,0.0172,1.52
+client_b,100001,SP | DB-L | Auto,LM-DB-L,Top of Search,8998,29,50.88,1,141.94,0.3585,0.0345,1.75
+client_b,100002,SP | DB-L | Exact,LM-DB-L,Product Pages,17126,115,232.63,13,696.7,0.3339,0.113,2.02
+client_b,100002,SP | DB-L | Exact,LM-DB-L,Rest of Search,40708,263,593.7,23,2098.8,0.2829,0.0875,2.26
+client_b,100002,SP | DB-L | Exact,LM-DB-L,Top of Search,48097,311,809.34,46,3899.57,0.2075,0.1479,2.6
+client_b,100003,SP | DB-L | Broad,LM-DB-L,Product Pages,26609,108,172.98,10,328.94,0.5259,0.0926,1.6
+client_b,100003,SP | DB-L | Broad,LM-DB-L,Rest of Search,50945,198,355.63,8,793.51,0.4482,0.0404,1.8
+client_b,100003,SP | DB-L | Broad,LM-DB-L,Top of Search,33239,129,268.98,9,821.28,0.3275,0.0698,2.09
+client_b,100004,SP | CF-2L | Auto,LM-CF-2L,Product Pages,40177,135,101.84,6,77.51,1.3139,0.0444,0.75
+client_b,100004,SP | CF-2L | Auto,LM-CF-2L,Rest of Search,36897,119,100.66,3,147.67,0.6817,0.0252,0.85
+client_b,100004,SP | CF-2L | Auto,LM-CF-2L,Top of Search,16834,53,53.17,2,104.71,0.5078,0.0377,1.0
+client_b,100005,SP | CF-2L | Exact,LM-CF-2L,Product Pages,31651,198,221.39,13,316.28,0.7,0.0657,1.12
+client_b,100005,SP | CF-2L | Exact,LM-CF-2L,Rest of Search,77583,471,584.32,48,1582.21,0.3693,0.1019,1.24
+client_b,100005,SP | CF-2L | Exact,LM-CF-2L,Top of Search,89013,542,776.43,88,2869.92,0.2705,0.1624,1.43
+client_b,100006,SP | CF-2L | Broad,LM-CF-2L,Product Pages,50283,202,177.3,7,89.37,1.9839,0.0347,0.88
+client_b,100006,SP | CF-2L | Broad,LM-CF-2L,Rest of Search,94705,370,359.41,9,341.76,1.0516,0.0243,0.97
+client_b,100006,SP | CF-2L | Broad,LM-CF-2L,Top of Search,60637,237,266.26,10,348.61,0.7638,0.0422,1.12
+client_b,100007,SP | PB-360 | Auto,LM-PB-360,Product Pages,46588,163,95.51,8,81.04,1.1786,0.0491,0.59
+client_b,100007,SP | PB-360 | Auto,LM-PB-360,Rest of Search,41763,142,92.25,8,147.06,0.6273,0.0563,0.65
+client_b,100007,SP | PB-360 | Auto,LM-PB-360,Top of Search,19627,65,49.92,6,107.66,0.4637,0.0923,0.77
+client_b,100008,SP | PB-360 | Exact,LM-PB-360,Product Pages,34701,210,186.46,21,242.79,0.768,0.1,0.89
+client_b,100008,SP | PB-360 | Exact,LM-PB-360,Rest of Search,84887,506,491.21,79,1209.72,0.4061,0.1561,0.97
+client_b,100008,SP | PB-360 | Exact,LM-PB-360,Top of Search,107622,642,718.95,161,2422.72,0.2968,0.2508,1.12
+client_b,100009,SP | PB-360 | Broad,LM-PB-360,Product Pages,59837,230,158.86,12,123.55,1.2858,0.0522,0.69
+client_b,100009,SP | PB-360 | Broad,LM-PB-360,Rest of Search,100238,377,286.77,28,425.24,0.6744,0.0743,0.76
+client_b,100009,SP | PB-360 | Broad,LM-PB-360,Top of Search,75002,282,247.77,32,500.46,0.4951,0.1135,0.88
+client_b,100010,SP | NH-M | Auto,LM-NH-M,Product Pages,29197,92,64.16,5,44.83,1.4312,0.0543,0.7
+client_b,100010,SP | NH-M | Auto,LM-NH-M,Rest of Search,25290,75,59.99,0,49.36,1.2154,0.0,0.8
+client_b,100010,SP | NH-M | Auto,LM-NH-M,Top of Search,12318,35,33.5,0,40.76,0.8219,0.0,0.96
+client_b,100011,SP | NH-M | Exact,LM-NH-M,Product Pages,20496,131,142.12,15,297.85,0.4772,0.1145,1.08
+client_b,100011,SP | NH-M | Exact,LM-NH-M,Rest of Search,55777,349,416.81,36,1036.5,0.4021,0.1032,1.19
+client_b,100011,SP | NH-M | Exact,LM-NH-M,Top of Search,65402,410,563.78,66,1904.45,0.296,0.161,1.38
+client_b,100012,SP | NH-M | Broad,LM-NH-M,Product Pages,38885,160,130.24,15,287.68,0.4527,0.0938,0.81
+client_b,100012,SP | NH-M | Broad,LM-NH-M,Rest of Search,65243,259,234.0,20,615.45,0.3802,0.0772,0.9
+client_b,100012,SP | NH-M | Broad,LM-NH-M,Top of Search,42235,168,175.41,20,635.3,0.2761,0.119,1.04
+client_b,100013,SP | SP-32 | Auto,LM-SP-32,Product Pages,8635,25,18.17,3,47.19,0.385,0.12,0.73
+client_b,100013,SP | SP-32 | Auto,LM-SP-32,Rest of Search,6998,16,16.01,0,49.51,0.3234,0.0,1.0
+client_b,100013,SP | SP-32 | Auto,LM-SP-32,Top of Search,3205,7,8.45,0,35.26,0.2396,0.0,1.21
+client_b,100014,SP | SP-32 | Exact,LM-SP-32,Product Pages,6685,43,47.52,5,74.3,0.6396,0.1163,1.11
+client_b,100014,SP | SP-32 | Exact,LM-SP-32,Rest of Search,15059,87,115.64,5,213.34,0.542,0.0575,1.33
+client_b,100014,SP | SP-32 | Exact,LM-SP-32,Top of Search,18331,106,161.76,10,405.15,0.3993,0.0943,1.53
+client_b,100015,SP | SP-32 | Broad,LM-SP-32,Product Pages,10406,45,38.81,7,45.42,0.8545,0.1556,0.86
+client_b,100015,SP | SP-32 | Broad,LM-SP-32,Rest of Search,18510,71,73.12,0,105.77,0.6913,0.0,1.03
+client_b,100015,SP | SP-32 | Broad,LM-SP-32,Top of Search,12563,47,58.31,0,112.73,0.5173,0.0,1.24
+client_b,100016,SP | PZ-L2 | Auto,LM-PZ-L2,Product Pages,22318,85,54.65,5,55.89,0.9778,0.0588,0.64
+client_b,100016,SP | PZ-L2 | Auto,LM-PZ-L2,Rest of Search,19010,67,49.78,2,61.05,0.8154,0.0299,0.74
+client_b,100016,SP | PZ-L2 | Auto,LM-PZ-L2,Top of Search,8740,30,26.4,0,43.99,0.6001,0.0,0.88
+client_b,100017,SP | PZ-L2 | Exact,LM-PZ-L2,Product Pages,17434,109,105.97,16,273.38,0.3876,0.1468,0.97
+client_b,100017,SP | PZ-L2 | Exact,LM-PZ-L2,Rest of Search,40137,238,262.71,31,819.65,0.3205,0.1303,1.1
+client_b,100017,SP | PZ-L2 | Exact,LM-PZ-L2,Top of Search,47989,285,363.12,60,1527.83,0.2377,0.2105,1.27
+client_b,100018,SP | PZ-L2 | Broad,LM-PZ-L2,Product Pages,26136,105,77.75,10,129.61,0.5999,0.0952,0.74
+client_b,100018,SP | PZ-L2 | Broad,LM-PZ-L2,Rest of Search,50155,196,161.87,11,322.07,0.5026,0.0561,0.83
+client_b,100018,SP | PZ-L2 | Broad,LM-PZ-L2,Top of Search,33019,127,122.67,11,329.98,0.3717,0.0866,0.97
+client_b,100019,SP | HR-01 | Auto,LM-HR-01,Product Pages,17766,56,37.36,4,51.41,0.7267,0.0714,0.67
+client_b,100019,SP | HR-01 | Auto,LM-HR-01,Rest of Search,15233,45,34.55,1,56.28,0.6139,0.0222,0.77
+client_b,100019,SP | HR-01 | Auto,LM-HR-01,Top of Search,7248,21,18.97,0,42.25,0.449,0.0,0.9
+client_b,100020,SP | HR-01 | Exact,LM-HR-01,Product Pages,13082,76,77.19,9,188.94,0.4085,0.1184,1.02
+client_b,100020,SP | HR-01 | Exact,LM-HR-01,Rest of Search,33879,192,215.27,23,625.81,0.344,0.1198,1.12
+client_b,100020,SP | HR-01 | Exact,LM-HR-01,Top of Search,37330,212,274.72,40,1084.49,0.2533,0.1887,1.3
+client_b,100021,SP | HR-01 | Broad,LM-HR-01,Product Pages,21466,83,63.83,9,168.26,0.3794,0.1084,0.77
+client_b,100021,SP | HR-01 | Broad,LM-HR-01,Rest of Search,39661,149,126.83,14,392.16,0.3234,0.094,0.85
+client_b,100021,SP | HR-01 | Broad,LM-HR-01,Top of Search,26193,98,96.96,14,414.19,0.2341,0.1429,0.99
+client_b,100022,SP | SF-01 | Auto,LM-SF-01,Product Pages,18355,59,31.35,3,22.87,1.3708,0.0508,0.53
+client_b,100022,SP | SF-01 | Auto,LM-SF-01,Rest of Search,14459,43,26.65,1,23.57,1.1307,0.0233,0.62
+client_b,100022,SP | SF-01 | Auto,LM-SF-01,Top of Search,7133,20,15.12,0,17.52,0.863,0.0,0.76
+client_b,100023,SP | SF-01 | Exact,LM-SF-01,Product Pages,13543,86,70.31,7,53.5,1.3142,0.0814,0.82
+client_b,100023,SP | SF-01 | Exact,LM-SF-01,Rest of Search,32429,196,181.04,6,165.22,1.0958,0.0306,0.92
+client_b,100023,SP | SF-01 | Exact,LM-SF-01,Top of Search,38632,235,249.72,15,308.95,0.8083,0.0638,1.06
+client_b,100024,SP | SF-01 | Broad,LM-SF-01,Product Pages,21930,85,53.02,4,22.66,2.3398,0.0471,0.62
+client_b,100024,SP | SF-01 | Broad,LM-SF-01,Rest of Search,40418,148,105.65,2,52.11,2.0274,0.0135,0.71
+client_b,100024,SP | SF-01 | Broad,LM-SF-01,Top of Search,25569,91,76.94,2,53.15,1.4476,0.022,0.85
+client_b,100025,SP | GB-01 | Auto,LM-GB-01,Product Pages,5403,18,9.06,0,0.0,,0.0,0.5
+client_b,100025,SP | GB-01 | Auto,LM-GB-01,Rest of Search,4618,13,8.32,0,0.0,,0.0,0.64
+client_b,100025,SP | GB-01 | Auto,LM-GB-01,Top of Search,2171,5,4.54,0,0.0,,0.0,0.91
+client_b,100026,SP | GB-01 | Exact,LM-GB-01,Product Pages,4101,30,22.91,5,36.98,0.6195,0.1667,0.76
+client_b,100026,SP | GB-01 | Exact,LM-GB-01,Rest of Search,9859,62,59.48,5,115.58,0.5146,0.0806,0.96
+client_b,100026,SP | GB-01 | Exact,LM-GB-01,Top of Search,12118,77,84.59,10,221.22,0.3824,0.1299,1.1
+client_b,100027,SP | GB-01 | Broad,LM-GB-01,Product Pages,6308,33,19.56,5,27.98,0.6991,0.1515,0.59
+client_b,100027,SP | GB-01 | Broad,LM-GB-01,Rest of Search,12405,55,41.39,2,68.73,0.6022,0.0364,0.75
+client_b,100027,SP | GB-01 | Broad,LM-GB-01,Top of Search,8039,36,31.07,3,73.19,0.4245,0.0833,0.86
+client_b,100028,SP | NG-01 | Auto,LM-NG-01,Product Pages,12779,50,38.58,2,22.85,1.6884,0.04,0.77
+client_b,100028,SP | NG-01 | Auto,LM-NG-01,Rest of Search,10962,38,35.6,0,26.55,1.3409,0.0,0.94
+client_b,100028,SP | NG-01 | Auto,LM-NG-01,Top of Search,5597,18,21.03,0,20.58,1.0219,0.0,1.17
+client_b,100029,SP | NG-01 | Exact,LM-NG-01,Product Pages,10265,67,82.27,7,101.05,0.8142,0.1045,1.23
+client_b,100029,SP | NG-01 | Exact,LM-NG-01,Rest of Search,22660,137,196.03,6,287.98,0.6807,0.0438,1.43
+client_b,100029,SP | NG-01 | Exact,LM-NG-01,Top of Search,29753,181,296.96,13,590.69,0.5027,0.0718,1.64
+client_b,100030,SP | NG-01 | Broad,LM-NG-01,Product Pages,16691,68,66.08,5,54.75,1.2069,0.0735,0.97
+client_b,100030,SP | NG-01 | Broad,LM-NG-01,Rest of Search,29590,113,126.2,2,131.83,0.9573,0.0177,1.12
+client_b,100030,SP | NG-01 | Broad,LM-NG-01,Top of Search,19134,73,94.29,2,128.33,0.7347,0.0274,1.29

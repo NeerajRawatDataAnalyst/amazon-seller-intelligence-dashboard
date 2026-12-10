@@ -15,7 +15,9 @@ Ads API:
     listings.csv             ~ Listings Items API (title, bullets, images)
     keyword_universe.csv     ~ keyword research export (search volume)
     keyword_ranks_weekly.csv ~ rank tracker export
-    competitor_prices_weekly.csv ~ competitive pricing / tracker export
+    competitor_prices_weekly.csv ~ competitive pricing / tracker export (price, rating, reviews, BSR)
+    ads_placement_weekly.csv ~ Sponsored Products campaign report by placement
+    reviews_weekly.csv / negative_reviews.csv ~ review tracker export (counts, stars, themes)
     products.csv             ~ seller-maintained product master with landed cost
 
 ALL DATA IS SYNTHETIC. No real seller, brand, ASIN or customer is represented.
@@ -114,9 +116,82 @@ RETURN_COMMENTS = {
 }
 
 
+PLACEMENTS = ["Top of Search", "Rest of Search", "Product Pages"]
+NEG_THEMES = {
+    "NP-WB-32": (["Lid leaks", "Not insulated enough", "Straw broke", "Arrived dented"], [.55, .2, .15, .1]),
+    "LM-NH-M": (["Sizing runs small", "Sizing runs large", "Dog slips out", "Buckle broke"], [.45, .25, .18, .12]),
+    "NP-KS-01": (["Dulls blades", "Hard to use", "Smaller than expected"], [.4, .35, .25]),
+    "LM-SF-01": (["Too shallow", "Slides on floor", "Smaller than expected"], [.4, .35, .25]),
+}
+DEFAULT_THEMES = (["Arrived damaged", "Stopped working", "Smaller than expected", "Poor value for money"], [.3, .25, .25, .2])
+
+
+def placements_for(p: dict, kw_daily: list, campaigns: list, rng) -> list:
+    """Split each campaign's weekly totals across Sponsored Products placements.
+    Top of Search converts best and costs most; Product Pages convert worst
+    (much worse for the PPC-waste and loss-maker products). Totals reconcile
+    exactly to the targeting report."""
+    short = p["sku"].split("-", 1)[1]
+    camp_ids = {c["campaign_id"]: c["campaign_name"].split(" | ")[-1] for c in campaigns if c["campaign_name"].split(" | ")[1] == short}
+    df = pd.DataFrame([r for r in kw_daily if r["campaign_id"] in camp_ids])
+    if df.empty:
+        return []
+    df["week_start"] = pd.to_datetime(df.date).dt.to_period("W-SUN").dt.start_time.dt.strftime("%Y-%m-%d")
+    wk = df.groupby(["campaign_id", "week_start"], as_index=False)[["impressions", "clicks", "cost", "attributed_orders_7d", "attributed_sales_7d"]].sum()
+    pp_conv = .45 if p["scenario"] in ("ppc_waste", "loss_maker") else .72
+    rows = []
+    for cid_, g in wk.groupby("campaign_id"):
+        kind = camp_ids[cid_]
+        base = {"Exact": [.46, .38, .16], "Broad": [.30, .45, .25], "Auto": [.18, .37, .45]}[kind]
+        conv = np.array([1.45, .92, pp_conv])
+        for r in g.itertuples():
+            sh = np.array(base) * rng.uniform(.9, 1.1, 3); sh /= sh.sum()
+            ssh = sh * conv; ssh /= ssh.sum()
+            imp = np.floor(r.impressions * sh).astype(int); imp[-1] = r.impressions - imp[:-1].sum()
+            clk = np.floor(r.clicks * sh).astype(int); clk[-1] = r.clicks - clk[:-1].sum()
+            cost = np.round(r.cost * sh * np.array([1.12, .97, .9]) / (sh * np.array([1.12, .97, .9])).sum(), 2); cost[-1] = round(r.cost - cost[:-1].sum(), 2)
+            orders = np.floor(r.attributed_orders_7d * ssh).astype(int); orders[-1] = r.attributed_orders_7d - orders[:-1].sum()
+            sales = np.round(r.attributed_sales_7d * ssh, 2); sales[-1] = round(r.attributed_sales_7d - sales[:-1].sum(), 2)
+            for k, pl in enumerate(PLACEMENTS):
+                rows.append(dict(week_start=r.week_start, campaign_id=cid_, placement=pl, impressions=int(imp[k]), clicks=int(clk[k]),
+                                 cost=float(cost[k]), attributed_orders_7d=int(orders[k]), attributed_sales_7d=float(sales[k])))
+    return rows
+
+
+def reviews_for(p: dict, traffic: list, rng) -> tuple[list, list]:
+    """Weekly review counts and star ratings. Products with a quality problem
+    (high returns) start collecting more 1-2 star reviews after June 2026."""
+    t = pd.DataFrame([r for r in traffic if r["sku"] == p["sku"]])
+    t["week_start"] = pd.to_datetime(t.date).dt.to_period("W-SUN").dt.start_time
+    wk = t.groupby("week_start").units_ordered.sum()
+    total_new = 0.025 * wk.sum()
+    count, star_sum = max(int(p["reviews"] - total_new), 30), 0.0
+    star_sum = count * p["rating"]
+    rows, negs = [], []
+    themes, probs = NEG_THEMES.get(p["sku"], DEFAULT_THEMES)
+    for w, units in wk.items():
+        n = int(rng.poisson(units * 0.025))
+        neg_p = 0.07
+        if p["scenario"] == "high_returns" and w >= pd.Timestamp("2026-06-01"):
+            neg_p = 0.30
+        if p["scenario"] == "weak_listing":
+            neg_p = 0.11
+        n_neg = int(rng.binomial(n, neg_p))
+        stars = list(rng.choice([1, 2], n_neg, p=[.55, .45])) + list(rng.choice([3, 4, 5], n - n_neg, p=[.08, .27, .65]))
+        count += n; star_sum += sum(stars)
+        rows.append(dict(week_start=w.strftime("%Y-%m-%d"), sku=p["sku"], new_reviews=n, new_negative_reviews=n_neg,
+                         avg_new_rating=round(float(np.mean(stars)), 2) if n else None, cumulative_reviews=count,
+                         star_rating=round(star_sum / count, 2)))
+        for s_ in stars[:n_neg]:
+            negs.append(dict(review_date=(w + pd.Timedelta(days=int(rng.integers(0, 7)))).strftime("%Y-%m-%d"), sku=p["sku"],
+                             stars=int(s_), theme=str(rng.choice(themes, p=probs))))
+    return rows, negs
+
+
 def generate_client(cid: str) -> None:
     cfg = CLIENTS[cid]
     rng = np.random.default_rng(cfg["seed"])
+    rng2 = np.random.default_rng(cfg["seed"] + 1000)  # separate stream for v2 files, so v1 data stays identical
     out = OUT / cid
     out.mkdir(parents=True, exist_ok=True)
     products = PRODUCTS[cid]
@@ -125,7 +200,7 @@ def generate_client(cid: str) -> None:
 
     orders, settle, returns, inv_rows, traffic = [], [], [], [], []
     kw_daily, st_rows, campaigns, ad_groups, targets = [], [], [], [], []
-    ranks, comp_rows = [], []
+    ranks, comp_rows, placement_rows, review_rows, neg_review_rows = [], [], [], [], []
     settlement_of = lambda d: f"{cid[-1].upper()}{((d - START).days // 14):03d}"  # 14-day settlement cycles
     camp_seq, ag_seq, tgt_seq = 100000, 200000, 300000
     inbound_rows = []
@@ -363,6 +438,9 @@ def generate_client(cid: str) -> None:
         comps = list(rng.choice(COMPETITOR_BRANDS[cid], 3, replace=False))
         comp_asins = [fake_asin(rng) for _ in comps]
         comp_base = [p["price"] * rng.uniform(.9, 1.15) for _ in comps]
+        comp_rating = [round(float(rng2.uniform(4.1, 4.7)), 1) for _ in comps]
+        comp_reviews0 = [int(rng2.integers(600, 7000)) for _ in comps]
+        comp_review_growth = [int(rng2.integers(2, 12)) for _ in comps]
         base_rank = {k[0]: (int(rng.integers(2, 9)) if k[0] in p["in_listing"] else int(rng.integers(25, 70))) for k in p["keywords"]}
         for d in DAYS[::7]:
             t = (d - START).days / 365
@@ -379,22 +457,33 @@ def generate_client(cid: str) -> None:
                 ranks.append(dict(week_start=d.isoformat(), sku=sku, asin=p["asin"], keyword=kw,
                                   search_volume_monthly=int(vol * MONTH_FACTOR[d.month] * rng.uniform(.95, 1.05)),
                                   organic_rank=rank, sponsored_rank=int(rng.integers(1, 12)) if rel > .6 else None, is_indexed=indexed))
+            wk_i = (d - START).days // 7
             for j, (brand, casin, cp) in enumerate(zip(comps, comp_asins, comp_base)):
                 cprice = cp
                 cut = date(2026, 9, 1) if sku.startswith("NP") else date(2026, 9, 15)
-                if p["scenario"] == "declining_competitor" and j == 0 and d >= cut:
+                aggressive = p["scenario"] == "declining_competitor" and j == 0 and d >= cut
+                if aggressive:
                     cprice = p["price"] * 0.76
+                jitter = rng.uniform(.97, 1.03)
+                rng.uniform(4.0, 4.8); rng.integers(300, 9000)  # draws kept so the v1 random stream is unchanged
+                bsr = int(rng.integers(800, 25000) * (0.4 if cprice < p["price"] * .8 else 1))
+                extra = 1.5 * max((d - cut).days, 0) / 7 if aggressive else 0   # price cut -> faster review growth
                 comp_rows.append(dict(week_start=d.isoformat(), sku=sku, our_asin=p["asin"], our_price=price_on(p, d), competitor_brand=brand,
-                                      competitor_asin=casin, competitor_price=round(cprice * rng.uniform(.97, 1.03), 2),
-                                      competitor_rating=round(rng.uniform(4.0, 4.8), 1), competitor_reviews=int(rng.integers(300, 9000)),
-                                      competitor_bsr=int(rng.integers(800, 25000) * (0.4 if cprice < p["price"] * .8 else 1))))
+                                      competitor_asin=casin, competitor_price=round(cprice * jitter, 2),
+                                      competitor_rating=comp_rating[j], competitor_reviews=int(comp_reviews0[j] + comp_review_growth[j] * wk_i + extra * 8),
+                                      competitor_bsr=bsr))
+
+        # ---------- v2: placement split + customer reviews (separate random stream) ----------
+        placement_rows.extend(placements_for(p, kw_daily, campaigns, rng2))
+        r_rows, n_rows = reviews_for(p, traffic, rng2)
+        review_rows.extend(r_rows); neg_review_rows.extend(n_rows)
 
     # ---------- product master + listings ----------
     prod_rows, list_rows, kwu_rows = [], [], []
     for p in products:
         prod_rows.append(dict(sku=p["sku"], asin=p["asin"], brand=cfg["brand"], product_name=p["title"].split(",")[0][:70], category=p["category"],
                               list_price=p["price"], unit_landed_cost=p["unit_cost"], fba_fee_per_unit=p["fba_fee"], referral_fee_pct=p["referral"],
-                              cubic_feet=p["cube_ft"], lead_time_days=LEAD_TIME, launch_date="2024-03-01"))
+                              cubic_feet=p["cube_ft"], lead_time_days=LEAD_TIME, launch_date=p.get("launch", "2024-03-01")))
         listed = p["in_listing"]
         title_kw = [k for k in listed if k in p["title"].lower()]
         bullet_kw = [k for k in listed if k not in title_kw][:3]
@@ -434,6 +523,9 @@ def generate_client(cid: str) -> None:
     save("ads_search_terms_weekly", st_rows)
     save("keyword_ranks_weekly", ranks)
     save("competitor_prices_weekly", comp_rows)
+    save("ads_placement_weekly", placement_rows)
+    save("reviews_weekly", review_rows)
+    save("negative_reviews", neg_review_rows)
     rev = sum(o["item_price"] for o in orders)
     print(f"{cid}: {len(orders):,} orders, ${rev:,.0f} gross sales, {len(settle):,} settlement rows, {len(kw_daily):,} ad rows")
 

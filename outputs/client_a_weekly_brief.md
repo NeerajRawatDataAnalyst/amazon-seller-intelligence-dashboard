@@ -24,7 +24,7 @@ _Data through 2026-11-30. Synthetic data for demonstration._
 1. 🔴 **Inventory · Northpeak Glass Food Storage Containers with Lids 10 Pack** (NP-FS-10)
    - Problem: Stock-out risk: 19 days of cover, but replenishment takes 50 days. Projected stock-out 2026-12-24.
    - Cause: Selling 26.3 units/day and nothing is inbound.
-   - Action: Place a PO for 1350 units now; consider air freight for the first 30%; lower ad bids to stretch stock.
+   - Action: Place a PO for 1,350 units now; consider air freight for the first 30%; lower ad bids to stretch stock.
    - Est. monthly impact: $4,563
 2. 🔴 **Advertising · SP | BM-2PK | Exact, SP | BM-2PK | Broad, SP | BM-2PK | Auto** (NP-BM-2PK)
    - Problem: 3 of 3 campaigns run above the break-even ACOS of 10.7% (last 30 days: Exact ACOS 70.3% on $1,233; Broad ACOS 104.7% on $639; Auto ACOS 63.7% on $182).

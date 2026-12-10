@@ -35,16 +35,25 @@ expose measures only. Optional row-level security for agencies managing several 
 
 ## Report pages (match the preview images)
 
-1. **Executive Overview**: KPI cards (Sales L30, Net Profit L30 with Δ %, Net Margin %, Units, TACOS, Red Alerts),
-   monthly Gross Sales column chart, monthly Net Profit column chart (conditional colour `Profit Bar Colour`),
-   Net Profit by product bar with margin labels, profit waterfall (Sales → promos/refunds → fees → COGS → ads).
-2. **PPC & Advertising**: ad KPI cards, ACOS by campaign bar with Break-even ACOS as an error-bar/target line,
-   ACOS and TACOS line by month, Wasted Spend by product, negative keyword and harvest tables, keyword drill-through.
-3. **Forecast & Inventory**: forecast cards (7/30/90-day sales, profit, ad spend, WAPE), `Units Actual or Forecast`
-   line with error band, Days of Cover bar with lead-time constant line, reorder plan table.
-4. **AI Business Analyst**: Red/Yellow/Green cards, alerts by area stacked bar, action list table (rank, severity
-   icon + label, problem, cause, action, impact), listing quality bar, missing keywords table.
-   Add a **drill-through** from any SKU to a "Product 360" page that filters all four areas to that product.
+Ten pages, listed with their visuals and source tables in [`../platform_spec.md`](../platform_spec.md):
+01 Executive Command Center, 02 AI Business Analyst, 03 Profitability Analytics, 04 PPC Control Tower,
+05 SEO & Listing Optimization, 06 Competitor Intelligence, 07 Forecast & Inventory, 08 Product Lifecycle,
+09 Customer & Returns, 10 Scenario Planning.
+
+Power BI specifics:
+- **Page navigator** (Insert → Buttons → Navigator → Page navigator) under the title on every page.
+- **AI Executive Summary**: a table visual on `Executive Summary` with `layer` as group, or a Smart Narrative
+  visual bound to the measures below. With a Copilot/Fabric capacity the narrative can also be generated in-report.
+- **Ranked action plan**: table on `Action Plan` sorted by `[Weighted Impact]`; conditional icons on `severity`;
+  drill-through to a **Product 360** page.
+- **Scenario Planning**: Modeling → New parameter → Numeric range: `Price Change` (-0.10..0.10, step 0.01) and
+  `PPC Budget Change` (-0.5..0.5, step 0.05). The measures `[Scenario Profit]` and `[Scenario vs Baseline]` react
+  to the sliders; the precomputed grid (`scenario_grid`) feeds the matrix heat map.
+- Extra tables to load: `summary_kpis`, `action_plan`, `executive_summary`, `kpi_explained`, `root_cause`, `lifecycle`,
+  `lifecycle_weekly`, `po_plan`, `inventory_projection`, `scenarios`, `scenarios_sku`, `scenario_grid`,
+  `fee_breakdown_l90`, `break_even`, `placement_performance_l28`, `competitor_benchmark`, `competitor_actions`,
+  `keyword_share_weekly`, `listing_suggestions`, `customer_returns`, `review_trend_monthly`, `refund_trend_monthly`
+  (same `fnLoadCsv` pattern; relate on `sku` to Product).
 
 ## Build steps
 
@@ -53,5 +62,5 @@ expose measures only. Optional row-level security for agencies managing several 
 3. New table `_Measures` (enter data, one blank column) and paste measures from `measures.dax` (Tabular Editor can
    paste them all at once).
 4. View → Themes → Browse → `theme.json`.
-5. Build the four pages at 1600 × 1000 (Canvas settings → Custom).
+5. Build the ten pages at 1600 × 1000 (Canvas settings → Custom).
 6. Publish to the Power BI service; schedule refresh after the nightly data load.

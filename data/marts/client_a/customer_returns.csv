@@ -1,0 +1,11 @@
+client_id,sku,units_l90,returned_units_l90,return_rate,refunds_l90,return_cost_l90,return_cost_pct_of_profit,top_return_reason,top_negative_themes
+client_a,NP-WB-32,1380,243,0.1761,6022.57,6776.17,0.8973,DEFECTIVE,"Not insulated enough (9), Lid leaks (8)"
+client_a,NP-FS-10,1920,56,0.0292,2223.44,2328.56,0.1486,UNWANTED_ITEM,"Stopped working (3), Arrived damaged (2)"
+client_a,NP-CB-3PC,2190,42,0.0192,1546.18,1644.79,0.0679,UNWANTED_ITEM,"Arrived damaged (3), Poor value for money (2)"
+client_a,NP-SR-24,840,33,0.0393,977.67,1026.56,0.2492,UNWANTED_ITEM,"Arrived damaged (1), Stopped working (1)"
+client_a,NP-US-12,1102,30,0.0272,839.7,868.5,0.1263,UNWANTED_ITEM,Smaller than expected (1)
+client_a,NP-PK-1L,1036,17,0.0164,755.83,836.71,0.072,DEFECTIVE,"Poor value for money (2), Arrived damaged (1)"
+client_a,NP-BM-2PK,1685,47,0.0279,581.93,646.95,,UNWANTED_ITEM,Arrived damaged (1)
+client_a,NP-GP-SS,899,27,0.03,539.73,540.53,0.1367,UNWANTED_ITEM,Poor value for money (2)
+client_a,NP-KS-01,513,14,0.0273,251.86,260.62,0.27,UNWANTED_ITEM,"Smaller than expected (3), Dulls blades (2)"
+client_a,NP-HK-01,224,7,0.0312,145.13,144.51,,UNWANTED_ITEM,

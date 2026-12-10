@@ -126,3 +126,31 @@ CASE [severity] WHEN 'RED' THEN '● Act now' WHEN 'YELLOW' THEN '● Watch' ELS
 // Alert Card Text   (for the text table / tooltip)
 [problem] + CHAR(10) + 'Why: ' + [cause] + CHAR(10) + 'Do: ' + [action]
 ```
+
+## AI layer and scenarios (v2)
+
+```
+// Price headroom vs break-even (break_even.csv)
+Price Headroom % = [list_price] / [break_even_price] - 1
+
+// Action plan
+Weighted Impact          = [expected_monthly_impact] * [confidence]
+Overdue                  = [due_date] < TODAY()
+Recoverable Profit       = { FIXED : SUM(IF [severity] <> "GREEN" AND [impact_type] = "Recover"
+                                        AND [category] <> "Profitability" AND [category] <> "Sales trend"
+                                        THEN [expected_monthly_impact] END) }
+// (the pipeline value in executive_summary also de-duplicates advertising per SKU; show that number on the tile)
+
+// Live what-if (parameters: p_Price Change float -0.10..0.10 step 0.01, p_PPC Budget Change float -0.5..0.5 step 0.05)
+// Data source: scenario inputs = forecast_summary joined to product_profitability (L90) and break_even on sku
+Elasticity        = IF [premium_vs_cheapest] > 0.15 THEN -2.6 ELSE -1.6 END
+Units Multiplier  = POWER(1 + [p_Price Change], [Elasticity])
+Contribution Rate = [contribution] / [gross_sales]
+Price Profit      = [Units Multiplier] * ([revenue_30d] * [Contribution Rate]
+                    + [revenue_30d] * [p_Price Change] * (1 - [referral_fee_pct] - [promo_pct] - [refund_pct]))
+                    - [ad_spend_30d]
+Extra Ad Spend    = [ad_spend_30d] * [p_PPC Budget Change]
+Extra Ad Sales    = [Extra Ad Spend] * [ROAS L30] * (IF [p_PPC Budget Change] > 0 THEN 0.75 ELSE 1/0.75 END) * 1.15
+Scenario Profit   = [Price Profit] + [Extra Ad Sales] * [Contribution Rate] - [Extra Ad Spend]
+Scenario vs Baseline = SUM([Scenario Profit]) - SUM([net_profit_30d])
+```

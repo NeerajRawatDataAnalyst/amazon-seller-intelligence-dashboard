@@ -60,3 +60,22 @@ flowchart LR
   refresh only when checks pass.
 - **Cost**: for one seller, a small managed Postgres or BigQuery plus a scheduled runner costs roughly
   $20-60/month; Claude API cost for a weekly brief is cents per run.
+
+## Two deployment options for a client
+
+| | Option A (recommended for one or a few sellers) | Option B (enterprise / Microsoft shops) |
+|---|---|---|
+| Ingestion | Python jobs (SP-API + Ads API clients) on a scheduler, FastAPI service for on-demand refresh and the action API | Microsoft Fabric Data Factory pipelines + Python notebooks |
+| Storage | PostgreSQL (Azure Database for PostgreSQL) | Fabric Lakehouse (Delta) + Warehouse |
+| Analytics | SQL views in this repo (`sql/`), ported to Postgres | Same SQL in the Fabric Warehouse |
+| Forecasting | Current damped Holt; Prophet or gradient-boosted trees (XGBoost / LightGBM) with holiday and price features once 2+ years of history exist | Same models in Fabric notebooks |
+| AI layer | `src/intelligence.py` rules + LLM narrative (Claude by default; OpenAI GPT also supported behind the same prompt contract) | Same, or Azure OpenAI inside the tenant |
+| Dashboard | Tableau | Power BI (Direct Lake) |
+| Hosting | Azure (Container Apps or App Service + Postgres) | Fabric capacity |
+
+Optional sources that plug into the same schema: Helium 10 / Data Dive (keyword ranks and search volume), Keepa
+(price and BSR history), Jungle Scout (market size), Sellerboard / ProfitCyclops (cross-check of the profit
+model), Google Ads and Meta Ads (external traffic cost for TACOS and blended ROAS).
+
+The LLM only ever receives the computed JSON (alerts, root causes, actions), never raw order or customer data,
+and is instructed not to introduce numbers. Every sentence it writes can be traced back to a SQL view.

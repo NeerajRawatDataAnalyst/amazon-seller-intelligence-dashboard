@@ -1,0 +1,201 @@
+client_id,week_start,campaign_id,placement,impressions,clicks,cost,attributed_orders_7d,attributed_sales_7d
+client_a,2025-12-01,100001,Top of Search,2744,8,8.48,0,9.12
+client_a,2025-12-01,100001,Rest of Search,6288,18,16.83,0,13.25
+client_a,2025-12-01,100001,Product Pages,7655,24,19.0,1,12.62
+client_a,2025-12-08,100001,Top of Search,2834,9,10.53,0,10.34
+client_a,2025-12-08,100001,Rest of Search,5263,17,16.93,0,12.18
+client_a,2025-12-08,100001,Product Pages,6880,25,20.52,1,12.47
+client_a,2025-12-15,100001,Top of Search,2808,7,7.73,0,30.23
+client_a,2025-12-15,100001,Rest of Search,5984,15,14.26,0,40.87
+client_a,2025-12-15,100001,Product Pages,6338,18,14.01,2,33.87
+client_a,2025-12-22,100001,Top of Search,3043,10,11.95,1,54.02
+client_a,2025-12-22,100001,Rest of Search,5555,19,18.89,1,62.57
+client_a,2025-12-22,100001,Product Pages,6623,25,20.88,3,58.36
+client_a,2025-12-29,100001,Top of Search,2313,6,6.31,0,20.3
+client_a,2025-12-29,100001,Rest of Search,4848,14,11.45,0,26.99
+client_a,2025-12-29,100001,Product Pages,5212,16,11.41,2,22.69
+client_a,2026-01-05,100001,Top of Search,1919,6,5.51,0,10.39
+client_a,2026-01-05,100001,Rest of Search,3496,12,8.7,0,12.01
+client_a,2026-01-05,100001,Product Pages,4690,17,10.82,1,12.59
+client_a,2026-01-12,100001,Top of Search,1828,5,4.94,0,0.0
+client_a,2026-01-12,100001,Rest of Search,3965,12,9.27,0,0.0
+client_a,2026-01-12,100001,Product Pages,4270,15,9.26,0,0.0
+client_a,2026-01-19,100001,Top of Search,1864,7,5.91,0,9.95
+client_a,2026-01-19,100001,Rest of Search,3979,15,10.92,0,13.47
+client_a,2026-01-19,100001,Product Pages,4367,17,11.12,1,11.57
+client_a,2026-01-26,100001,Top of Search,1854,6,5.91,0,9.86
+client_a,2026-01-26,100001,Rest of Search,3746,13,10.33,0,12.63
+client_a,2026-01-26,100001,Product Pages,4739,17,12.12,1,12.5
+client_a,2026-02-02,100001,Top of Search,1754,6,5.72,1,46.15
+client_a,2026-02-02,100001,Rest of Search,3754,14,10.6,1,62.65
+client_a,2026-02-02,100001,Product Pages,5065,21,13.26,3,66.15
+client_a,2026-02-09,100001,Top of Search,1996,7,6.45,0,10.29
+client_a,2026-02-09,100001,Rest of Search,4032,15,11.28,0,13.19
+client_a,2026-02-09,100001,Product Pages,4499,19,11.68,1,11.51
+client_a,2026-02-16,100001,Top of Search,1855,5,5.34,0,0.0
+client_a,2026-02-16,100001,Rest of Search,4006,12,9.98,0,0.0
+client_a,2026-02-16,100001,Product Pages,4722,17,10.9,0,0.0
+client_a,2026-02-23,100001,Top of Search,2107,5,4.54,0,10.59
+client_a,2026-02-23,100001,Rest of Search,3983,10,7.44,0,12.7
+client_a,2026-02-23,100001,Product Pages,4686,13,8.12,1,11.7
+client_a,2026-03-02,100001,Top of Search,2246,7,6.85,0,21.54
+client_a,2026-03-02,100001,Rest of Search,3904,13,10.31,0,23.75
+client_a,2026-03-02,100001,Product Pages,5185,18,12.71,2,24.69
+client_a,2026-03-09,100001,Top of Search,1899,5,4.62,0,9.31
+client_a,2026-03-09,100001,Rest of Search,4193,11,8.84,0,13.04
+client_a,2026-03-09,100001,Product Pages,5194,14,10.17,1,12.64
+client_a,2026-03-16,100001,Top of Search,2019,7,6.08,0,19.55
+client_a,2026-03-16,100001,Rest of Search,4067,14,10.6,0,24.98
+client_a,2026-03-16,100001,Product Pages,5296,19,12.81,2,25.45
+client_a,2026-03-23,100001,Top of Search,2059,6,5.42,0,0.0
+client_a,2026-03-23,100001,Rest of Search,4069,12,9.28,0,0.0
+client_a,2026-03-23,100001,Product Pages,5461,19,11.56,0,0.0
+client_a,2026-03-30,100001,Top of Search,1988,6,5.15,0,9.53
+client_a,2026-03-30,100001,Rest of Search,4092,12,9.17,0,12.44
+client_a,2026-03-30,100001,Product Pages,5480,18,11.39,1,13.02
+client_a,2026-04-06,100001,Top of Search,2274,6,5.78,0,10.43
+client_a,2026-04-06,100001,Rest of Search,4250,12,9.36,0,12.37
+client_a,2026-04-06,100001,Product Pages,5348,17,10.93,1,12.19
+client_a,2026-04-13,100001,Top of Search,2229,6,6.37,0,10.36
+client_a,2026-04-13,100001,Rest of Search,4170,12,10.31,0,12.3
+client_a,2026-04-13,100001,Product Pages,5347,18,12.26,1,12.33
+client_a,2026-04-20,100001,Top of Search,2313,7,6.61,1,63.69
+client_a,2026-04-20,100001,Rest of Search,4137,13,10.24,2,72.27
+client_a,2026-04-20,100001,Product Pages,5414,19,12.42,3,73.98
+client_a,2026-04-27,100001,Top of Search,2012,5,4.38,0,18.5
+client_a,2026-04-27,100001,Rest of Search,4473,11,8.43,0,26.08
+client_a,2026-04-27,100001,Product Pages,5568,15,9.72,2,25.4
+client_a,2026-05-04,100001,Top of Search,2324,6,5.05,0,10.38
+client_a,2026-05-04,100001,Rest of Search,4164,10,7.84,0,11.8
+client_a,2026-05-04,100001,Product Pages,5782,16,10.09,1,12.81
+client_a,2026-05-11,100001,Top of Search,2317,5,4.31,0,10.29
+client_a,2026-05-11,100001,Rest of Search,4502,9,7.25,0,12.68
+client_a,2026-05-11,100001,Product Pages,5450,13,8.15,0,12.02
+client_a,2026-05-18,100001,Top of Search,2141,5,4.9,1,37.87
+client_a,2026-05-18,100001,Rest of Search,4347,11,8.62,1,48.78
+client_a,2026-05-18,100001,Product Pages,6072,18,11.16,2,53.31
+client_a,2026-05-25,100001,Top of Search,2328,8,7.15,1,50.22
+client_a,2026-05-25,100001,Rest of Search,4500,15,11.97,1,61.59
+client_a,2026-05-25,100001,Product Pages,5897,21,14.55,3,63.14
+client_a,2026-06-01,100001,Top of Search,2333,7,6.18,0,32.09
+client_a,2026-06-01,100001,Rest of Search,4574,15,10.49,1,39.91
+client_a,2026-06-01,100001,Product Pages,5709,20,12.14,2,38.97
+client_a,2026-06-08,100001,Top of Search,2261,6,5.81,0,20.72
+client_a,2026-06-08,100001,Rest of Search,4553,13,10.13,0,26.46
+client_a,2026-06-08,100001,Product Pages,5894,19,12.15,2,26.8
+client_a,2026-06-15,100001,Top of Search,2143,6,5.41,0,19.59
+client_a,2026-06-15,100001,Rest of Search,4682,14,10.24,0,27.15
+client_a,2026-06-15,100001,Product Pages,6002,21,12.18,2,27.24
+client_a,2026-06-22,100001,Top of Search,2265,6,5.12,0,10.37
+client_a,2026-06-22,100001,Rest of Search,4661,12,9.12,0,13.53
+client_a,2026-06-22,100001,Product Pages,5765,16,10.46,1,13.09
+client_a,2026-06-29,100001,Top of Search,2289,8,7.39,0,29.86
+client_a,2026-06-29,100001,Rest of Search,5264,20,14.71,1,43.57
+client_a,2026-06-29,100001,Product Pages,5798,23,15.03,2,37.54
+client_a,2026-07-06,100001,Top of Search,2447,9,7.81,1,41.65
+client_a,2026-07-06,100001,Rest of Search,4867,18,13.45,1,52.55
+client_a,2026-07-06,100001,Product Pages,6364,26,16.31,2,53.76
+client_a,2026-07-13,100001,Top of Search,3109,11,11.26,1,50.39
+client_a,2026-07-13,100001,Rest of Search,6755,25,21.19,1,69.47
+client_a,2026-07-13,100001,Product Pages,8088,31,23.53,2,65.09
+client_a,2026-07-20,100001,Top of Search,2408,7,6.55,0,10.18
+client_a,2026-07-20,100001,Rest of Search,4977,16,11.72,0,13.34
+client_a,2026-07-20,100001,Product Pages,6421,22,14.03,1,13.47
+client_a,2026-07-27,100001,Top of Search,2475,8,7.44,0,21.15
+client_a,2026-07-27,100001,Rest of Search,5016,17,13.05,0,27.2
+client_a,2026-07-27,100001,Product Pages,6039,23,14.58,1,25.63
+client_a,2026-08-03,100001,Top of Search,2326,6,5.21,0,20.65
+client_a,2026-08-03,100001,Rest of Search,4993,13,9.68,0,28.12
+client_a,2026-08-03,100001,Product Pages,5722,15,10.3,2,25.21
+client_a,2026-08-10,100001,Top of Search,2196,6,5.58,1,38.29
+client_a,2026-08-10,100001,Rest of Search,5148,15,11.32,1,56.94
+client_a,2026-08-10,100001,Product Pages,6094,20,12.43,2,52.73
+client_a,2026-08-17,100001,Top of Search,2478,7,6.22,0,0.0
+client_a,2026-08-17,100001,Rest of Search,4794,13,10.42,0,0.0
+client_a,2026-08-17,100001,Product Pages,5951,18,12.0,0,0.0
+client_a,2026-08-24,100001,Top of Search,2645,8,6.86,0,33.95
+client_a,2026-08-24,100001,Rest of Search,4690,15,10.54,0,38.2
+client_a,2026-08-24,100001,Product Pages,6090,20,12.69,2,38.82
+client_a,2026-08-31,100001,Top of Search,2573,7,6.82,0,33.2
+client_a,2026-08-31,100001,Rest of Search,5087,15,11.68,1,41.64
+client_a,2026-08-31,100001,Product Pages,5641,18,12.02,2,36.13
+client_a,2026-09-07,100001,Top of Search,2500,6,5.05,0,21.72
+client_a,2026-09-07,100001,Rest of Search,5156,12,9.02,0,28.41
+client_a,2026-09-07,100001,Product Pages,5533,14,8.98,2,23.85
+client_a,2026-09-14,100001,Top of Search,2438,8,6.94,0,21.02
+client_a,2026-09-14,100001,Rest of Search,5221,17,12.88,0,28.55
+client_a,2026-09-14,100001,Product Pages,5704,21,13.06,2,24.41
+client_a,2026-09-21,100001,Top of Search,2336,6,5.92,1,60.93
+client_a,2026-09-21,100001,Rest of Search,5037,15,11.05,2,83.34
+client_a,2026-09-21,100001,Product Pages,6001,19,12.2,3,77.67
+client_a,2026-09-28,100001,Top of Search,2426,6,5.81,1,50.32
+client_a,2026-09-28,100001,Rest of Search,5122,14,10.63,1,67.4
+client_a,2026-09-28,100001,Product Pages,6531,19,12.58,3,67.23
+client_a,2026-10-05,100001,Top of Search,3214,12,11.47,2,88.37
+client_a,2026-10-05,100001,Rest of Search,6123,23,18.92,2,106.82
+client_a,2026-10-05,100001,Product Pages,7379,29,21.15,4,100.73
+client_a,2026-10-12,100001,Top of Search,2478,6,5.81,0,9.95
+client_a,2026-10-12,100001,Rest of Search,5409,15,10.98,0,13.78
+client_a,2026-10-12,100001,Product Pages,6655,20,12.54,1,13.26
+client_a,2026-10-19,100001,Top of Search,2653,8,6.66,0,10.59
+client_a,2026-10-19,100001,Rest of Search,5344,16,11.63,0,13.54
+client_a,2026-10-19,100001,Product Pages,6489,20,13.1,1,12.86
+client_a,2026-10-26,100001,Top of Search,2826,8,7.75,0,21.8
+client_a,2026-10-26,100001,Rest of Search,5222,15,12.41,0,25.55
+client_a,2026-10-26,100001,Product Pages,6955,21,15.33,2,26.63
+client_a,2026-11-02,100001,Top of Search,2749,8,9.65,0,28.68
+client_a,2026-11-02,100001,Rest of Search,6151,19,18.71,1,40.71
+client_a,2026-11-02,100001,Product Pages,8028,27,22.65,2,41.58
+client_a,2026-11-09,100001,Top of Search,3157,8,9.1,1,74.82
+client_a,2026-11-09,100001,Rest of Search,5996,16,14.97,2,90.17
+client_a,2026-11-09,100001,Product Pages,7983,24,18.5,3,93.94
+client_a,2026-11-16,100001,Top of Search,3240,12,13.15,0,32.32
+client_a,2026-11-16,100001,Rest of Search,5889,23,20.69,1,37.26
+client_a,2026-11-16,100001,Product Pages,8359,34,27.24,2,41.39
+client_a,2026-11-23,100001,Top of Search,4347,17,18.11,0,43.45
+client_a,2026-11-23,100001,Rest of Search,9135,37,32.95,1,57.94
+client_a,2026-11-23,100001,Product Pages,9384,40,31.4,2,46.57
+client_a,2026-11-30,100001,Top of Search,878,2,2.98,0,0.0
+client_a,2026-11-30,100001,Rest of Search,1717,5,5.05,0,0.0
+client_a,2026-11-30,100001,Product Pages,2094,9,5.71,0,0.0
+client_a,2025-12-01,100002,Top of Search,16843,92,155.37,15,592.94
+client_a,2025-12-01,100002,Rest of Search,13148,72,105.04,7,293.67
+client_a,2025-12-01,100002,Product Pages,5327,31,39.49,4,93.11
+client_a,2025-12-08,100002,Top of Search,13563,80,132.34,12,466.28
+client_a,2025-12-08,100002,Rest of Search,13016,77,109.99,7,283.91
+client_a,2025-12-08,100002,Product Pages,5249,33,41.15,3,89.57
+client_a,2025-12-15,100002,Top of Search,15045,89,142.04,19,710.9
+client_a,2025-12-15,100002,Rest of Search,12136,71,99.23,9,363.83
+client_a,2025-12-15,100002,Product Pages,4900,30,37.17,4,114.93
+client_a,2025-12-22,100002,Top of Search,14870,99,164.21,15,562.41
+client_a,2025-12-22,100002,Rest of Search,11725,78,112.13,7,281.36
+client_a,2025-12-22,100002,Product Pages,5377,37,47.7,4,100.96
+client_a,2025-12-29,100002,Top of Search,11800,75,115.67,15,595.88
+client_a,2025-12-29,100002,Rest of Search,10111,64,85.83,8,323.94
+client_a,2025-12-29,100002,Product Pages,3785,26,29.81,4,94.89
+client_a,2026-01-05,100002,Top of Search,10199,57,70.03,5,190.76
+client_a,2026-01-05,100002,Rest of Search,7884,44,46.88,2,93.56
+client_a,2026-01-05,100002,Product Pages,3295,19,18.17,2,30.59
+client_a,2026-01-12,100002,Top of Search,9740,55,74.03,6,243.54
+client_a,2026-01-12,100002,Rest of Search,8421,47,55.43,3,133.59
+client_a,2026-01-12,100002,Product Pages,3444,20,21.03,3,42.75
+client_a,2026-01-19,100002,Top of Search,9375,62,78.61,10,376.63
+client_a,2026-01-19,100002,Rest of Search,8384,55,60.89,6,213.72
+client_a,2026-01-19,100002,Product Pages,3734,26,25.15,3,74.46
+client_a,2026-01-26,100002,Top of Search,9690,63,84.66,12,466.75
+client_a,2026-01-26,100002,Rest of Search,8172,53,61.84,6,249.75
+client_a,2026-01-26,100002,Product Pages,3692,25,25.91,4,88.27
+client_a,2026-02-02,100002,Top of Search,9518,54,67.81,11,432.82
+client_a,2026-02-02,100002,Rest of Search,8552,48,52.77,6,246.76
+client_a,2026-02-02,100002,Product Pages,3996,24,22.87,4,90.2
+client_a,2026-02-09,100002,Top of Search,9557,59,80.92,8,313.64
+client_a,2026-02-09,100002,Rest of Search,8670,54,63.57,5,180.52
+client_a,2026-02-09,100002,Product Pages,4031,26,27.42,3,65.68
+client_a,2026-02-16,100002,Top of Search,9745,52,67.03,6,234.55
+client_a,2026-02-16,100002,Rest of Search,9114,48,54.3,3,139.19
+client_a,2026-02-16,100002,Product Pages,3862,22,21.34,3,46.14
+client_a,2026-02-23,100002,Top of Search,10615,56,74.35,8,295.68
+client_a,2026-02-23,100002,Rest of Search,8116,43,49.24,4,143.45
+client_a,2026-02-23,100002,Product Pages,3669,20,20.64,2,50.73
+client_a,2026-03-02,100002,Top of Search,10899,66,87.59,11,470.61
+client_a,2026-03-02,100002,Rest of Search,9006,55,62.68,6,246.73

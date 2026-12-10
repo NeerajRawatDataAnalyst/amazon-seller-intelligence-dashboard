@@ -9,7 +9,7 @@
     "sku":"NP-FS-10",
     "problem":"Stock-out risk: 19 days of cover, but replenishment takes 50 days. Projected stock-out 2026-12-24.",
     "cause":"Selling 26.3 units\/day and nothing is inbound.",
-    "action":"Place a PO for 1350 units now; consider air freight for the first 30%; lower ad bids to stretch stock.",
+    "action":"Place a PO for 1,350 units now; consider air freight for the first 30%; lower ad bids to stretch stock.",
     "est_monthly_impact_usd":4563.32,
     "metric":null,
     "priority_score":34563.32

@@ -1,0 +1,71 @@
+client_id,scenario,sku,revenue_30d,net_profit_30d,ad_spend_30d
+client_a,Baseline (forecast),NP-BM-2PK,6984.52,-983.96,1633.68
+client_a,Baseline (forecast),NP-CB-3PC,26903.46,7491.37,2241.06
+client_a,Baseline (forecast),NP-FS-10,26257.14,4563.32,2250.24
+client_a,Baseline (forecast),NP-GP-SS,4902.21,931.89,802.98
+client_a,Baseline (forecast),NP-HK-01,1477.31,-296.94,292.8
+client_a,Baseline (forecast),NP-KS-01,3167.58,241.22,868.55
+client_a,Baseline (forecast),NP-PK-1L,16855.69,3900.15,1734.45
+client_a,Baseline (forecast),NP-SR-24,8774.49,1076.7,1000.29
+client_a,Baseline (forecast),NP-US-12,13371.46,2603.59,1425.4
+client_a,Baseline (forecast),NP-WB-32,12272.29,275.01,1666.58
+client_a,PPC budget +20%,NP-BM-2PK,7348.17,-1285.16,1960.42
+client_a,PPC budget +20%,NP-CB-3PC,28081.04,7455.77,2689.27
+client_a,PPC budget +20%,NP-FS-10,27440.77,4409.0,2700.29
+client_a,PPC budget +20%,NP-GP-SS,5159.51,854.34,963.58
+client_a,PPC budget +20%,NP-HK-01,1576.23,-358.8,351.36
+client_a,PPC budget +20%,NP-KS-01,3287.78,106.29,1042.26
+client_a,PPC budget +20%,NP-PK-1L,17562.68,3783.55,2081.34
+client_a,PPC budget +20%,NP-SR-24,9270.37,989.92,1200.35
+client_a,PPC budget +20%,NP-US-12,13977.24,2495.43,1710.48
+client_a,PPC budget +20%,NP-WB-32,12667.56,-0.17,1999.9
+client_a,PPC budget -20%,NP-BM-2PK,6338.04,-702.62,1306.94
+client_a,PPC budget -20%,NP-CB-3PC,24809.99,7206.05,1792.85
+client_a,PPC budget -20%,NP-FS-10,24152.9,4487.62,1800.19
+client_a,PPC budget -20%,NP-GP-SS,4444.78,944.85,642.38
+client_a,PPC budget -20%,NP-HK-01,1301.46,-232.5,234.24
+client_a,PPC budget -20%,NP-KS-01,2953.88,345.99,694.84
+client_a,PPC budget -20%,NP-PK-1L,15598.81,3837.64,1387.56
+client_a,PPC budget -20%,NP-SR-24,7892.92,1075.38,800.23
+client_a,PPC budget -20%,NP-US-12,12294.51,2574.15,1140.32
+client_a,PPC budget -20%,NP-WB-32,11569.58,504.98,1333.26
+client_a,Price +5%,NP-BM-2PK,6783.02,-933.4,1633.68
+client_a,Price +5%,NP-CB-3PC,26127.3,7475.29,2241.06
+client_a,Price +5%,NP-FS-10,25499.63,4779.79,2250.24
+client_a,Price +5%,NP-GP-SS,4534.08,761.29,802.98
+client_a,Price +5%,NP-HK-01,1434.69,-284.29,292.8
+client_a,Price +5%,NP-KS-01,3076.2,193.77,868.55
+client_a,Price +5%,NP-PK-1L,16369.41,3970.0,1734.45
+client_a,Price +5%,NP-SR-24,8521.35,1169.96,1000.29
+client_a,Price +5%,NP-US-12,12985.7,2677.88,1425.4
+client_a,Price +5%,NP-WB-32,11918.24,368.36,1666.58
+client_a,Price -5%,NP-BM-2PK,7202.82,-1390.66,1633.68
+client_a,Price -5%,NP-CB-3PC,27744.31,6821.08,2241.06
+client_a,Price -5%,NP-FS-10,27077.79,3741.82,2250.24
+client_a,Price -5%,NP-GP-SS,5321.5,783.57,802.98
+client_a,Price -5%,NP-HK-01,1523.48,-409.95,292.8
+client_a,Price -5%,NP-KS-01,3266.58,103.28,868.55
+client_a,Price -5%,NP-PK-1L,17382.51,3490.49,1734.45
+client_a,Price -5%,NP-SR-24,9048.73,804.1,1000.29
+client_a,Price -5%,NP-US-12,13789.38,2236.97,1425.4
+client_a,Price -5%,NP-WB-32,12655.85,-136.44,1666.58
+client_a,Reduce ACOS to 25%,NP-BM-2PK,5577.89,375.57,175.37
+client_a,Reduce ACOS to 25%,NP-CB-3PC,25359.06,7870.76,1320.53
+client_a,Reduce ACOS to 25%,NP-FS-10,24687.62,5098.38,1323.03
+client_a,Reduce ACOS to 25%,NP-GP-SS,4114.7,1304.68,176.02
+client_a,Reduce ACOS to 25%,NP-HK-01,1185.73,-64.86,70.46
+client_a,Reduce ACOS to 25%,NP-KS-01,2622.41,895.97,37.92
+client_a,Reduce ACOS to 25%,NP-PK-1L,15241.32,4487.71,621.03
+client_a,Reduce ACOS to 25%,NP-SR-24,8086.5,1373.16,546.67
+client_a,Reduce ACOS to 25%,NP-US-12,12181.91,3101.03,580.56
+client_a,Reduce ACOS to 25%,NP-WB-32,10776.13,1522.73,198.82
+client_a,Price +5% and ACOS to 25%,NP-BM-2PK,5376.39,426.13,175.37
+client_a,Price +5% and ACOS to 25%,NP-CB-3PC,24582.9,7854.68,1320.53
+client_a,Price +5% and ACOS to 25%,NP-FS-10,23930.11,5314.85,1323.03
+client_a,Price +5% and ACOS to 25%,NP-GP-SS,3746.57,1134.08,176.02
+client_a,Price +5% and ACOS to 25%,NP-HK-01,1143.11,-52.21,70.46
+client_a,Price +5% and ACOS to 25%,NP-KS-01,2531.03,848.52,37.92
+client_a,Price +5% and ACOS to 25%,NP-PK-1L,14755.03,4557.57,621.03
+client_a,Price +5% and ACOS to 25%,NP-SR-24,7833.36,1466.42,546.67
+client_a,Price +5% and ACOS to 25%,NP-US-12,11796.15,3175.32,580.56
+client_a,Price +5% and ACOS to 25%,NP-WB-32,10422.08,1616.08,198.82

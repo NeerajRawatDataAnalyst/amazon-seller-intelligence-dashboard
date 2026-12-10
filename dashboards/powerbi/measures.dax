@@ -106,3 +106,37 @@ Severity Colour =
     SWITCH ( SELECTEDVALUE ( 'AI Alerts'[severity] ),
         "RED", "#dc3c3d", "YELLOW", "#fbb315", "GREEN", "#0aac23", "#c9c9c9" )
 Profit Bar Colour = IF ( [Net Profit] < 0, "#ec4647", "#257de0" )
+
+// ---------- AI layer (v2) ----------
+Weighted Impact = SUMX ( 'Action Plan', 'Action Plan'[expected_monthly_impact] * 'Action Plan'[confidence] )
+Actions Due 7d =
+    CALCULATE ( COUNTROWS ( 'Action Plan' ), 'Action Plan'[due_date] <= [Last Data Date] + 7 )
+// summary_kpis.csv carries the de-duplicated value computed by the pipeline
+Recoverable Profit = SUM ( 'Summary KPIs'[recoverable_profit_monthly] )
+Price Headroom % = DIVIDE ( MAX ( 'Break Even'[list_price] ), MAX ( 'Break Even'[break_even_price] ) ) - 1
+Stock-out Revenue Risk = SUM ( 'PO Plan'[stockout_revenue_risk] )
+Overstock Cost Risk = SUM ( 'PO Plan'[overstock_cost_risk_12m] )
+Return Cost 90d = SUM ( 'Customer Returns'[return_cost_l90] )
+
+// ---------- Scenario planning with What-if parameters ----------
+// 'Price Change'[Price Change Value] and 'PPC Budget Change'[PPC Budget Change Value] come from Modeling > New parameter.
+// 'Scenario Inputs' = forecast_summary joined in Power Query to product_profitability (L90), break_even and
+// competitor_price_gap on sku (one row per SKU).
+Scenario Profit =
+    VAR p = SELECTEDVALUE ( 'Price Change'[Price Change Value], 0 )
+    VAR b = SELECTEDVALUE ( 'PPC Budget Change'[PPC Budget Change Value], 0 )
+    RETURN
+    SUMX (
+        'Scenario Inputs',
+        VAR e = IF ( 'Scenario Inputs'[premium_vs_cheapest] > 0.15, -2.6, -1.6 )
+        VAR um = POWER ( 1 + p, e )
+        VAR cm = DIVIDE ( 'Scenario Inputs'[contribution], 'Scenario Inputs'[gross_sales] )
+        VAR rev = 'Scenario Inputs'[revenue_30d]
+        VAR ads = 'Scenario Inputs'[ad_spend_30d]
+        VAR netpct = 1 - 'Scenario Inputs'[referral_fee_pct] - 'Scenario Inputs'[promo_pct] - 'Scenario Inputs'[refund_pct]
+        VAR priceProfit = um * ( rev * cm + rev * p * netpct ) - ads
+        VAR dSpend = ads * b
+        VAR mroas = 'Scenario Inputs'[roas_l30] * IF ( b > 0, 0.75, 1 / 0.75 )
+        RETURN priceProfit + dSpend * mroas * 1.15 * cm - dSpend
+    )
+Scenario vs Baseline = [Scenario Profit] - SUM ( 'Scenario Inputs'[net_profit_30d] )

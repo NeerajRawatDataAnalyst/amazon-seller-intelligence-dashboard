@@ -1,0 +1,11 @@
+client_id,sku,our_price,cheapest_competitor,cheapest_price,avg_competitor_price,our_rating,avg_competitor_rating,our_reviews,avg_competitor_reviews,our_review_growth_12w,avg_competitor_review_growth_12w,est_organic_click_share,recommendations
+client_b,LM-CF-2L,29.99,Pawsome Co,26.89,29.8,4.4,4.27,2380.0,3695,24,116,0.0715,"Grow reviews: competitors added 116 reviews each in 12 weeks vs 24 for us (Vine, request-a-review)"
+client_b,LM-DB-L,71.99,Barkhaven,65.9,70.41,4.7,4.43,5210.0,3844,34,80,0.0625,"Grow reviews: competitors added 80 reviews each in 12 weeks vs 34 for us (Vine, request-a-review)"
+client_b,LM-GB-01,16.99,Whiskerly,15.84,17.52,4.4,4.5,520.0,4145,7,92,0.0069,"Improve images: 6 vs 7+ for top listings | Add keywords: covers 15.5% of search volume | Grow reviews: competitors added 92 reviews each in 12 weeks vs 7 for us (Vine, request-a-review)"
+client_b,LM-HR-01,24.99,Barkhaven,22.91,25.84,4.5,4.43,6800.0,4449,67,96,0.0551,Add keywords: covers 79.3% of search volume
+client_b,LM-NG-01,34.99,Whiskerly,26.31,31.94,4.4,4.53,2140.0,7039,6,139,0.0237,"Match price: Whiskerly is 33.0% cheaper ($26.31); run a coupon to within 5-8% | Grow reviews: competitors added 139 reviews each in 12 weeks vs 6 for us (Vine, request-a-review)"
+client_b,LM-NH-M,26.99,FurNest,25.79,26.74,4.2,4.13,3305.0,5284,36,76,0.0684,"Grow reviews: competitors added 76 reviews each in 12 weeks vs 36 for us (Vine, request-a-review)"
+client_b,LM-PB-360,13.99,Barkhaven,13.9,14.53,4.8,4.4,9120.0,3241,81,76,0.0872,Hold position
+client_b,LM-PZ-L2,22.99,Pawsome Co,21.58,23.35,4.6,4.4,740.0,5850,34,92,0.1952,"Grow reviews: competitors added 92 reviews each in 12 weeks vs 34 for us (Vine, request-a-review)"
+client_b,LM-SF-01,15.99,Whiskerly,15.13,16.55,4.3,4.47,380.0,4847,15,60,0.0067,"Improve images: 3 vs 7+ for top listings | Add keywords: covers 14.3% of search volume | Grow reviews: competitors added 60 reviews each in 12 weeks vs 15 for us (Vine, request-a-review)"
+client_b,LM-SP-32,32.99,Pawsome Co,29.84,32.69,4.4,4.27,1190.0,4811,13,68,0.0105,"Improve images: 6 vs 7+ for top listings | Add keywords: covers 62.8% of search volume | Grow reviews: competitors added 68 reviews each in 12 weeks vs 13 for us (Vine, request-a-review)"

@@ -22,9 +22,9 @@ _Data through 2026-11-30. Synthetic data for demonstration._
 
 ## What to do this week (highest priority first)
 1. 🔴 **Inventory · Lumora Pet Hair Remover Roller** (LM-HR-01)
-   - Problem: Out of stock now. Forecast demand is 1092 units / $27,285 over the next 30 days.
+   - Problem: Out of stock now. Forecast demand is 1,092 units / $27,285 over the next 30 days.
    - Cause: Replenishment was not placed in time (no inbound shipment); ads have stopped serving and organic rank will slip.
-   - Action: Place a PO for 3050 units and air-freight the first ~30% to get back in stock; restart ads at lower bids once live.
+   - Action: Place a PO for 3,050 units and air-freight the first ~30% to get back in stock; restart ads at lower bids once live.
    - Est. monthly impact: $8,385
 2. 🔴 **Advertising · SP | PB-360 | Exact, SP | PB-360 | Broad, SP | PB-360 | Auto** (LM-PB-360)
    - Problem: 3 of 3 campaigns run above the break-even ACOS of 9.7% (last 30 days: Exact ACOS 36.4% on $1,839; Broad ACOS 60.7% on $926; Auto ACOS 81.2% on $307).

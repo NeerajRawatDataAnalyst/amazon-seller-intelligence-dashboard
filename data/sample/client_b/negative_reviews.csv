@@ -1,0 +1,128 @@
+client_id,review_date,sku,stars,theme
+client_b,2026-01-29,LM-DB-L,1,Arrived damaged
+client_b,2026-06-05,LM-DB-L,1,Arrived damaged
+client_b,2026-06-19,LM-DB-L,1,Poor value for money
+client_b,2026-09-17,LM-DB-L,1,Smaller than expected
+client_b,2026-10-20,LM-DB-L,2,Poor value for money
+client_b,2026-11-06,LM-DB-L,2,Poor value for money
+client_b,2026-04-17,LM-CF-2L,1,Arrived damaged
+client_b,2026-05-08,LM-CF-2L,1,Arrived damaged
+client_b,2026-05-07,LM-CF-2L,1,Smaller than expected
+client_b,2026-07-28,LM-CF-2L,1,Poor value for money
+client_b,2026-11-02,LM-CF-2L,1,Stopped working
+client_b,2026-11-07,LM-CF-2L,2,Smaller than expected
+client_b,2026-11-21,LM-CF-2L,2,Arrived damaged
+client_b,2025-12-31,LM-PB-360,1,Arrived damaged
+client_b,2026-01-28,LM-PB-360,2,Smaller than expected
+client_b,2026-02-04,LM-PB-360,1,Arrived damaged
+client_b,2026-02-10,LM-PB-360,1,Stopped working
+client_b,2026-02-13,LM-PB-360,2,Arrived damaged
+client_b,2026-03-07,LM-PB-360,1,Arrived damaged
+client_b,2026-03-13,LM-PB-360,1,Smaller than expected
+client_b,2026-04-11,LM-PB-360,2,Stopped working
+client_b,2026-04-22,LM-PB-360,1,Arrived damaged
+client_b,2026-05-11,LM-PB-360,2,Arrived damaged
+client_b,2026-05-28,LM-PB-360,1,Smaller than expected
+client_b,2026-06-17,LM-PB-360,1,Smaller than expected
+client_b,2026-06-23,LM-PB-360,2,Poor value for money
+client_b,2026-07-03,LM-PB-360,2,Arrived damaged
+client_b,2026-07-18,LM-PB-360,2,Arrived damaged
+client_b,2026-08-15,LM-PB-360,1,Poor value for money
+client_b,2026-08-24,LM-PB-360,2,Arrived damaged
+client_b,2026-09-25,LM-PB-360,1,Stopped working
+client_b,2026-10-12,LM-PB-360,2,Smaller than expected
+client_b,2026-11-16,LM-PB-360,1,Arrived damaged
+client_b,2026-11-19,LM-PB-360,1,Poor value for money
+client_b,2026-01-18,LM-NH-M,1,Sizing runs small
+client_b,2026-01-25,LM-NH-M,1,Sizing runs large
+client_b,2026-02-17,LM-NH-M,2,Sizing runs small
+client_b,2026-02-26,LM-NH-M,1,Buckle broke
+client_b,2026-03-27,LM-NH-M,1,Sizing runs small
+client_b,2026-03-25,LM-NH-M,1,Sizing runs large
+client_b,2026-05-03,LM-NH-M,1,Dog slips out
+client_b,2026-05-08,LM-NH-M,1,Sizing runs large
+client_b,2026-05-10,LM-NH-M,1,Dog slips out
+client_b,2026-05-13,LM-NH-M,2,Sizing runs large
+client_b,2026-06-02,LM-NH-M,2,Dog slips out
+client_b,2026-06-08,LM-NH-M,2,Sizing runs small
+client_b,2026-06-12,LM-NH-M,1,Sizing runs small
+client_b,2026-06-20,LM-NH-M,2,Dog slips out
+client_b,2026-06-23,LM-NH-M,1,Sizing runs small
+client_b,2026-06-24,LM-NH-M,2,Sizing runs small
+client_b,2026-06-24,LM-NH-M,1,Dog slips out
+client_b,2026-06-25,LM-NH-M,1,Dog slips out
+client_b,2026-07-02,LM-NH-M,2,Sizing runs large
+client_b,2026-07-26,LM-NH-M,2,Sizing runs large
+client_b,2026-07-22,LM-NH-M,2,Dog slips out
+client_b,2026-08-12,LM-NH-M,2,Sizing runs large
+client_b,2026-08-20,LM-NH-M,1,Sizing runs small
+client_b,2026-08-21,LM-NH-M,2,Buckle broke
+client_b,2026-09-13,LM-NH-M,2,Sizing runs small
+client_b,2026-10-03,LM-NH-M,1,Buckle broke
+client_b,2026-10-06,LM-NH-M,1,Dog slips out
+client_b,2026-10-07,LM-NH-M,2,Sizing runs small
+client_b,2026-10-14,LM-NH-M,1,Sizing runs large
+client_b,2026-10-15,LM-NH-M,1,Dog slips out
+client_b,2026-10-14,LM-NH-M,1,Sizing runs large
+client_b,2026-10-20,LM-NH-M,2,Dog slips out
+client_b,2026-10-26,LM-NH-M,2,Sizing runs small
+client_b,2026-11-04,LM-NH-M,2,Dog slips out
+client_b,2026-11-03,LM-NH-M,1,Sizing runs small
+client_b,2026-11-15,LM-NH-M,1,Dog slips out
+client_b,2026-01-09,LM-SP-32,1,Smaller than expected
+client_b,2026-01-27,LM-SP-32,2,Poor value for money
+client_b,2026-02-04,LM-SP-32,2,Arrived damaged
+client_b,2026-07-05,LM-SP-32,2,Stopped working
+client_b,2026-07-15,LM-SP-32,1,Arrived damaged
+client_b,2026-09-01,LM-SP-32,1,Smaller than expected
+client_b,2026-09-10,LM-SP-32,2,Arrived damaged
+client_b,2026-11-17,LM-SP-32,2,Poor value for money
+client_b,2025-12-29,LM-PZ-L2,2,Arrived damaged
+client_b,2026-04-15,LM-PZ-L2,2,Poor value for money
+client_b,2026-05-15,LM-PZ-L2,2,Stopped working
+client_b,2026-05-30,LM-PZ-L2,2,Smaller than expected
+client_b,2026-07-21,LM-PZ-L2,2,Stopped working
+client_b,2026-09-03,LM-PZ-L2,2,Arrived damaged
+client_b,2026-10-02,LM-PZ-L2,2,Arrived damaged
+client_b,2026-11-03,LM-PZ-L2,1,Arrived damaged
+client_b,2026-11-13,LM-PZ-L2,1,Stopped working
+client_b,2026-11-28,LM-PZ-L2,1,Stopped working
+client_b,2025-12-06,LM-HR-01,2,Poor value for money
+client_b,2026-01-09,LM-HR-01,1,Smaller than expected
+client_b,2026-02-10,LM-HR-01,1,Stopped working
+client_b,2026-02-17,LM-HR-01,2,Stopped working
+client_b,2026-02-23,LM-HR-01,2,Poor value for money
+client_b,2026-04-02,LM-HR-01,2,Smaller than expected
+client_b,2026-04-22,LM-HR-01,2,Smaller than expected
+client_b,2026-04-26,LM-HR-01,1,Arrived damaged
+client_b,2026-04-28,LM-HR-01,1,Arrived damaged
+client_b,2026-05-25,LM-HR-01,2,Smaller than expected
+client_b,2026-06-01,LM-HR-01,1,Arrived damaged
+client_b,2026-06-01,LM-HR-01,2,Poor value for money
+client_b,2026-06-21,LM-HR-01,1,Arrived damaged
+client_b,2026-08-17,LM-HR-01,1,Arrived damaged
+client_b,2026-08-26,LM-HR-01,2,Poor value for money
+client_b,2026-09-28,LM-HR-01,2,Poor value for money
+client_b,2026-10-05,LM-HR-01,1,Smaller than expected
+client_b,2026-10-26,LM-HR-01,1,Smaller than expected
+client_b,2026-11-04,LM-HR-01,2,Poor value for money
+client_b,2025-12-03,LM-SF-01,1,Slides on floor
+client_b,2025-12-17,LM-SF-01,2,Too shallow
+client_b,2026-03-08,LM-SF-01,2,Smaller than expected
+client_b,2026-04-10,LM-SF-01,1,Too shallow
+client_b,2026-04-21,LM-SF-01,2,Too shallow
+client_b,2026-06-30,LM-SF-01,1,Smaller than expected
+client_b,2026-07-13,LM-SF-01,1,Slides on floor
+client_b,2026-07-18,LM-SF-01,1,Slides on floor
+client_b,2026-07-20,LM-SF-01,2,Smaller than expected
+client_b,2026-08-21,LM-SF-01,2,Too shallow
+client_b,2026-09-08,LM-SF-01,1,Too shallow
+client_b,2026-11-18,LM-SF-01,1,Smaller than expected
+client_b,2026-11-25,LM-SF-01,2,Too shallow
+client_b,2026-05-15,LM-GB-01,2,Arrived damaged
+client_b,2026-06-23,LM-GB-01,1,Poor value for money
+client_b,2026-04-04,LM-NG-01,1,Stopped working
+client_b,2026-08-10,LM-NG-01,2,Smaller than expected
+client_b,2026-09-10,LM-NG-01,2,Arrived damaged
+client_b,2026-10-18,LM-NG-01,1,Smaller than expected
+client_b,2026-11-22,LM-NG-01,2,Stopped working
